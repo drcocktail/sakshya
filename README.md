@@ -2,7 +2,7 @@
 
 **BharatGen Patram Innovision · Track 3 · Zero silent errors**
 
-[Try the interactive demo](https://sakshya-patram.vercel.app/) · [Watch the 2:28 demonstration](https://sakshya-patram.vercel.app/video.html) · [Change a receipt](https://sakshya-patram.vercel.app/lab.html) · [Read the two-page evaluation](docs/writeup.pdf)
+[Try the interactive demo](https://sakshya-patram.vercel.app/) · [Watch the 2:10 demonstration](https://sakshya-patram.vercel.app/video.html) · [Change a receipt](https://sakshya-patram.vercel.app/lab.html) · [Read the two-page evaluation](docs/writeup.pdf)
 
 Three Patram reads agree on the printed total of an invoice. The amount in words is ₹200 lower. Sakshya shows the clerk where the two disagree and asks for review.
 

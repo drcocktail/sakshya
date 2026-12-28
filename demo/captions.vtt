@@ -1,162 +1,173 @@
 WEBVTT
 
-00:00:00.150 --> 00:00:02.220
-Would you approve this invoice?
+00:00:00.167 --> 00:00:03.343
+Would you approve this invoice if three
+readings all agreed?
 
-00:00:02.220 --> 00:00:04.635
-We asked Patram three different ways.
+00:00:03.478 --> 00:00:05.278
+I asked Patram three different ways.
 
-00:00:04.635 --> 00:00:07.740
-Every time, it read exactly the same total.
+00:00:05.413 --> 00:00:07.131
+Same number, every single time!
 
-00:00:08.317 --> 00:00:10.469
-Look at the last three digits.
+00:00:07.667 --> 00:00:09.818
+Oh, Wait, look at the line underneath!
 
-00:00:10.469 --> 00:00:13.543
-The printed total ends in eight hundred and
-fifty.
+00:00:09.953 --> 00:00:11.731
+The figure ends in eight fifty.
 
-00:00:13.543 --> 00:00:16.924
-The amount in words ends in six hundred and
-fifty.
+00:00:11.866 --> 00:00:13.761
+In words, it ends in six fifty.
 
-00:00:16.924 --> 00:00:19.076
-Two hundred rupees have slipped in.
+00:00:13.896 --> 00:00:15.212
+So, which amount do you pay?
 
-00:00:19.650 --> 00:00:21.885
-That's why we built Sakshya.
+00:00:15.347 --> 00:00:17.418
+Two hundred rupees, hiding in plain sight!
 
-00:00:21.885 --> 00:00:27.099
-Patram reads the page, identifies the
-label, and reads an enlarged crop without
+00:00:18.000 --> 00:00:20.444
+That's the puzzle that got us building
+Sakshya.
 
-00:00:27.099 --> 00:00:28.962
-seeing the proposed answer.
+00:00:20.579 --> 00:00:25.140
+We ask Patram to find the label, explain
+its choice, and read the crop again,
 
-00:00:28.962 --> 00:00:32.314
-When the evidence conflicts, we ask a
-person.
+00:00:25.140 --> 00:00:26.964
+without showing it the first answer.
 
-00:00:32.817 --> 00:00:35.309
-Now take a distributor in Mumbai.
+00:00:27.099 --> 00:00:30.656
+And when the invoice contradicts itself, we
+stop and ask a person.
 
-00:00:35.309 --> 00:00:37.090
-Six documents arrive together.
+00:00:31.167 --> 00:00:33.734
+Now, can you spot the trap in these six
+documents?
 
-00:00:37.090 --> 00:00:39.938
-Two suppliers have almost identical invoice
-numbers.
+00:00:33.869 --> 00:00:35.619
+Look closely at the invoice numbers.
 
-00:00:39.938 --> 00:00:43.855
-One has a five, the other has the letter S.
+00:00:35.754 --> 00:00:38.379
+That's a five on the left, and an S on the
+right.
 
-00:00:44.400 --> 00:00:46.399
-Follow the first invoice.
+00:00:38.917 --> 00:00:40.452
+Let's follow Deccan Paper.
 
-00:00:46.399 --> 00:00:48.797
-Twelve thousand five hundred rupees.
+00:00:40.587 --> 00:00:46.106
+12,500 rupees, minus a credit of 2,500,
+minus four thousand already paid.
 
-00:00:48.797 --> 00:00:53.593
-Subtract a credit of 2,500, and a payment
-of four thousand.
+00:00:46.241 --> 00:00:47.743
+That leaves six thousand.
 
-00:00:53.593 --> 00:00:55.192
-Six thousand remains.
+00:00:48.250 --> 00:00:50.679
+Watch what happens when I swap just one
+receipt!
 
-00:00:55.733 --> 00:00:57.973
-Swap in a different receipt.
+00:00:50.814 --> 00:00:53.022
+Same supplier, same four thousand rupees.
 
-00:00:57.973 --> 00:00:59.092
-Same supplier.
+00:00:53.157 --> 00:00:54.466
+But look at that reference.
 
-00:00:59.092 --> 00:01:00.212
-Same amount.
+00:00:54.601 --> 00:00:55.906
+7449.
 
-00:01:00.212 --> 00:01:02.824
-But it points to invoice 7449.
+00:00:56.041 --> 00:00:59.032
+We hold this invoice, and leave the other
+supplier alone.
 
-00:01:02.824 --> 00:01:07.676
-The balance is now on hold, and the other
-supplier is unaffected.
+00:00:59.583 --> 00:01:02.421
+Now I'll put the right receipt back, and
+add it again.
 
-00:01:08.233 --> 00:01:10.948
-Restore the receipt and add a duplicate.
+00:01:02.556 --> 00:01:04.555
+Seven files, six unique documents.
 
-00:01:10.948 --> 00:01:13.664
-The ledger recognises the same file twice.
+00:01:04.690 --> 00:01:06.292
+We count that payment once.
 
-00:01:13.664 --> 00:01:18.076
-The payment is counted once, and the
-balance stays at six thousand.
+00:01:06.427 --> 00:01:08.762
+Six thousand outstanding, exactly as
+before!
 
-00:01:18.650 --> 00:01:20.986
-How often does this work?
+00:01:09.333 --> 00:01:11.912
+But does that hold up across thousands of
+questions?
 
-00:01:20.986 --> 00:01:24.491
-We compared the same 11,520 public test
-questions.
+00:01:12.047 --> 00:01:15.094
+We tested 11,520 questions.
 
-00:01:24.491 --> 00:01:28.774
-Direct Patram accepted two hundred and
-thirty three wrong answers.
+00:01:15.229 --> 00:01:18.185
+Patram accepted 233 wrong answers.
 
-00:01:28.774 --> 00:01:33.447
-Asking twice brought that down to one
-hundred and twenty one.
+00:01:18.320 --> 00:01:21.765
+Requiring two prompts to agree brought that
+down to 121.
 
-00:01:33.983 --> 00:01:39.488
-Our default brought it down to eighty, with
-just over eight percent sent for review.
+00:01:22.333 --> 00:01:24.137
+Sakshya brought that down to eighty.
 
-00:01:39.488 --> 00:01:42.241
-The strict setting made eight wrong
-acceptances.
+00:01:24.272 --> 00:01:27.508
+Our strict setting let just eight wrong
+answers through.
 
-00:01:42.241 --> 00:01:46.025
-It also missed three answers and needed
-more human help.
+00:01:27.643 --> 00:01:28.476
+The trade-off?
 
-00:01:46.567 --> 00:01:51.670
-On forty two-page invoices, both baselines
-mistook the page total for the final
+00:01:28.611 --> 00:01:32.488
+More human review, and three answers we
+incorrectly marked as missing.
 
-00:01:51.670 --> 00:01:52.399
-amount.
+00:01:33.000 --> 00:01:35.306
+Here's the result that genuinely surprised
+me.
 
-00:01:52.399 --> 00:01:55.315
-Sakshya recovered thirty seven and referred
-three.
+00:01:35.441 --> 00:01:38.366
+On forty invoices, both baselines got every
+total wrong.
 
-00:01:55.315 --> 00:02:00.419
-But when the printed bill charged a service
-twice, every case needed review.
+00:01:38.501 --> 00:01:40.802
+Sakshya recovered thirty seven out of
+forty!
 
-00:02:00.983 --> 00:02:04.898
-On fresh stress tests, eight wrong answers
-still got through.
+00:01:40.937 --> 00:01:44.852
+But when the bill itself charged a service
+twice, we sent all forty back.
 
-00:02:04.898 --> 00:02:06.677
+00:01:45.417 --> 00:01:46.841
+We also tried to break it.
+
+00:01:46.976 --> 00:01:48.688
+Eight wrong answers got through.
+
+00:01:48.823 --> 00:01:50.665
 Five involved misleading labels.
 
-00:02:06.677 --> 00:02:10.236
-And almost half the questions went to a
-person.
+00:01:50.800 --> 00:01:53.322
+And we had to refer almost half the
+questions.
 
-00:02:10.236 --> 00:02:14.151
-That is the cost of being careful on
-difficult paperwork.
+00:01:53.457 --> 00:01:56.607
+Those five mistakes are exactly why we
+still need a human.
 
-00:02:14.733 --> 00:02:16.148
-Try it yourself.
+00:01:57.167 --> 00:01:58.958
+Now it's your turn to try and break it!
 
-00:02:16.148 --> 00:02:20.039
-Change the receipt, break the reference, or
-add a duplicate.
+00:01:59.093 --> 00:02:00.521
+Change the payment amount.
 
-00:02:20.039 --> 00:02:23.930
-The ledger updates in your browser using
-saved Patram reads.
+00:02:00.656 --> 00:02:01.713
+Swap the receipt.
 
-00:02:23.930 --> 00:02:27.821
-The repository lets you run fresh documents
-on a GPU.
+00:02:01.848 --> 00:02:03.482
+Can you get a bad payment through?
+
+00:02:03.617 --> 00:02:05.600
+The site uses saved Patram reads.
+
+00:02:05.735 --> 00:02:09.084
+To run your own documents, the code and
+evaluation are on GitHub.
