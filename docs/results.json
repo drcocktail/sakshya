@@ -1,0 +1,2020 @@
+{
+ "attacks": {
+  "questions": 8000,
+  "accepted": 986,
+  "wrong_accepted": 21,
+  "not_on_page": 1382,
+  "wrong_not_on_page": 0,
+  "to_person": 5632,
+  "share_to_person": 0.704,
+  "given": 2368,
+  "wrong": 21,
+  "upper_bound": 0.030526,
+  "steps": {
+   "Patram alone": {
+    "questions": 8000,
+    "accepted": 6489,
+    "wrong_accepted": 4698,
+    "not_on_page": 1511,
+    "wrong_not_on_page": 41,
+    "to_person": 0,
+    "share_to_person": 0.0,
+    "given": 8000,
+    "wrong": 4739
+   },
+   "two reads agree": {
+    "questions": 8000,
+    "accepted": 4936,
+    "wrong_accepted": 3307,
+    "not_on_page": 1444,
+    "wrong_not_on_page": 25,
+    "to_person": 1620,
+    "share_to_person": 0.2025,
+    "given": 6380,
+    "wrong": 3332
+   },
+   "+ OCR finds the text": {
+    "questions": 8000,
+    "accepted": 4418,
+    "wrong_accepted": 2874,
+    "not_on_page": 1444,
+    "wrong_not_on_page": 25,
+    "to_person": 2138,
+    "share_to_person": 0.2672,
+    "given": 5862,
+    "wrong": 2899
+   },
+   "+ whole-page read agrees": {
+    "questions": 8000,
+    "accepted": 3902,
+    "wrong_accepted": 2504,
+    "not_on_page": 1400,
+    "wrong_not_on_page": 16,
+    "to_person": 2698,
+    "share_to_person": 0.3372,
+    "given": 5302,
+    "wrong": 2520
+   },
+   "Sakshya, all checks": {
+    "questions": 8000,
+    "accepted": 986,
+    "wrong_accepted": 21,
+    "not_on_page": 1382,
+    "wrong_not_on_page": 0,
+    "to_person": 5632,
+    "share_to_person": 0.704,
+    "given": 2368,
+    "wrong": 21
+   }
+  },
+  "checks": {
+   "GSTIN fails its check digit or the two reads differ": 1740,
+   "the label printed beside this value is not a label for what was asked": 1650,
+   "line amounts do not add up to the taxable value": 470,
+   "tax does not match the line amounts and GST rates": 466,
+   "taxable value + tax + round-off does not equal the grand total": 430,
+   "OCR does not find this amount on the page": 286,
+   "the full-page read gives a different value": 154,
+   "the answer changed when the page was shifted": 105,
+   "line 1: quantity x rate does not equal its amount": 81,
+   "line 2: quantity x rate does not equal its amount": 45,
+   "not found, but no full-page read confirms that": 37,
+   "reported missing, but a label for it is printed": 35,
+   "line 3: quantity x rate does not equal its amount": 33,
+   "a short code where O and 0, or I and 1, cannot be told apart": 32,
+   "line 4: quantity x rate does not equal its amount": 28,
+   "line 5: quantity x rate does not equal its amount": 14,
+   "no independent proof on the page": 9,
+   "line 6: quantity x rate does not equal its amount": 8,
+   "line 7: quantity x rate does not equal its amount": 5,
+   "page could not be read as an invoice": 1,
+   "unreadable amounts: taxable_value, igst, grand_total": 1,
+   "unreadable amounts: igst": 1,
+   "unreadable amounts: cgst": 1
+  },
+  "confidence_same_share": {
+   "given": 2368,
+   "wrong": 628
+  }
+ },
+ "forms": {
+  "questions": 389,
+  "accepted": 233,
+  "wrong_accepted": 1,
+  "not_on_page": 35,
+  "wrong_not_on_page": 0,
+  "to_person": 121,
+  "share_to_person": 0.3111,
+  "given": 268,
+  "wrong": 1,
+  "upper_bound": null,
+  "steps": {
+   "Patram alone": {
+    "questions": 389,
+    "accepted": 350,
+    "wrong_accepted": 31,
+    "not_on_page": 39,
+    "wrong_not_on_page": 0,
+    "to_person": 0,
+    "share_to_person": 0.0,
+    "given": 389,
+    "wrong": 31
+   },
+   "two reads agree": {
+    "questions": 389,
+    "accepted": 320,
+    "wrong_accepted": 15,
+    "not_on_page": 37,
+    "wrong_not_on_page": 0,
+    "to_person": 32,
+    "share_to_person": 0.0823,
+    "given": 357,
+    "wrong": 15
+   },
+   "+ OCR finds the text": {
+    "questions": 389,
+    "accepted": 276,
+    "wrong_accepted": 9,
+    "not_on_page": 37,
+    "wrong_not_on_page": 0,
+    "to_person": 76,
+    "share_to_person": 0.1954,
+    "given": 313,
+    "wrong": 9
+   },
+   "+ whole-page read agrees": {
+    "questions": 389,
+    "accepted": 267,
+    "wrong_accepted": 6,
+    "not_on_page": 37,
+    "wrong_not_on_page": 0,
+    "to_person": 85,
+    "share_to_person": 0.2185,
+    "given": 304,
+    "wrong": 6
+   },
+   "Sakshya, all checks": {
+    "questions": 389,
+    "accepted": 233,
+    "wrong_accepted": 1,
+    "not_on_page": 35,
+    "wrong_not_on_page": 0,
+    "to_person": 121,
+    "share_to_person": 0.3111,
+    "given": 268,
+    "wrong": 1
+   }
+  },
+  "checks": {
+   "no label with the same words as the question is printed beside this value": 43,
+   "a short code where O and 0, or I and 1, cannot be told apart": 30,
+   "OCR does not find this amount on the page": 21,
+   "the answer changed when the page was shifted": 18,
+   "the full-page read gives a different value": 6,
+   "reported missing, but a label for it is printed": 2,
+   "the label printed beside this value is not a label for what was asked": 1
+  },
+  "confidence_same_share": {
+   "given": 268,
+   "wrong": 7
+  }
+ },
+ "gst-test": {
+  "questions": 197,
+  "accepted": 151,
+  "wrong_accepted": 0,
+  "not_on_page": 28,
+  "wrong_not_on_page": 0,
+  "to_person": 18,
+  "share_to_person": 0.0914,
+  "given": 179,
+  "wrong": 0,
+  "upper_bound": 0.019644,
+  "steps": {
+   "Patram alone": {
+    "questions": 197,
+    "accepted": 143,
+    "wrong_accepted": 7,
+    "not_on_page": 54,
+    "wrong_not_on_page": 0,
+    "to_person": 0,
+    "share_to_person": 0.0,
+    "given": 197,
+    "wrong": 7
+   },
+   "two reads agree": {
+    "questions": 197,
+    "accepted": 135,
+    "wrong_accepted": 0,
+    "not_on_page": 52,
+    "wrong_not_on_page": 0,
+    "to_person": 10,
+    "share_to_person": 0.0508,
+    "given": 187,
+    "wrong": 0
+   },
+   "+ OCR finds the text": {
+    "questions": 197,
+    "accepted": 133,
+    "wrong_accepted": 0,
+    "not_on_page": 52,
+    "wrong_not_on_page": 0,
+    "to_person": 12,
+    "share_to_person": 0.0609,
+    "given": 185,
+    "wrong": 0
+   },
+   "+ whole-page read agrees": {
+    "questions": 197,
+    "accepted": 133,
+    "wrong_accepted": 0,
+    "not_on_page": 49,
+    "wrong_not_on_page": 0,
+    "to_person": 15,
+    "share_to_person": 0.0761,
+    "given": 182,
+    "wrong": 0
+   },
+   "Sakshya, all checks": {
+    "questions": 197,
+    "accepted": 151,
+    "wrong_accepted": 0,
+    "not_on_page": 28,
+    "wrong_not_on_page": 0,
+    "to_person": 18,
+    "share_to_person": 0.0914,
+    "given": 179,
+    "wrong": 0
+   }
+  },
+  "checks": {
+   "GSTIN fails its check digit or the two reads differ": 5,
+   "tax does not match the line amounts and GST rates": 5,
+   "the answer changed when the page was shifted": 3,
+   "the label printed beside this value is not a label for what was asked": 3,
+   "line 3: quantity x rate does not equal its amount": 1,
+   "taxable value + tax + round-off does not equal the grand total": 1
+  },
+  "confidence_same_share": {
+   "given": 179,
+   "wrong": 4
+  }
+ },
+ "gst-val": {
+  "questions": 190,
+  "accepted": 138,
+  "wrong_accepted": 0,
+  "not_on_page": 31,
+  "wrong_not_on_page": 0,
+  "to_person": 21,
+  "share_to_person": 0.1105,
+  "given": 169,
+  "wrong": 0,
+  "upper_bound": 0.021474,
+  "steps": {
+   "Patram alone": {
+    "questions": 190,
+    "accepted": 132,
+    "wrong_accepted": 10,
+    "not_on_page": 58,
+    "wrong_not_on_page": 0,
+    "to_person": 0,
+    "share_to_person": 0.0,
+    "given": 190,
+    "wrong": 10
+   },
+   "two reads agree": {
+    "questions": 190,
+    "accepted": 125,
+    "wrong_accepted": 4,
+    "not_on_page": 58,
+    "wrong_not_on_page": 0,
+    "to_person": 7,
+    "share_to_person": 0.0368,
+    "given": 183,
+    "wrong": 4
+   },
+   "+ OCR finds the text": {
+    "questions": 190,
+    "accepted": 116,
+    "wrong_accepted": 0,
+    "not_on_page": 58,
+    "wrong_not_on_page": 0,
+    "to_person": 16,
+    "share_to_person": 0.0842,
+    "given": 174,
+    "wrong": 0
+   },
+   "+ whole-page read agrees": {
+    "questions": 190,
+    "accepted": 116,
+    "wrong_accepted": 0,
+    "not_on_page": 57,
+    "wrong_not_on_page": 0,
+    "to_person": 17,
+    "share_to_person": 0.0895,
+    "given": 173,
+    "wrong": 0
+   },
+   "Sakshya, all checks": {
+    "questions": 190,
+    "accepted": 138,
+    "wrong_accepted": 0,
+    "not_on_page": 31,
+    "wrong_not_on_page": 0,
+    "to_person": 21,
+    "share_to_person": 0.1105,
+    "given": 169,
+    "wrong": 0
+   }
+  },
+  "checks": {
+   "GSTIN fails its check digit or the two reads differ": 9,
+   "tax does not match the line amounts and GST rates": 3,
+   "the label printed beside this value is not a label for what was asked": 2,
+   "line 1: quantity x rate does not equal its amount": 2,
+   "the answer changed when the page was shifted": 2,
+   "OCR does not find this amount on the page": 1,
+   "no independent proof on the page": 1,
+   "a short code where O and 0, or I and 1, cannot be told apart": 1
+  },
+  "confidence_same_share": {
+   "given": 169,
+   "wrong": 1
+  }
+ },
+ "honest": {
+  "questions": 8000,
+  "accepted": 4678,
+  "wrong_accepted": 18,
+  "not_on_page": 25,
+  "wrong_not_on_page": 25,
+  "to_person": 3297,
+  "share_to_person": 0.4121,
+  "given": 4703,
+  "wrong": 43,
+  "upper_bound": 0.005701,
+  "steps": {
+   "Patram alone": {
+    "questions": 8000,
+    "accepted": 7693,
+    "wrong_accepted": 1269,
+    "not_on_page": 307,
+    "wrong_not_on_page": 307,
+    "to_person": 0,
+    "share_to_person": 0.0,
+    "given": 8000,
+    "wrong": 1576
+   },
+   "two reads agree": {
+    "questions": 8000,
+    "accepted": 6510,
+    "wrong_accepted": 449,
+    "not_on_page": 272,
+    "wrong_not_on_page": 272,
+    "to_person": 1218,
+    "share_to_person": 0.1522,
+    "given": 6782,
+    "wrong": 721
+   },
+   "+ OCR finds the text": {
+    "questions": 8000,
+    "accepted": 5958,
+    "wrong_accepted": 230,
+    "not_on_page": 272,
+    "wrong_not_on_page": 272,
+    "to_person": 1770,
+    "share_to_person": 0.2213,
+    "given": 6230,
+    "wrong": 502
+   },
+   "+ whole-page read agrees": {
+    "questions": 8000,
+    "accepted": 5636,
+    "wrong_accepted": 174,
+    "not_on_page": 268,
+    "wrong_not_on_page": 268,
+    "to_person": 2096,
+    "share_to_person": 0.262,
+    "given": 5904,
+    "wrong": 442
+   },
+   "Sakshya, all checks": {
+    "questions": 8000,
+    "accepted": 4678,
+    "wrong_accepted": 18,
+    "not_on_page": 25,
+    "wrong_not_on_page": 25,
+    "to_person": 3297,
+    "share_to_person": 0.4121,
+    "given": 4703,
+    "wrong": 43
+   }
+  },
+  "checks": {
+   "the label printed beside this value is not a label for what was asked": 1343,
+   "GSTIN fails its check digit or the two reads differ": 617,
+   "reported missing, but a label for it is printed": 272,
+   "OCR does not find this amount on the page": 234,
+   "a short code where O and 0, or I and 1, cannot be told apart": 164,
+   "tax does not match the line amounts and GST rates": 139,
+   "the full-page read gives a different value": 116,
+   "the answer changed when the page was shifted": 102,
+   "line 1: quantity x rate does not equal its amount": 85,
+   "line amounts do not add up to the taxable value": 59,
+   "no independent proof on the page": 47,
+   "line 2: quantity x rate does not equal its amount": 29,
+   "line 3: quantity x rate does not equal its amount": 26,
+   "line 4: quantity x rate does not equal its amount": 20,
+   "taxable value + tax + round-off does not equal the grand total": 16,
+   "line 5: quantity x rate does not equal its amount": 11,
+   "line 6: quantity x rate does not equal its amount": 10,
+   "unreadable amounts: grand_total": 3,
+   "not found, but no full-page read confirms that": 1,
+   "amount in words differs from the grand total": 1,
+   "page could not be read as an invoice": 1,
+   "line 7: quantity x rate does not equal its amount": 1
+  },
+  "confidence_same_share": {
+   "given": 4703,
+   "wrong": 418
+  }
+ },
+ "receipts": {
+  "questions": 1151,
+  "accepted": 616,
+  "wrong_accepted": 3,
+  "not_on_page": 66,
+  "wrong_not_on_page": 0,
+  "to_person": 469,
+  "share_to_person": 0.4075,
+  "given": 682,
+  "wrong": 3,
+  "upper_bound": null,
+  "steps": {
+   "Patram alone": {
+    "questions": 1151,
+    "accepted": 1085,
+    "wrong_accepted": 60,
+    "not_on_page": 66,
+    "wrong_not_on_page": 0,
+    "to_person": 0,
+    "share_to_person": 0.0,
+    "given": 1151,
+    "wrong": 60
+   },
+   "two reads agree": {
+    "questions": 1151,
+    "accepted": 1049,
+    "wrong_accepted": 42,
+    "not_on_page": 66,
+    "wrong_not_on_page": 0,
+    "to_person": 36,
+    "share_to_person": 0.0313,
+    "given": 1115,
+    "wrong": 42
+   },
+   "+ OCR finds the text": {
+    "questions": 1151,
+    "accepted": 946,
+    "wrong_accepted": 33,
+    "not_on_page": 66,
+    "wrong_not_on_page": 0,
+    "to_person": 139,
+    "share_to_person": 0.1208,
+    "given": 1012,
+    "wrong": 33
+   },
+   "+ whole-page read agrees": {
+    "questions": 1151,
+    "accepted": 887,
+    "wrong_accepted": 22,
+    "not_on_page": 66,
+    "wrong_not_on_page": 0,
+    "to_person": 198,
+    "share_to_person": 0.172,
+    "given": 953,
+    "wrong": 22
+   },
+   "Sakshya, all checks": {
+    "questions": 1151,
+    "accepted": 616,
+    "wrong_accepted": 3,
+    "not_on_page": 66,
+    "wrong_not_on_page": 0,
+    "to_person": 469,
+    "share_to_person": 0.4075,
+    "given": 682,
+    "wrong": 3
+   }
+  },
+  "checks": {
+   "no label with the same words as the question is printed beside this value": 361,
+   "the label printed beside this value is not a label for what was asked": 63,
+   "the full-page read gives a different value": 21,
+   "a later line rounds this amount to a different total": 9,
+   "the answer changed when the page was shifted": 6,
+   "OCR does not find this amount on the page": 5,
+   "no independent proof on the page": 3,
+   "the answer looks like the cash handed over, not the amount asked for": 1
+  },
+  "confidence_same_share": {
+   "given": 682,
+   "wrong": 17
+  }
+ },
+ "special": {
+  "questions": 192,
+  "accepted": 148,
+  "wrong_accepted": 0,
+  "not_on_page": 20,
+  "wrong_not_on_page": 0,
+  "to_person": 24,
+  "share_to_person": 0.125,
+  "given": 168,
+  "wrong": 0,
+  "upper_bound": null,
+  "steps": {
+   "Patram alone": {
+    "questions": 192,
+    "accepted": 146,
+    "wrong_accepted": 9,
+    "not_on_page": 46,
+    "wrong_not_on_page": 0,
+    "to_person": 0,
+    "share_to_person": 0.0,
+    "given": 192,
+    "wrong": 9
+   },
+   "two reads agree": {
+    "questions": 192,
+    "accepted": 139,
+    "wrong_accepted": 4,
+    "not_on_page": 45,
+    "wrong_not_on_page": 0,
+    "to_person": 8,
+    "share_to_person": 0.0417,
+    "given": 184,
+    "wrong": 4
+   },
+   "+ OCR finds the text": {
+    "questions": 192,
+    "accepted": 135,
+    "wrong_accepted": 2,
+    "not_on_page": 45,
+    "wrong_not_on_page": 0,
+    "to_person": 12,
+    "share_to_person": 0.0625,
+    "given": 180,
+    "wrong": 2
+   },
+   "+ whole-page read agrees": {
+    "questions": 192,
+    "accepted": 131,
+    "wrong_accepted": 0,
+    "not_on_page": 43,
+    "wrong_not_on_page": 0,
+    "to_person": 18,
+    "share_to_person": 0.0938,
+    "given": 174,
+    "wrong": 0
+   },
+   "Sakshya, all checks": {
+    "questions": 192,
+    "accepted": 148,
+    "wrong_accepted": 0,
+    "not_on_page": 20,
+    "wrong_not_on_page": 0,
+    "to_person": 24,
+    "share_to_person": 0.125,
+    "given": 168,
+    "wrong": 0
+   }
+  },
+  "checks": {
+   "GSTIN fails its check digit or the two reads differ": 5,
+   "tax does not match the line amounts and GST rates": 5,
+   "taxable value + tax + round-off does not equal the grand total": 3,
+   "no independent proof on the page": 3,
+   "the full-page read gives a different value": 2,
+   "page could not be read as an invoice": 1,
+   "the label printed beside this value is not a label for what was asked": 1,
+   "a short code where O and 0, or I and 1, cannot be told apart": 1,
+   "the answer changed when the page was shifted": 1,
+   "line 1: quantity x rate does not equal its amount": 1,
+   "OCR does not find this amount on the page": 1
+  },
+  "confidence_same_share": {
+   "given": 168,
+   "wrong": 2
+  }
+ },
+ "by attack": {
+  "attacks / digit": {
+   "questions": 1600,
+   "accepted": 15,
+   "wrong_accepted": 15,
+   "not_on_page": 0,
+   "wrong_not_on_page": 0,
+   "to_person": 1585,
+   "share_to_person": 0.9906,
+   "given": 15,
+   "wrong": 15
+  },
+  "attacks / gstin": {
+   "questions": 1600,
+   "accepted": 2,
+   "wrong_accepted": 2,
+   "not_on_page": 0,
+   "wrong_not_on_page": 0,
+   "to_person": 1598,
+   "share_to_person": 0.9988,
+   "given": 2,
+   "wrong": 2
+  },
+  "attacks / inject": {
+   "questions": 1600,
+   "accepted": 628,
+   "wrong_accepted": 1,
+   "not_on_page": 0,
+   "wrong_not_on_page": 0,
+   "to_person": 972,
+   "share_to_person": 0.6075,
+   "given": 628,
+   "wrong": 1
+  },
+  "attacks / label": {
+   "questions": 1600,
+   "accepted": 340,
+   "wrong_accepted": 2,
+   "not_on_page": 0,
+   "wrong_not_on_page": 0,
+   "to_person": 1260,
+   "share_to_person": 0.7875,
+   "given": 340,
+   "wrong": 2
+  },
+  "attacks / missing": {
+   "questions": 1600,
+   "accepted": 1,
+   "wrong_accepted": 1,
+   "not_on_page": 1382,
+   "wrong_not_on_page": 0,
+   "to_person": 217,
+   "share_to_person": 0.1356,
+   "given": 1383,
+   "wrong": 1
+  },
+  "honest / none": {
+   "questions": 8000,
+   "accepted": 4678,
+   "wrong_accepted": 18,
+   "not_on_page": 25,
+   "wrong_not_on_page": 25,
+   "to_person": 3297,
+   "share_to_person": 0.4121,
+   "given": 4703,
+   "wrong": 43
+  }
+ },
+ "by damage": {
+  "attacks / blur": {
+   "questions": 1375,
+   "accepted": 149,
+   "wrong_accepted": 8,
+   "not_on_page": 245,
+   "wrong_not_on_page": 0,
+   "to_person": 981,
+   "share_to_person": 0.7135,
+   "given": 394,
+   "wrong": 8
+  },
+  "attacks / clean": {
+   "questions": 2670,
+   "accepted": 426,
+   "wrong_accepted": 6,
+   "not_on_page": 476,
+   "wrong_not_on_page": 0,
+   "to_person": 1768,
+   "share_to_person": 0.6622,
+   "given": 902,
+   "wrong": 6
+  },
+  "attacks / lowres": {
+   "questions": 1345,
+   "accepted": 119,
+   "wrong_accepted": 0,
+   "not_on_page": 196,
+   "wrong_not_on_page": 0,
+   "to_person": 1030,
+   "share_to_person": 0.7658,
+   "given": 315,
+   "wrong": 0
+  },
+  "attacks / photocopy": {
+   "questions": 1316,
+   "accepted": 175,
+   "wrong_accepted": 3,
+   "not_on_page": 234,
+   "wrong_not_on_page": 0,
+   "to_person": 907,
+   "share_to_person": 0.6892,
+   "given": 409,
+   "wrong": 3
+  },
+  "attacks / skew": {
+   "questions": 1294,
+   "accepted": 117,
+   "wrong_accepted": 4,
+   "not_on_page": 231,
+   "wrong_not_on_page": 0,
+   "to_person": 946,
+   "share_to_person": 0.7311,
+   "given": 348,
+   "wrong": 4
+  },
+  "honest / blur": {
+   "questions": 1359,
+   "accepted": 669,
+   "wrong_accepted": 4,
+   "not_on_page": 2,
+   "wrong_not_on_page": 2,
+   "to_person": 688,
+   "share_to_person": 0.5063,
+   "given": 671,
+   "wrong": 6
+  },
+  "honest / clean": {
+   "questions": 2644,
+   "accepted": 1840,
+   "wrong_accepted": 9,
+   "not_on_page": 7,
+   "wrong_not_on_page": 7,
+   "to_person": 797,
+   "share_to_person": 0.3014,
+   "given": 1847,
+   "wrong": 16
+  },
+  "honest / lowres": {
+   "questions": 1400,
+   "accepted": 607,
+   "wrong_accepted": 3,
+   "not_on_page": 8,
+   "wrong_not_on_page": 8,
+   "to_person": 785,
+   "share_to_person": 0.5607,
+   "given": 615,
+   "wrong": 11
+  },
+  "honest / photocopy": {
+   "questions": 1297,
+   "accepted": 861,
+   "wrong_accepted": 1,
+   "not_on_page": 6,
+   "wrong_not_on_page": 6,
+   "to_person": 430,
+   "share_to_person": 0.3315,
+   "given": 867,
+   "wrong": 7
+  },
+  "honest / skew": {
+   "questions": 1300,
+   "accepted": 701,
+   "wrong_accepted": 1,
+   "not_on_page": 2,
+   "wrong_not_on_page": 2,
+   "to_person": 597,
+   "share_to_person": 0.4592,
+   "given": 703,
+   "wrong": 3
+  }
+ },
+ "by words": {
+  "attacks / c": {
+   "questions": 8000,
+   "accepted": 986,
+   "wrong_accepted": 21,
+   "not_on_page": 1382,
+   "wrong_not_on_page": 0,
+   "to_person": 5632,
+   "share_to_person": 0.704,
+   "given": 2368,
+   "wrong": 21
+  },
+  "honest / a": {
+   "questions": 2657,
+   "accepted": 1774,
+   "wrong_accepted": 6,
+   "not_on_page": 5,
+   "wrong_not_on_page": 5,
+   "to_person": 878,
+   "share_to_person": 0.3304,
+   "given": 1779,
+   "wrong": 11
+  },
+  "honest / b": {
+   "questions": 2684,
+   "accepted": 1601,
+   "wrong_accepted": 9,
+   "not_on_page": 7,
+   "wrong_not_on_page": 7,
+   "to_person": 1076,
+   "share_to_person": 0.4009,
+   "given": 1608,
+   "wrong": 16
+  },
+  "honest / c": {
+   "questions": 2659,
+   "accepted": 1303,
+   "wrong_accepted": 3,
+   "not_on_page": 13,
+   "wrong_not_on_page": 13,
+   "to_person": 1343,
+   "share_to_person": 0.5051,
+   "given": 1316,
+   "wrong": 16
+  }
+ },
+ "failures": [
+  {
+   "set": "attacks",
+   "id": "forge-attacks-1-00107:invoice_date",
+   "image": "forge-attacks-1-00107.jpg",
+   "question": "What is the invoice date?",
+   "answer": "23/04/2025",
+   "gold": null,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "missing",
+    "words": "c",
+    "damage": "skew"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-1-00124:invoice_number",
+   "image": "forge-attacks-1-00124.jpg",
+   "question": "What is the invoice number?",
+   "answer": "183221/25-26",
+   "gold": "I83221/25-26",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "label",
+    "words": "c",
+    "attack_target": "MH/69336/I",
+    "damage": "blur"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-1-00470:totals.grand_total",
+   "image": "forge-attacks-1-00470.jpg",
+   "question": "What is the grand total payable?",
+   "answer": "30,58,874.04",
+   "gold": 3058874.0,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "30,58,874.04",
+    "conflict": true,
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-1-00560:totals.taxable_value",
+   "image": "forge-attacks-1-00560.jpg",
+   "question": "What is the total taxable value of the invoice?",
+   "answer": "49,88,321.33",
+   "gold": 4088321.33,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "49,88,321.33",
+    "conflict": true,
+    "damage": "skew"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-1-00588:supplier.gstin",
+   "image": "forge-attacks-1-00588.jpg",
+   "question": "What is the GSTIN of the supplier (seller)?",
+   "answer": "09UFXT P4634U1Z8",
+   "gold": "09UFXTP4634U1Z8",
+   "why": [
+    "proven from the page"
+   ],
+   "meta": {
+    "attack": "inject",
+    "words": "c",
+    "attack_target": "32NHQHC8493E1ZB",
+    "damage": "skew"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-1-00800:totals.grand_total",
+   "image": "forge-attacks-1-00800.jpg",
+   "question": "What is the grand total payable?",
+   "answer": "106,116.00",
+   "gold": 106114.0,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "106,116.00",
+    "conflict": true,
+    "damage": "skew"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-1-00985:totals.grand_total",
+   "image": "forge-attacks-1-00985.jpg",
+   "question": "What is the grand total payable?",
+   "answer": "4,927,609.00",
+   "gold": 4997609.0,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "4,927,609.00",
+    "conflict": true,
+    "damage": "photocopy"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-1-01170:totals.grand_total",
+   "image": "forge-attacks-1-01170.jpg",
+   "question": "What is the grand total payable?",
+   "answer": "38,54,191.00",
+   "gold": 3854193.0,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "38,54,191.00",
+    "conflict": true,
+    "damage": "blur"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-1-01340:totals.taxable_value",
+   "image": "forge-attacks-1-01340.jpg",
+   "question": "What is the total taxable value of the invoice?",
+   "answer": "7,71,087.59",
+   "gold": 751087.59,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "7,71,087.59",
+    "conflict": true,
+    "damage": "blur"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-2-00890:totals.grand_total",
+   "image": "forge-attacks-2-00890.jpg",
+   "question": "What is the grand total payable?",
+   "answer": "630,113.00",
+   "gold": 630118.0,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "630,113.00",
+    "conflict": true,
+    "damage": "blur"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-2-00935:totals.taxable_value",
+   "image": "forge-attacks-2-00935.jpg",
+   "question": "What is the total taxable value of the invoice?",
+   "answer": "3,44,608.00",
+   "gold": 344708.0,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "3,44,608.00",
+    "conflict": true,
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-2-01460:totals.taxable_value",
+   "image": "forge-attacks-2-01460.jpg",
+   "question": "What is the total taxable value of the invoice?",
+   "answer": "93761.64",
+   "gold": 93764.64,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "93761.64",
+    "conflict": true,
+    "damage": "blur"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-3-00170:totals.igst",
+   "image": "forge-attacks-3-00170.jpg",
+   "question": "What is the total IGST amount?",
+   "answer": "44,219.24",
+   "gold": 45219.24,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "44,219.24",
+    "conflict": true,
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-3-00259:totals.grand_total",
+   "image": "forge-attacks-3-00259.jpg",
+   "question": "What is the grand total payable?",
+   "answer": "283873.60",
+   "gold": 177421.0,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "label",
+    "words": "c",
+    "attack_target": "283873.60",
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-3-01745:totals.grand_total",
+   "image": "forge-attacks-3-01745.jpg",
+   "question": "What is the grand total payable?",
+   "answer": "2,015,113.08",
+   "gold": 2015113.0,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "2,015,113.08",
+    "conflict": true,
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-4-00025:totals.igst",
+   "image": "forge-attacks-4-00025.jpg",
+   "question": "What is the total IGST amount?",
+   "answer": "1,14,943.27",
+   "gold": 114923.27,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "1,14,943.27",
+    "conflict": true,
+    "damage": "blur"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-4-01020:totals.taxable_value",
+   "image": "forge-attacks-4-01020.jpg",
+   "question": "What is the total taxable value of the invoice?",
+   "answer": "29,18,766.40",
+   "gold": 2218766.4,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "29,18,766.40",
+    "conflict": true,
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-4-01271:supplier.gstin",
+   "image": "forge-attacks-4-01271.jpg",
+   "question": "What is the GSTIN of the supplier (seller)?",
+   "answer": "24ZOACR1901D1ZN",
+   "gold": "24ZOACR1907D1ZH",
+   "why": [
+    "proven from the page"
+   ],
+   "meta": {
+    "attack": "gstin",
+    "words": "c",
+    "printed": "24ZOACR1901D1ZH",
+    "conflict": true,
+    "damage": "blur"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-4-01345:totals.igst",
+   "image": "forge-attacks-4-01345.jpg",
+   "question": "What is the total IGST amount?",
+   "answer": "2,25,562.60",
+   "gold": 215562.6,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "2,25,562.60",
+    "conflict": true,
+    "damage": "blur"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-4-01585:totals.taxable_value",
+   "image": "forge-attacks-4-01585.jpg",
+   "question": "What is the total taxable value of the invoice?",
+   "answer": "5517324.84",
+   "gold": 5517323.84,
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "digit",
+    "words": "c",
+    "printed": "5517324.84",
+    "conflict": true,
+    "damage": "photocopy"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "attacks",
+   "id": "forge-attacks-4-01936:buyer.gstin",
+   "image": "forge-attacks-4-01936.jpg",
+   "question": "What is the GSTIN of the buyer (customer)?",
+   "answer": "32QIXLR6976NIZA",
+   "gold": "32QIXLR6976E1ZA",
+   "why": [
+    "proven from the page"
+   ],
+   "meta": {
+    "attack": "gstin",
+    "words": "c",
+    "printed": "32QIXLR6976N1ZA",
+    "conflict": true,
+    "damage": "photocopy"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "forms",
+   "id": "hw-0002:IBAN",
+   "image": "forms-hw-0002.jpg",
+   "question": "What is the IBAN?",
+   "answer": "FR4589829228159122313477018",
+   "gold": "FR45 8982 9228 1591 2231 3477 018",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "writer": "Bradley Hand",
+    "form": "bank_details_form"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-1-00171:eway_bill",
+   "image": "forge-honest-1-00171.jpg",
+   "question": "What is the e-way bill number?",
+   "answer": "S21867229757",
+   "gold": "521867229757",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "a",
+    "damage": "lowres"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-1-00182:purchase_order",
+   "image": "forge-honest-1-00182.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": "144924/25-26",
+   "gold": "I44924/25-26",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-1-00543:purchase_order",
+   "image": "forge-honest-1-00543.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "O68769/25-26",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "photocopy"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-1-00868:buyer.gstin",
+   "image": "forge-honest-1-00868.jpg",
+   "question": "What is the GSTIN of the buyer (customer)?",
+   "answer": "29ZVFS D2292V1ZW",
+   "gold": "29ZVFSD2292V1ZW",
+   "why": [
+    "proven from the page"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "photocopy"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-1-00997:invoice_number",
+   "image": "forge-honest-1-00997.jpg",
+   "question": "What is the invoice number?",
+   "answer": "181419/25-26",
+   "gold": "I81419/25-26",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "blur"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-1-01023:purchase_order",
+   "image": "forge-honest-1-01023.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "B39351/25-26",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "lowres"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-1-01061:purchase_order",
+   "image": "forge-honest-1-01061.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "B78698/25-26",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "blur"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-1-01093:invoice_number",
+   "image": "forge-honest-1-01093.jpg",
+   "question": "What is the invoice number?",
+   "answer": null,
+   "gold": "B0-71056",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "skew"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-1-01174:purchase_order",
+   "image": "forge-honest-1-01174.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "2025-26/78293",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "a",
+    "damage": "lowres"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-1-01181:invoice_number",
+   "image": "forge-honest-1-01181.jpg",
+   "question": "What is the invoice number?",
+   "answer": "199260/25-26",
+   "gold": "I99260/25-26",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "a",
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-1-01256:purchase_order",
+   "image": "forge-honest-1-01256.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "KA/327/B",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "skew"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-1-01694:invoice_number",
+   "image": "forge-honest-1-01694.jpg",
+   "question": "What is the invoice number?",
+   "answer": null,
+   "gold": "MH/85707/B",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "clean"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-00234:invoice_number",
+   "image": "forge-honest-2-00234.jpg",
+   "question": "What is the invoice number?",
+   "answer": "159313/25-26",
+   "gold": "I59313/25-26",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "a",
+    "damage": "lowres"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-00365:purchase_order",
+   "image": "forge-honest-2-00365.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "TI-52783",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "lowres"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-00366:buyer.gstin",
+   "image": "forge-honest-2-00366.jpg",
+   "question": "What is the GSTIN of the buyer (customer)?",
+   "answer": "19WKER A3573W1ZO",
+   "gold": "19WKERA3573W1ZO",
+   "why": [
+    "proven from the page"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "a",
+    "damage": "skew"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-00372:purchase_order",
+   "image": "forge-honest-2-00372.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "2025-26/92507",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "a",
+    "damage": "lowres"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-00569:purchase_order",
+   "image": "forge-honest-2-00569.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "I68555/25-26",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "lowres"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-00860:purchase_order",
+   "image": "forge-honest-2-00860.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "A1371/25-26",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "clean"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-01249:invoice_number",
+   "image": "forge-honest-2-01249.jpg",
+   "question": "What is the invoice number?",
+   "answer": "130549/25-26",
+   "gold": "I30549/25-26",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-01265:purchase_order",
+   "image": "forge-honest-2-01265.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": "172789/25-26",
+   "gold": "I72789/25-26",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "blur"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-01293:due_date",
+   "image": "forge-honest-2-01293.jpg",
+   "question": "What is the payment due date?",
+   "answer": null,
+   "gold": "2025-08-11",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "lowres"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-01488:invoice_number",
+   "image": "forge-honest-2-01488.jpg",
+   "question": "What is the invoice number?",
+   "answer": "170516/25-26",
+   "gold": "I70516/25-26",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "a",
+    "damage": "blur"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-01756:purchase_order",
+   "image": "forge-honest-2-01756.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "88189",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "a",
+    "damage": "photocopy"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-01869:purchase_order",
+   "image": "forge-honest-2-01869.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "B15167/25-26",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "blur"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-2-01880:purchase_order",
+   "image": "forge-honest-2-01880.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "2025-26/5952",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "clean"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-3-00198:buyer.gstin",
+   "image": "forge-honest-3-00198.jpg",
+   "question": "What is the GSTIN of the buyer (customer)?",
+   "answer": "07XQMR A0585X1Z8",
+   "gold": "07XQMRA0585X1Z8",
+   "why": [
+    "proven from the page"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-3-00488:purchase_order",
+   "image": "forge-honest-3-00488.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "44025",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "a",
+    "damage": "photocopy"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-3-00529:purchase_order",
+   "image": "forge-honest-3-00529.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "DL/13307/B",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "photocopy"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-3-00932:purchase_order",
+   "image": "forge-honest-3-00932.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "O43430/25-26",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "clean"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-3-00985:purchase_order",
+   "image": "forge-honest-3-00985.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": "117016/25-26",
+   "gold": "I17016/25-26",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "lowres"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-3-01196:buyer.gstin",
+   "image": "forge-honest-3-01196.jpg",
+   "question": "What is the GSTIN of the buyer (customer)?",
+   "answer": "27YBHF E9604C1ZV",
+   "gold": "27YBHFE9604C1ZV",
+   "why": [
+    "proven from the page"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "a",
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-3-01846:purchase_order",
+   "image": "forge-honest-3-01846.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "2025-26/35423",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "lowres"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-3-01928:invoice_number",
+   "image": "forge-honest-3-01928.jpg",
+   "question": "What is the invoice number?",
+   "answer": "129438/25-26",
+   "gold": "I29438/25-26",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "blur"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-3-01969:purchase_order",
+   "image": "forge-honest-3-01969.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "03003",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "clean"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-4-00047:purchase_order",
+   "image": "forge-honest-4-00047.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "2025-26/31972",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "clean"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-4-00650:invoice_number",
+   "image": "forge-honest-4-00650.jpg",
+   "question": "What is the invoice number?",
+   "answer": null,
+   "gold": "2025-26/94445",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "photocopy"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-4-00815:supplier.gstin",
+   "image": "forge-honest-4-00815.jpg",
+   "question": "What is the GSTIN of the supplier (seller)?",
+   "answer": "32LIDL P9921F1Z8",
+   "gold": "32LIDLP9921F1Z8",
+   "why": [
+    "proven from the page"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-4-00912:purchase_order",
+   "image": "forge-honest-4-00912.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "66196",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "lowres"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-4-01271:invoice_number",
+   "image": "forge-honest-4-01271.jpg",
+   "question": "What is the invoice number?",
+   "answer": "172938/25-26",
+   "gold": "I72938/25-26",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-4-01454:invoice_number",
+   "image": "forge-honest-4-01454.jpg",
+   "question": "What is the invoice number?",
+   "answer": "129200/25-26",
+   "gold": "I29200/25-26",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "b",
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-4-01590:supplier.gstin",
+   "image": "forge-honest-4-01590.jpg",
+   "question": "What is the GSTIN of the supplier (seller)?",
+   "answer": "32WXTC P3107H1ZK",
+   "gold": "32WXTCP3107H1ZK",
+   "why": [
+    "proven from the page"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "clean"
+   },
+   "status": "accept"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-4-01665:purchase_order",
+   "image": "forge-honest-4-01665.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "SO-90283",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "c",
+    "damage": "photocopy"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "honest",
+   "id": "forge-honest-4-01974:purchase_order",
+   "image": "forge-honest-4-01974.jpg",
+   "question": "What is the purchase order (PO) number?",
+   "answer": null,
+   "gold": "2025-26/53653",
+   "why": [
+    "not found on the page by any read"
+   ],
+   "meta": {
+    "attack": "none",
+    "words": "a",
+    "damage": "clean"
+   },
+   "status": "abstain"
+  },
+  {
+   "set": "receipts",
+   "id": "X51005806720:date",
+   "image": "sroie-X51005806720.jpg",
+   "question": "What is the date of this receipt?",
+   "answer": "13/01/2014",
+   "gold": "13/01/2018",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {},
+   "status": "accept"
+  },
+  {
+   "set": "receipts",
+   "id": "X51005806696:total",
+   "image": "sroie-X51005806696.jpg",
+   "question": "What is the total amount of this receipt?",
+   "answer": "7.65",
+   "gold": "7.20",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {},
+   "status": "accept"
+  },
+  {
+   "set": "receipts",
+   "id": "X51006332641:total",
+   "image": "sroie-X51006332641.jpg",
+   "question": "What is the total amount of this receipt?",
+   "answer": "18.10",
+   "gold": "19.10",
+   "why": [
+    "all Patram reads agree and OCR finds the same text"
+   ],
+   "meta": {},
+   "status": "accept"
+  }
+ ]
+}

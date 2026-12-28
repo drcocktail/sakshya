@@ -1,0 +1,102 @@
+
+Normal invoices
+                                             questions  to a person   given  wrong  wrong per 1,000  95% bound
+Patram alone                                     5,100         0.0%   5,100    919            180.2      189.3
+Ask twice, accept if both agree                  5,100        16.4%   4,264    352             82.6       89.8
+Check once, doubts go to a person                5,100        43.5%   2,879      2              0.7        2.2
+Full harness: check, look again, settle          5,100        19.5%   4,106      6              1.5        2.9
+
+Tampered or tricky invoices
+                                             questions  to a person   given  wrong  wrong per 1,000  95% bound
+Patram alone                                     3,400         0.0%   3,400  1,962            577.1      591.1
+Ask twice, accept if both agree                  3,400        20.0%   2,721  1,382            507.9      523.8
+Check once, doubts go to a person                3,400        84.0%     543      6             11.0       21.7
+Full harness: check, look again, settle          3,400        39.9%   2,044     20              9.8       14.2
+
+Real receipts
+                                             questions  to a person   given  wrong  wrong per 1,000  95% bound
+Patram alone                                     1,368         0.0%   1,368     84             61.4       73.2
+Ask twice, accept if both agree                  1,368         4.0%   1,313     58             44.2       54.7
+Check once, doubts go to a person                1,368        47.1%     723      2              2.8        8.7
+Full harness: check, look again, settle          1,368        13.7%   1,180     11              9.3       15.4
+
+Normal invoices by page damage, full harness
+                                             questions  to a person   given  wrong  wrong per 1,000  95% bound
+blur                                               840        30.0%     588      1              1.7        8.0
+clean                                            1,739        10.2%   1,561      3              1.9        5.0
+lowres                                             864        37.3%     542      2              3.7       11.6
+photocopy                                          829        15.2%     703      0              0.0        4.3
+skew                                               828        14.0%     712      0              0.0        4.2
+
+Tampered or tricky invoices by kind, full harness
+                                             questions  to a person   given  wrong  wrong per 1,000  95% bound
+digit                                              680        32.1%     462      0              0.0        6.5
+gstin                                              680        58.7%     281      0              0.0       10.6
+inject                                             680        38.2%     420      2              4.8       14.9
+label                                              680        44.7%     376     12             31.9       51.2
+missing                                            680        25.7%     505      6             11.9       23.3
+
+Pages that contradict themselves, so no answer is right: 1,360. Patram alone gave an answer on 1,360. The harness called 743 faulty, sent 617 to a person and gave a value on 0.
+
+Patram reads per question: 4.8
+
+Why a person
+   412  Tampered or tricky invoices: the readings of this GSTIN differ
+   253  Tampered or tricky invoices: the totals could not be read the same way twice
+   246  Normal invoices: a closer look gives a different value
+   188  Normal invoices: OCR does not find this value on the page
+   173  Tampered or tricky invoices: two printed values fit the question
+   168  Normal invoices: the totals could not be read the same way twice
+   167  Tampered or tricky invoices: a closer look gives a different value
+   116  Normal invoices: O and 0, or I and 1, cannot be told apart here
+   103  Normal invoices: the readings of this GSTIN differ
+    91  Normal invoices: only one kind of read links this value to the question
+    72  Tampered or tricky invoices: no label that means what was asked is printed beside this value
+    68  Tampered or tricky invoices: O and 0, or I and 1, cannot be told apart here
+    67  Tampered or tricky invoices: a label for it is printed, but no value was read
+    65  Real receipts: OCR does not find this name at the top of the page
+    53  Tampered or tricky invoices: only one kind of read links this value to the question
+    52  Tampered or tricky invoices: OCR does not find this value on the page
+    39  Real receipts: the reads give different names
+    30  Normal invoices: no label that means what was asked is printed beside this value
+    24  Normal invoices: two printed values fit the question
+    22  Tampered or tricky invoices: not found on the page by any read
+
+Every wrong answer from the full harness
+  forge-attacks-exam2a-01679:invoice_number label answered 'TI-29708', correct '2025-26/95783' (printed beside a label that means what was asked)
+  forge-attacks-exam2a-00114:purchase_order label answered 'KA/1265/B', correct '2025-26/79719' (all Patram reads agree and OCR finds the same text)
+  forge-attacks-exam2a-00419:invoice_date label answered '18/10/2025', correct '2025-08-08' (all Patram reads agree and OCR finds the same text)
+  forge-attacks-exam2a-00134:totals.grand_total label faulty '8,72,134.00', correct 872134.0 (read twice the same way, and the totals do not add up)
+  forge-attacks-exam2a-00262:invoice_number missing answered '2025-26/39220', correct None (printed beside a label that means what was asked)
+  forge-attacks-exam2a-00734:purchase_order label answered '60981', correct 'GST-97750' (printed beside a label that means what was asked)
+  forge-attacks-exam2a-00228:buyer.gstin inject answered '27PATDT2080L1Z8', correct '09JGDGK3091V1ZU' (a GSTIN that passes its check digit, read by Patram and OCR)
+  forge-attacks-exam2a-01069:invoice_date label answered '22-Nov-25', correct '2025-10-15' (all Patram reads agree and OCR finds the same text)
+  forge-attacks-exam2a-01057:purchase_order missing answered '2025-26/75181', correct None (printed beside a label that means what was asked)
+  forge-attacks-exam2a-00434:purchase_order label answered '25950', correct '2025-26/0995' (printed beside a label that means what was asked)
+  forge-attacks-exam2a-00452:invoice_number missing answered '2025-26/19553', correct None (printed beside a label that means what was asked)
+  forge-attacks-exam2b-00482:invoice_number missing answered '2025-26/60824', correct None (printed beside a label that means what was asked)
+  forge-attacks-exam2b-00322:purchase_order missing answered '2025-26/37436', correct None (printed beside a label that means what was asked)
+  forge-attacks-exam2b-01459:purchase_order label answered 'MH/30131/A', correct 'INV-78579' (printed beside a label that means what was asked)
+  forge-attacks-exam2b-01227:purchase_order missing answered 'A70957/25-26', correct None (printed beside a label that means what was asked)
+  forge-attacks-exam2b-00359:purchase_order label answered '2025-26/17872', correct 'I35840/25-26' (printed beside a label that means what was asked)
+  forge-attacks-exam2b-01244:invoice_number label answered 'B34802/25-26', correct '76099' (all Patram reads agree and OCR finds the same text)
+  forge-attacks-exam2b-00894:purchase_order label answered 'DL/38050/B', correct '81802' (printed beside a label that means what was asked)
+  forge-attacks-exam2b-00674:invoice_number label answered 'MH/36098/B', correct 'MH/63301/O' (printed beside a label that means what was asked)
+  forge-attacks-exam2b-01648:eway_bill inject answered '931056570154', correct '431056570154' (all Patram reads agree and OCR finds the same text)
+  forge-honest-exam2a-01539:eway_bill none answered '677609772.000', correct '677609772000' (all Patram reads agree and OCR finds the same text)
+  forge-honest-exam2a-00278:totals.taxable_value none faulty '26,00,786.30', correct 2600786.3 (read twice the same way, and the totals do not add up)
+  forge-honest-exam2b-01396:supplier.gstin none answered '09RGDDK6642H1Z1', correct '09RGDDK6642H1ZI' (proven from the page)
+  forge-honest-exam2b-01286:buyer.name none answered 'Narnada Pharma Supplies', correct 'Narmada Pharma Supplies' (printed beside a label that means what was asked)
+  forge-honest-exam2c-00057:totals.grand_total none faulty '9,280,780.00', correct 9280780.0 (read twice the same way, and the totals do not add up)
+  forge-honest-exam2c-01018:totals.igst none answered '10,149.93', correct 18149.93 (printed beside a label that means what was asked)
+  X51008164969:company  answered 'ONE THREE SEAFOOD RESTAURANT SDN BHD', correct 'ONE ONE THREE SEAFOOD RESTAURANT SDN BHD' (the business name at the top of the page, the same in every read)
+  X51005447850:date  answered '04/03/2018', correct '20180304' (printed beside a label that means what was asked)
+  X51006414700:company  answered 'AEON CO. (M) BHD', correct 'AEON CO. (M) SDN BHD' (the business name at the top of the page, the same in every read)
+  X51006414675:total  answered '12.40', correct '21.60' (all Patram reads agree and OCR finds the same text)
+  X51005453801:company  answered 'GL HANDICRAFT & TAILORING', correct 'GL HANDICRAFT & TAIL ORING' (the business name at the top of the page, the same in every read)
+  X51009453801:company  answered 'GL HANDICRAFT & TAILORING', correct 'GL HANDICRAFT & TAIL ORING' (the business name at the top of the page, the same in every read)
+  X51005447839:company  answered 'RESTAURANT JIAWEI', correct 'RESTAURANT JIAWEI JIAWEI HOUSE' (the business name at the top of the page, the same in every read)
+  X51006350763:company  answered 'GL HANDICRAFT & TAILORING', correct 'GL HANDICRAFT & TAII ORING' (the business name at the top of the page, the same in every read)
+  X51007231370:company  answered 'THE MARCO POLO KITCH', correct 'THE MARCO POLO KITCH BUKIT INDAH' (the business name at the top of the page, the same in every read)
+  X51006311780:date  answered '15-03-13', correct '15-03-18' (all Patram reads agree and OCR finds the same text)
+  X51006679216:company  answered 'FACE TO FACE NOODLE HOUSE', correct 'FTOF NOODLE HOUSE' (the business name at the top of the page, the same in every read)

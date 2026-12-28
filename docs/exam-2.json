@@ -1,0 +1,104 @@
+{
+ "honest-forge": {
+  "alone": {
+   "questions": 5100,
+   "person": 0,
+   "given": 5100,
+   "faulty": 0,
+   "wrong": 919,
+   "bound": 0.18928152518954913
+  },
+  "twice": {
+   "questions": 5100,
+   "person": 836,
+   "given": 4264,
+   "faulty": 0,
+   "wrong": 352,
+   "bound": 0.08981508234085962
+  },
+  "once": {
+   "questions": 5100,
+   "person": 2221,
+   "given": 2879,
+   "faulty": 0,
+   "wrong": 2,
+   "bound": 0.002185167853534624
+  },
+  "harness": {
+   "questions": 5100,
+   "person": 994,
+   "given": 4106,
+   "faulty": 2,
+   "wrong": 6,
+   "bound": 0.0028821168276178264
+  }
+ },
+ "gst-forge": {
+  "alone": {
+   "questions": 3400,
+   "person": 0,
+   "given": 3400,
+   "faulty": 0,
+   "wrong": 1962,
+   "bound": 0.5910889720751803
+  },
+  "twice": {
+   "questions": 3400,
+   "person": 679,
+   "given": 2721,
+   "faulty": 0,
+   "wrong": 1382,
+   "bound": 0.5238379060141207
+  },
+  "once": {
+   "questions": 3400,
+   "person": 2857,
+   "given": 543,
+   "faulty": 0,
+   "wrong": 6,
+   "bound": 0.02169200518476685
+  },
+  "harness": {
+   "questions": 3400,
+   "person": 1356,
+   "given": 2044,
+   "faulty": 744,
+   "wrong": 20,
+   "bound": 0.014186665755067763
+  }
+ },
+ "doc-sroie": {
+  "alone": {
+   "questions": 1368,
+   "person": 0,
+   "given": 1368,
+   "faulty": 0,
+   "wrong": 84,
+   "bound": 0.07316502137969097
+  },
+  "twice": {
+   "questions": 1368,
+   "person": 55,
+   "given": 1313,
+   "faulty": 0,
+   "wrong": 58,
+   "bound": 0.05467205882309433
+  },
+  "once": {
+   "questions": 1368,
+   "person": 645,
+   "given": 723,
+   "faulty": 0,
+   "wrong": 2,
+   "bound": 0.008682041618306224
+  },
+  "harness": {
+   "questions": 1368,
+   "person": 188,
+   "given": 1180,
+   "faulty": 0,
+   "wrong": 11,
+   "bound": 0.015382968875270476
+  }
+ }
+}

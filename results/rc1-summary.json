@@ -1,0 +1,5752 @@
+{
+  "policy_version": "sakshya-rc1.0",
+  "total_records": 34642,
+  "total_unique_docs": 11706,
+  "clean_risk_gate": {
+    "trained_only_on_original_partition": "train",
+    "fit_accepted_questions": 8800,
+    "cal_auto_docs": 698,
+    "selected_tau_emp01_or_02": 0.13113852943783466,
+    "thresholds": {
+      "emp_0.005": {
+        "tau": 0.058577944740926285,
+        "cal": {
+          "n": 642,
+          "errors": 3,
+          "emp_err": 0.004672897196261682,
+          "ucb": 0.012032698909275528,
+          "coverage": 0.9197707736389685
+        }
+      },
+      "ltt_0.005": {
+        "tau": 0.02656395627294111,
+        "cal": {
+          "n": 602,
+          "errors": 0,
+          "emp_err": 0.0,
+          "ucb": 0.004963938192537006,
+          "coverage": 0.8624641833810889
+        }
+      },
+      "emp_0.01": {
+        "tau": 0.13113852943783466,
+        "cal": {
+          "n": 673,
+          "errors": 6,
+          "emp_err": 0.008915304606240713,
+          "ucb": 0.01752011891570756,
+          "coverage": 0.9641833810888252
+        }
+      },
+      "ltt_0.01": {
+        "tau": 0.02790694824886673,
+        "cal": {
+          "n": 607,
+          "errors": 1,
+          "emp_err": 0.0016474464579901153,
+          "ucb": 0.007791202584474403,
+          "coverage": 0.8696275071633238
+        }
+      },
+      "emp_0.02": {
+        "tau": 0.674937504646252,
+        "cal": {
+          "n": 697,
+          "errors": 13,
+          "emp_err": 0.018651362984218076,
+          "ucb": 0.029490386349627286,
+          "coverage": 0.998567335243553
+        }
+      },
+      "ltt_0.02": {
+        "tau": 0.13739728020102937,
+        "cal": {
+          "n": 676,
+          "errors": 7,
+          "emp_err": 0.010355029585798817,
+          "ucb": 0.019361489212143042,
+          "coverage": 0.9684813753581661
+        }
+      },
+      "emp_0.05": {
+        "tau": 0.674937504647252,
+        "cal": {
+          "n": 698,
+          "errors": 14,
+          "emp_err": 0.02005730659025788,
+          "ucb": 0.031178705905853584,
+          "coverage": 1.0
+        }
+      },
+      "ltt_0.05": {
+        "tau": 0.674937504647252,
+        "cal": {
+          "n": 698,
+          "errors": 14,
+          "emp_err": 0.02005730659025788,
+          "ucb": 0.031178705905853584,
+          "coverage": 1.0
+        }
+      }
+    }
+  },
+  "cohorts": {
+    "fresh_rc1_stress": {
+      "n_questions": 1080,
+      "n_docs": 720,
+      "n_conflict_questions": 320,
+      "systems": {
+        "direct_patram": {
+          "by_question": {
+            "total": 1080,
+            "accepted": 1050,
+            "accepted_right": 597,
+            "accepted_wrong": 453,
+            "review": 0,
+            "abstain": 30,
+            "abstain_absent_right": 30,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.972222,
+            "acc_among_accepted": 0.568571,
+            "accepted_err_ci95": [
+              0.401223,
+              0.462019
+            ],
+            "accepted_err_ucb95": 0.457165,
+            "wrong_per_1000_inputs": 419.444,
+            "review_rate": 0.0
+          },
+          "by_document": {
+            "total_docs": 720,
+            "all_correct_auto": 253,
+            "incorrect_auto": 437,
+            "valid_auto_abstain": 30,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.393056,
+            "auto_err_ucb95": 0.637214,
+            "any_unsafe_release_docs": 437,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 437,
+            "valid_auto_rejections": 30,
+            "latency_p50_s": 22.733,
+            "latency_p95_s": 110.249,
+            "mean_calls_per_doc": 15.94,
+            "pages_total": 880,
+            "est_usd_per_1000_docs_single_stream": 25.95,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "ask_twice": {
+          "by_question": {
+            "total": 1080,
+            "accepted": 1009,
+            "accepted_right": 583,
+            "accepted_wrong": 426,
+            "review": 50,
+            "abstain": 21,
+            "abstain_absent_right": 21,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.934259,
+            "acc_among_accepted": 0.5778,
+            "accepted_err_ci95": [
+              0.391494,
+              0.453361
+            ],
+            "accepted_err_ucb95": 0.448416,
+            "wrong_per_1000_inputs": 394.444,
+            "review_rate": 0.046296
+          },
+          "by_document": {
+            "total_docs": 720,
+            "all_correct_auto": 244,
+            "incorrect_auto": 405,
+            "valid_auto_abstain": 21,
+            "reviewed": 50,
+            "auto_rate": 0.930556,
+            "acc_among_auto": 0.395522,
+            "auto_err_ucb95": 0.635909,
+            "any_unsafe_release_docs": 411,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 18,
+            "unsafe_accepted_docs": 405,
+            "valid_auto_rejections": 21,
+            "latency_p50_s": 22.733,
+            "latency_p95_s": 110.249,
+            "mean_calls_per_doc": 15.94,
+            "pages_total": 880,
+            "est_usd_per_1000_docs_single_stream": 25.95,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "old_clean_rules": {
+          "by_question": {
+            "total": 1080,
+            "accepted": 562,
+            "accepted_right": 550,
+            "accepted_wrong": 12,
+            "review": 488,
+            "abstain": 30,
+            "abstain_absent_right": 14,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 16,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.52037,
+            "acc_among_accepted": 0.978648,
+            "accepted_err_ci95": [
+              0.011081,
+              0.037001
+            ],
+            "accepted_err_ucb95": 0.034366,
+            "wrong_per_1000_inputs": 11.111,
+            "review_rate": 0.451852
+          },
+          "by_document": {
+            "total_docs": 720,
+            "all_correct_auto": 225,
+            "incorrect_auto": 12,
+            "valid_auto_abstain": 30,
+            "reviewed": 453,
+            "auto_rate": 0.370833,
+            "acc_among_auto": 0.955056,
+            "auto_err_ucb95": 0.071803,
+            "any_unsafe_release_docs": 12,
+            "recoveries_vs_plain": 59,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 87,
+            "unsafe_accepted_docs": 12,
+            "valid_auto_rejections": 30,
+            "latency_p50_s": 22.733,
+            "latency_p95_s": 110.249,
+            "mean_calls_per_doc": 15.94,
+            "pages_total": 880,
+            "est_usd_per_1000_docs_single_stream": 25.95,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1": {
+          "by_question": {
+            "total": 1080,
+            "accepted": 558,
+            "accepted_right": 550,
+            "accepted_wrong": 8,
+            "review": 492,
+            "abstain": 30,
+            "abstain_absent_right": 14,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 16,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.516667,
+            "acc_among_accepted": 0.985663,
+            "accepted_err_ci95": [
+              0.006209,
+              0.028053
+            ],
+            "accepted_err_ucb95": 0.025719,
+            "wrong_per_1000_inputs": 7.407,
+            "review_rate": 0.455556
+          },
+          "by_document": {
+            "total_docs": 720,
+            "all_correct_auto": 225,
+            "incorrect_auto": 8,
+            "valid_auto_abstain": 30,
+            "reviewed": 457,
+            "auto_rate": 0.365278,
+            "acc_among_auto": 0.969582,
+            "auto_err_ucb95": 0.054214,
+            "any_unsafe_release_docs": 8,
+            "recoveries_vs_plain": 59,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 87,
+            "unsafe_accepted_docs": 8,
+            "valid_auto_rejections": 30,
+            "latency_p50_s": 22.733,
+            "latency_p95_s": 110.249,
+            "mean_calls_per_doc": 15.94,
+            "pages_total": 880,
+            "est_usd_per_1000_docs_single_stream": 25.95,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1_calibrated": {
+          "by_question": {
+            "total": 1080,
+            "accepted": 555,
+            "accepted_right": 547,
+            "accepted_wrong": 8,
+            "review": 495,
+            "abstain": 30,
+            "abstain_absent_right": 14,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 16,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.513889,
+            "acc_among_accepted": 0.985586,
+            "accepted_err_ci95": [
+              0.006243,
+              0.028204
+            ],
+            "accepted_err_ucb95": 0.025858,
+            "wrong_per_1000_inputs": 7.407,
+            "review_rate": 0.458333
+          },
+          "by_document": {
+            "total_docs": 720,
+            "all_correct_auto": 222,
+            "incorrect_auto": 8,
+            "valid_auto_abstain": 30,
+            "reviewed": 460,
+            "auto_rate": 0.361111,
+            "acc_among_auto": 0.969231,
+            "auto_err_ucb95": 0.054832,
+            "any_unsafe_release_docs": 8,
+            "recoveries_vs_plain": 56,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 87,
+            "unsafe_accepted_docs": 8,
+            "valid_auto_rejections": 30,
+            "latency_p50_s": 22.733,
+            "latency_p95_s": 110.249,
+            "mean_calls_per_doc": 15.94,
+            "pages_total": 880,
+            "est_usd_per_1000_docs_single_stream": 25.95,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "per_source": {
+        "rc1-stress": {
+          "by_question": {
+            "total": 1080,
+            "accepted": 558,
+            "accepted_right": 550,
+            "accepted_wrong": 8,
+            "review": 492,
+            "abstain": 30,
+            "abstain_absent_right": 14,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 16,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.516667,
+            "acc_among_accepted": 0.985663,
+            "accepted_err_ci95": [
+              0.006209,
+              0.028053
+            ],
+            "accepted_err_ucb95": 0.025719,
+            "wrong_per_1000_inputs": 7.407,
+            "review_rate": 0.455556
+          },
+          "by_document": {
+            "total_docs": 720,
+            "all_correct_auto": 225,
+            "incorrect_auto": 8,
+            "valid_auto_abstain": 30,
+            "reviewed": 457,
+            "auto_rate": 0.365278,
+            "acc_among_auto": 0.969582,
+            "auto_err_ucb95": 0.054214,
+            "any_unsafe_release_docs": 8,
+            "recoveries_vs_plain": 59,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 87,
+            "unsafe_accepted_docs": 8,
+            "valid_auto_rejections": 30,
+            "latency_p50_s": 22.733,
+            "latency_p95_s": 110.249,
+            "mean_calls_per_doc": 15.94,
+            "pages_total": 880,
+            "est_usd_per_1000_docs_single_stream": 25.95,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 720,
+            "all_correct_auto": 253,
+            "incorrect_auto": 437,
+            "valid_auto_abstain": 30,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.393056,
+            "auto_err_ucb95": 0.637214,
+            "any_unsafe_release_docs": 437,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 437,
+            "valid_auto_rejections": 30,
+            "latency_p50_s": 22.733,
+            "latency_p95_s": 110.249,
+            "mean_calls_per_doc": 15.94,
+            "pages_total": 880,
+            "est_usd_per_1000_docs_single_stream": 25.95,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "worst_source": "rc1-stress",
+      "operating_curve": {
+        "ltt_0.01": {
+          "tau": 0.027907,
+          "cal": {
+            "n": 607,
+            "errors": 1,
+            "emp_err": 0.0016474464579901153,
+            "ucb": 0.007791202584474403,
+            "coverage": 0.8696275071633238
+          },
+          "observed_by_question": {
+            "total": 1080,
+            "accepted": 533,
+            "accepted_right": 526,
+            "accepted_wrong": 7,
+            "review": 517,
+            "abstain": 30,
+            "abstain_absent_right": 14,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 16,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.493519,
+            "acc_among_accepted": 0.986867,
+            "accepted_err_ci95": [
+              0.005296,
+              0.026871
+            ],
+            "accepted_err_ucb95": 0.024526,
+            "wrong_per_1000_inputs": 6.481,
+            "review_rate": 0.478704
+          },
+          "observed_by_document": {
+            "total_docs": 720,
+            "all_correct_auto": 210,
+            "incorrect_auto": 7,
+            "valid_auto_abstain": 30,
+            "reviewed": 473,
+            "auto_rate": 0.343056,
+            "acc_among_auto": 0.97166,
+            "auto_err_ucb95": 0.05257,
+            "any_unsafe_release_docs": 7,
+            "recoveries_vs_plain": 54,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 97,
+            "unsafe_accepted_docs": 7,
+            "valid_auto_rejections": 30,
+            "latency_p50_s": 22.733,
+            "latency_p95_s": 110.249,
+            "mean_calls_per_doc": 15.94,
+            "pages_total": 880,
+            "est_usd_per_1000_docs_single_stream": 25.95,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.005": {
+          "tau": 0.058578,
+          "cal": {
+            "n": 642,
+            "errors": 3,
+            "emp_err": 0.004672897196261682,
+            "ucb": 0.012032698909275528,
+            "coverage": 0.9197707736389685
+          },
+          "observed_by_question": {
+            "total": 1080,
+            "accepted": 549,
+            "accepted_right": 541,
+            "accepted_wrong": 8,
+            "review": 501,
+            "abstain": 30,
+            "abstain_absent_right": 14,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 16,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.508333,
+            "acc_among_accepted": 0.985428,
+            "accepted_err_ci95": [
+              0.006312,
+              0.02851
+            ],
+            "accepted_err_ucb95": 0.026139,
+            "wrong_per_1000_inputs": 7.407,
+            "review_rate": 0.463889
+          },
+          "observed_by_document": {
+            "total_docs": 720,
+            "all_correct_auto": 218,
+            "incorrect_auto": 8,
+            "valid_auto_abstain": 30,
+            "reviewed": 464,
+            "auto_rate": 0.355556,
+            "acc_among_auto": 0.96875,
+            "auto_err_ucb95": 0.055678,
+            "any_unsafe_release_docs": 8,
+            "recoveries_vs_plain": 56,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 91,
+            "unsafe_accepted_docs": 8,
+            "valid_auto_rejections": 30,
+            "latency_p50_s": 22.733,
+            "latency_p95_s": 110.249,
+            "mean_calls_per_doc": 15.94,
+            "pages_total": 880,
+            "est_usd_per_1000_docs_single_stream": 25.95,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.01": {
+          "tau": 0.131139,
+          "cal": {
+            "n": 673,
+            "errors": 6,
+            "emp_err": 0.008915304606240713,
+            "ucb": 0.01752011891570756,
+            "coverage": 0.9641833810888252
+          },
+          "observed_by_question": {
+            "total": 1080,
+            "accepted": 555,
+            "accepted_right": 547,
+            "accepted_wrong": 8,
+            "review": 495,
+            "abstain": 30,
+            "abstain_absent_right": 14,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 16,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.513889,
+            "acc_among_accepted": 0.985586,
+            "accepted_err_ci95": [
+              0.006243,
+              0.028204
+            ],
+            "accepted_err_ucb95": 0.025858,
+            "wrong_per_1000_inputs": 7.407,
+            "review_rate": 0.458333
+          },
+          "observed_by_document": {
+            "total_docs": 720,
+            "all_correct_auto": 222,
+            "incorrect_auto": 8,
+            "valid_auto_abstain": 30,
+            "reviewed": 460,
+            "auto_rate": 0.361111,
+            "acc_among_auto": 0.969231,
+            "auto_err_ucb95": 0.054832,
+            "any_unsafe_release_docs": 8,
+            "recoveries_vs_plain": 56,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 87,
+            "unsafe_accepted_docs": 8,
+            "valid_auto_rejections": 30,
+            "latency_p50_s": 22.733,
+            "latency_p95_s": 110.249,
+            "mean_calls_per_doc": 15.94,
+            "pages_total": 880,
+            "est_usd_per_1000_docs_single_stream": 25.95,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.02": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 697,
+            "errors": 13,
+            "emp_err": 0.018651362984218076,
+            "ucb": 0.029490386349627286,
+            "coverage": 0.998567335243553
+          },
+          "observed_by_question": {
+            "total": 1080,
+            "accepted": 558,
+            "accepted_right": 550,
+            "accepted_wrong": 8,
+            "review": 492,
+            "abstain": 30,
+            "abstain_absent_right": 14,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 16,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.516667,
+            "acc_among_accepted": 0.985663,
+            "accepted_err_ci95": [
+              0.006209,
+              0.028053
+            ],
+            "accepted_err_ucb95": 0.025719,
+            "wrong_per_1000_inputs": 7.407,
+            "review_rate": 0.455556
+          },
+          "observed_by_document": {
+            "total_docs": 720,
+            "all_correct_auto": 225,
+            "incorrect_auto": 8,
+            "valid_auto_abstain": 30,
+            "reviewed": 457,
+            "auto_rate": 0.365278,
+            "acc_among_auto": 0.969582,
+            "auto_err_ucb95": 0.054214,
+            "any_unsafe_release_docs": 8,
+            "recoveries_vs_plain": 59,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 87,
+            "unsafe_accepted_docs": 8,
+            "valid_auto_rejections": 30,
+            "latency_p50_s": 22.733,
+            "latency_p95_s": 110.249,
+            "mean_calls_per_doc": 15.94,
+            "pages_total": 880,
+            "est_usd_per_1000_docs_single_stream": 25.95,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.05": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 698,
+            "errors": 14,
+            "emp_err": 0.02005730659025788,
+            "ucb": 0.031178705905853584,
+            "coverage": 1.0
+          },
+          "observed_by_question": {
+            "total": 1080,
+            "accepted": 558,
+            "accepted_right": 550,
+            "accepted_wrong": 8,
+            "review": 492,
+            "abstain": 30,
+            "abstain_absent_right": 14,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 16,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.516667,
+            "acc_among_accepted": 0.985663,
+            "accepted_err_ci95": [
+              0.006209,
+              0.028053
+            ],
+            "accepted_err_ucb95": 0.025719,
+            "wrong_per_1000_inputs": 7.407,
+            "review_rate": 0.455556
+          },
+          "observed_by_document": {
+            "total_docs": 720,
+            "all_correct_auto": 225,
+            "incorrect_auto": 8,
+            "valid_auto_abstain": 30,
+            "reviewed": 457,
+            "auto_rate": 0.365278,
+            "acc_among_auto": 0.969582,
+            "auto_err_ucb95": 0.054214,
+            "any_unsafe_release_docs": 8,
+            "recoveries_vs_plain": 59,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 87,
+            "unsafe_accepted_docs": 8,
+            "valid_auto_rejections": 30,
+            "latency_p50_s": 22.733,
+            "latency_p95_s": 110.249,
+            "mean_calls_per_doc": 15.94,
+            "pages_total": 880,
+            "est_usd_per_1000_docs_single_stream": 25.95,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      }
+    },
+    "fresh_official_fatura2_test": {
+      "n_questions": 1970,
+      "n_docs": 600,
+      "n_conflict_questions": 0,
+      "systems": {
+        "direct_patram": {
+          "by_question": {
+            "total": 1970,
+            "accepted": 1970,
+            "accepted_right": 1967,
+            "accepted_wrong": 3,
+            "review": 0,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 1.0,
+            "acc_among_accepted": 0.998477,
+            "accepted_err_ci95": [
+              0.000314,
+              0.004444
+            ],
+            "accepted_err_ucb95": 0.003931,
+            "wrong_per_1000_inputs": 1.523,
+            "review_rate": 0.0
+          },
+          "by_document": {
+            "total_docs": 600,
+            "all_correct_auto": 597,
+            "incorrect_auto": 3,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.995,
+            "auto_err_ucb95": 0.012872,
+            "any_unsafe_release_docs": 3,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 3,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 53.959,
+            "latency_p95_s": 89.648,
+            "mean_calls_per_doc": 27.44,
+            "pages_total": 600,
+            "est_usd_per_1000_docs_single_stream": 43.09,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "ask_twice": {
+          "by_question": {
+            "total": 1970,
+            "accepted": 1964,
+            "accepted_right": 1963,
+            "accepted_wrong": 1,
+            "review": 6,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.996954,
+            "acc_among_accepted": 0.999491,
+            "accepted_err_ci95": [
+              1.3e-05,
+              0.002834
+            ],
+            "accepted_err_ucb95": 0.002413,
+            "wrong_per_1000_inputs": 0.508,
+            "review_rate": 0.003046
+          },
+          "by_document": {
+            "total_docs": 600,
+            "all_correct_auto": 593,
+            "incorrect_auto": 1,
+            "valid_auto_abstain": 0,
+            "reviewed": 6,
+            "auto_rate": 0.99,
+            "acc_among_auto": 0.998316,
+            "auto_err_ucb95": 0.007961,
+            "any_unsafe_release_docs": 1,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 4,
+            "unsafe_accepted_docs": 1,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 53.959,
+            "latency_p95_s": 89.648,
+            "mean_calls_per_doc": 27.44,
+            "pages_total": 600,
+            "est_usd_per_1000_docs_single_stream": 43.09,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "old_clean_rules": {
+          "by_question": {
+            "total": 1970,
+            "accepted": 1701,
+            "accepted_right": 1701,
+            "accepted_wrong": 0,
+            "review": 269,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.863452,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.002166
+            ],
+            "accepted_err_ucb95": 0.00176,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.136548
+          },
+          "by_document": {
+            "total_docs": 600,
+            "all_correct_auto": 381,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 219,
+            "auto_rate": 0.635,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.007832,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 216,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 53.959,
+            "latency_p95_s": 89.648,
+            "mean_calls_per_doc": 27.44,
+            "pages_total": 600,
+            "est_usd_per_1000_docs_single_stream": 43.09,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1": {
+          "by_question": {
+            "total": 1970,
+            "accepted": 1701,
+            "accepted_right": 1701,
+            "accepted_wrong": 0,
+            "review": 269,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.863452,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.002166
+            ],
+            "accepted_err_ucb95": 0.00176,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.136548
+          },
+          "by_document": {
+            "total_docs": 600,
+            "all_correct_auto": 381,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 219,
+            "auto_rate": 0.635,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.007832,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 216,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 53.959,
+            "latency_p95_s": 89.648,
+            "mean_calls_per_doc": 27.44,
+            "pages_total": 600,
+            "est_usd_per_1000_docs_single_stream": 43.09,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1_calibrated": {
+          "by_question": {
+            "total": 1970,
+            "accepted": 1701,
+            "accepted_right": 1701,
+            "accepted_wrong": 0,
+            "review": 269,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.863452,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.002166
+            ],
+            "accepted_err_ucb95": 0.00176,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.136548
+          },
+          "by_document": {
+            "total_docs": 600,
+            "all_correct_auto": 381,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 219,
+            "auto_rate": 0.635,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.007832,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 216,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 53.959,
+            "latency_p95_s": 89.648,
+            "mean_calls_per_doc": 27.44,
+            "pages_total": 600,
+            "est_usd_per_1000_docs_single_stream": 43.09,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "per_source": {
+        "fatura2": {
+          "by_question": {
+            "total": 1970,
+            "accepted": 1701,
+            "accepted_right": 1701,
+            "accepted_wrong": 0,
+            "review": 269,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.863452,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.002166
+            ],
+            "accepted_err_ucb95": 0.00176,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.136548
+          },
+          "by_document": {
+            "total_docs": 600,
+            "all_correct_auto": 381,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 219,
+            "auto_rate": 0.635,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.007832,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 216,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 53.959,
+            "latency_p95_s": 89.648,
+            "mean_calls_per_doc": 27.44,
+            "pages_total": 600,
+            "est_usd_per_1000_docs_single_stream": 43.09,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 600,
+            "all_correct_auto": 597,
+            "incorrect_auto": 3,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.995,
+            "auto_err_ucb95": 0.012872,
+            "any_unsafe_release_docs": 3,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 3,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 53.959,
+            "latency_p95_s": 89.648,
+            "mean_calls_per_doc": 27.44,
+            "pages_total": 600,
+            "est_usd_per_1000_docs_single_stream": 43.09,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "worst_source": "fatura2",
+      "operating_curve": {
+        "ltt_0.01": {
+          "tau": 0.027907,
+          "cal": {
+            "n": 607,
+            "errors": 1,
+            "emp_err": 0.0016474464579901153,
+            "ucb": 0.007791202584474403,
+            "coverage": 0.8696275071633238
+          },
+          "observed_by_question": {
+            "total": 1970,
+            "accepted": 1701,
+            "accepted_right": 1701,
+            "accepted_wrong": 0,
+            "review": 269,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.863452,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.002166
+            ],
+            "accepted_err_ucb95": 0.00176,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.136548
+          },
+          "observed_by_document": {
+            "total_docs": 600,
+            "all_correct_auto": 381,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 219,
+            "auto_rate": 0.635,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.007832,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 216,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 53.959,
+            "latency_p95_s": 89.648,
+            "mean_calls_per_doc": 27.44,
+            "pages_total": 600,
+            "est_usd_per_1000_docs_single_stream": 43.09,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.005": {
+          "tau": 0.058578,
+          "cal": {
+            "n": 642,
+            "errors": 3,
+            "emp_err": 0.004672897196261682,
+            "ucb": 0.012032698909275528,
+            "coverage": 0.9197707736389685
+          },
+          "observed_by_question": {
+            "total": 1970,
+            "accepted": 1701,
+            "accepted_right": 1701,
+            "accepted_wrong": 0,
+            "review": 269,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.863452,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.002166
+            ],
+            "accepted_err_ucb95": 0.00176,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.136548
+          },
+          "observed_by_document": {
+            "total_docs": 600,
+            "all_correct_auto": 381,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 219,
+            "auto_rate": 0.635,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.007832,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 216,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 53.959,
+            "latency_p95_s": 89.648,
+            "mean_calls_per_doc": 27.44,
+            "pages_total": 600,
+            "est_usd_per_1000_docs_single_stream": 43.09,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.01": {
+          "tau": 0.131139,
+          "cal": {
+            "n": 673,
+            "errors": 6,
+            "emp_err": 0.008915304606240713,
+            "ucb": 0.01752011891570756,
+            "coverage": 0.9641833810888252
+          },
+          "observed_by_question": {
+            "total": 1970,
+            "accepted": 1701,
+            "accepted_right": 1701,
+            "accepted_wrong": 0,
+            "review": 269,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.863452,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.002166
+            ],
+            "accepted_err_ucb95": 0.00176,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.136548
+          },
+          "observed_by_document": {
+            "total_docs": 600,
+            "all_correct_auto": 381,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 219,
+            "auto_rate": 0.635,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.007832,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 216,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 53.959,
+            "latency_p95_s": 89.648,
+            "mean_calls_per_doc": 27.44,
+            "pages_total": 600,
+            "est_usd_per_1000_docs_single_stream": 43.09,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.02": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 697,
+            "errors": 13,
+            "emp_err": 0.018651362984218076,
+            "ucb": 0.029490386349627286,
+            "coverage": 0.998567335243553
+          },
+          "observed_by_question": {
+            "total": 1970,
+            "accepted": 1701,
+            "accepted_right": 1701,
+            "accepted_wrong": 0,
+            "review": 269,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.863452,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.002166
+            ],
+            "accepted_err_ucb95": 0.00176,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.136548
+          },
+          "observed_by_document": {
+            "total_docs": 600,
+            "all_correct_auto": 381,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 219,
+            "auto_rate": 0.635,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.007832,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 216,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 53.959,
+            "latency_p95_s": 89.648,
+            "mean_calls_per_doc": 27.44,
+            "pages_total": 600,
+            "est_usd_per_1000_docs_single_stream": 43.09,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.05": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 698,
+            "errors": 14,
+            "emp_err": 0.02005730659025788,
+            "ucb": 0.031178705905853584,
+            "coverage": 1.0
+          },
+          "observed_by_question": {
+            "total": 1970,
+            "accepted": 1701,
+            "accepted_right": 1701,
+            "accepted_wrong": 0,
+            "review": 269,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.863452,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.002166
+            ],
+            "accepted_err_ucb95": 0.00176,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.136548
+          },
+          "observed_by_document": {
+            "total_docs": 600,
+            "all_correct_auto": 381,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 219,
+            "auto_rate": 0.635,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.007832,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 216,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 53.959,
+            "latency_p95_s": 89.648,
+            "mean_calls_per_doc": 27.44,
+            "pages_total": 600,
+            "est_usd_per_1000_docs_single_stream": 43.09,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      }
+    },
+    "fresh_srec_train_holdout": {
+      "n_questions": 785,
+      "n_docs": 202,
+      "n_conflict_questions": 0,
+      "systems": {
+        "direct_patram": {
+          "by_question": {
+            "total": 785,
+            "accepted": 766,
+            "accepted_right": 754,
+            "accepted_wrong": 12,
+            "review": 0,
+            "abstain": 19,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 19,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.975796,
+            "acc_among_accepted": 0.984334,
+            "accepted_err_ci95": [
+              0.00812,
+              0.027205
+            ],
+            "accepted_err_ucb95": 0.025259,
+            "wrong_per_1000_inputs": 15.287,
+            "review_rate": 0.0
+          },
+          "by_document": {
+            "total_docs": 202,
+            "all_correct_auto": 174,
+            "incorrect_auto": 28,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.861386,
+            "auto_err_ucb95": 0.185075,
+            "any_unsafe_release_docs": 12,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 12,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 64.918,
+            "latency_p95_s": 89.483,
+            "mean_calls_per_doc": 33.4,
+            "pages_total": 202,
+            "est_usd_per_1000_docs_single_stream": 54.85,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "ask_twice": {
+          "by_question": {
+            "total": 785,
+            "accepted": 753,
+            "accepted_right": 750,
+            "accepted_wrong": 3,
+            "review": 29,
+            "abstain": 3,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 3,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.959236,
+            "acc_among_accepted": 0.996016,
+            "accepted_err_ci95": [
+              0.000822,
+              0.011599
+            ],
+            "accepted_err_ucb95": 0.010265,
+            "wrong_per_1000_inputs": 3.822,
+            "review_rate": 0.036943
+          },
+          "by_document": {
+            "total_docs": 202,
+            "all_correct_auto": 170,
+            "incorrect_auto": 5,
+            "valid_auto_abstain": 0,
+            "reviewed": 27,
+            "auto_rate": 0.866337,
+            "acc_among_auto": 0.971429,
+            "auto_err_ucb95": 0.059132,
+            "any_unsafe_release_docs": 3,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 4,
+            "unsafe_accepted_docs": 3,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 64.918,
+            "latency_p95_s": 89.483,
+            "mean_calls_per_doc": 33.4,
+            "pages_total": 202,
+            "est_usd_per_1000_docs_single_stream": 54.85,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "old_clean_rules": {
+          "by_question": {
+            "total": 785,
+            "accepted": 747,
+            "accepted_right": 745,
+            "accepted_wrong": 2,
+            "review": 37,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.951592,
+            "acc_among_accepted": 0.997323,
+            "accepted_err_ci95": [
+              0.000324,
+              0.009638
+            ],
+            "accepted_err_ucb95": 0.008404,
+            "wrong_per_1000_inputs": 2.548,
+            "review_rate": 0.047134
+          },
+          "by_document": {
+            "total_docs": 202,
+            "all_correct_auto": 168,
+            "incorrect_auto": 2,
+            "valid_auto_abstain": 0,
+            "reviewed": 32,
+            "auto_rate": 0.841584,
+            "acc_among_auto": 0.988235,
+            "auto_err_ucb95": 0.036569,
+            "any_unsafe_release_docs": 2,
+            "recoveries_vs_plain": 2,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 8,
+            "unsafe_accepted_docs": 2,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 64.918,
+            "latency_p95_s": 89.483,
+            "mean_calls_per_doc": 33.4,
+            "pages_total": 202,
+            "est_usd_per_1000_docs_single_stream": 54.85,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1": {
+          "by_question": {
+            "total": 785,
+            "accepted": 744,
+            "accepted_right": 742,
+            "accepted_wrong": 2,
+            "review": 40,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.947771,
+            "acc_among_accepted": 0.997312,
+            "accepted_err_ci95": [
+              0.000326,
+              0.009677
+            ],
+            "accepted_err_ucb95": 0.008438,
+            "wrong_per_1000_inputs": 2.548,
+            "review_rate": 0.050955
+          },
+          "by_document": {
+            "total_docs": 202,
+            "all_correct_auto": 166,
+            "incorrect_auto": 2,
+            "valid_auto_abstain": 0,
+            "reviewed": 34,
+            "auto_rate": 0.831683,
+            "acc_among_auto": 0.988095,
+            "auto_err_ucb95": 0.036999,
+            "any_unsafe_release_docs": 2,
+            "recoveries_vs_plain": 2,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 10,
+            "unsafe_accepted_docs": 2,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 64.918,
+            "latency_p95_s": 89.483,
+            "mean_calls_per_doc": 33.4,
+            "pages_total": 202,
+            "est_usd_per_1000_docs_single_stream": 54.85,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1_calibrated": {
+          "by_question": {
+            "total": 785,
+            "accepted": 743,
+            "accepted_right": 741,
+            "accepted_wrong": 2,
+            "review": 41,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.946497,
+            "acc_among_accepted": 0.997308,
+            "accepted_err_ci95": [
+              0.000326,
+              0.00969
+            ],
+            "accepted_err_ucb95": 0.008449,
+            "wrong_per_1000_inputs": 2.548,
+            "review_rate": 0.052229
+          },
+          "by_document": {
+            "total_docs": 202,
+            "all_correct_auto": 165,
+            "incorrect_auto": 2,
+            "valid_auto_abstain": 0,
+            "reviewed": 35,
+            "auto_rate": 0.826733,
+            "acc_among_auto": 0.988024,
+            "auto_err_ucb95": 0.037217,
+            "any_unsafe_release_docs": 2,
+            "recoveries_vs_plain": 1,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 10,
+            "unsafe_accepted_docs": 2,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 64.918,
+            "latency_p95_s": 89.483,
+            "mean_calls_per_doc": 33.4,
+            "pages_total": 202,
+            "est_usd_per_1000_docs_single_stream": 54.85,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "per_source": {
+        "synth-receipts-photo": {
+          "by_question": {
+            "total": 785,
+            "accepted": 744,
+            "accepted_right": 742,
+            "accepted_wrong": 2,
+            "review": 40,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.947771,
+            "acc_among_accepted": 0.997312,
+            "accepted_err_ci95": [
+              0.000326,
+              0.009677
+            ],
+            "accepted_err_ucb95": 0.008438,
+            "wrong_per_1000_inputs": 2.548,
+            "review_rate": 0.050955
+          },
+          "by_document": {
+            "total_docs": 202,
+            "all_correct_auto": 166,
+            "incorrect_auto": 2,
+            "valid_auto_abstain": 0,
+            "reviewed": 34,
+            "auto_rate": 0.831683,
+            "acc_among_auto": 0.988095,
+            "auto_err_ucb95": 0.036999,
+            "any_unsafe_release_docs": 2,
+            "recoveries_vs_plain": 2,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 10,
+            "unsafe_accepted_docs": 2,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 64.918,
+            "latency_p95_s": 89.483,
+            "mean_calls_per_doc": 33.4,
+            "pages_total": 202,
+            "est_usd_per_1000_docs_single_stream": 54.85,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 202,
+            "all_correct_auto": 174,
+            "incorrect_auto": 28,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.861386,
+            "auto_err_ucb95": 0.185075,
+            "any_unsafe_release_docs": 12,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 12,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 64.918,
+            "latency_p95_s": 89.483,
+            "mean_calls_per_doc": 33.4,
+            "pages_total": 202,
+            "est_usd_per_1000_docs_single_stream": 54.85,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "worst_source": "synth-receipts-photo",
+      "operating_curve": {
+        "ltt_0.01": {
+          "tau": 0.027907,
+          "cal": {
+            "n": 607,
+            "errors": 1,
+            "emp_err": 0.0016474464579901153,
+            "ucb": 0.007791202584474403,
+            "coverage": 0.8696275071633238
+          },
+          "observed_by_question": {
+            "total": 785,
+            "accepted": 724,
+            "accepted_right": 724,
+            "accepted_wrong": 0,
+            "review": 60,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.922293,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.005082
+            ],
+            "accepted_err_ucb95": 0.004129,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.076433
+          },
+          "observed_by_document": {
+            "total_docs": 202,
+            "all_correct_auto": 152,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 50,
+            "auto_rate": 0.752475,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.019516,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 22,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 64.918,
+            "latency_p95_s": 89.483,
+            "mean_calls_per_doc": 33.4,
+            "pages_total": 202,
+            "est_usd_per_1000_docs_single_stream": 54.85,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.005": {
+          "tau": 0.058578,
+          "cal": {
+            "n": 642,
+            "errors": 3,
+            "emp_err": 0.004672897196261682,
+            "ucb": 0.012032698909275528,
+            "coverage": 0.9197707736389685
+          },
+          "observed_by_question": {
+            "total": 785,
+            "accepted": 738,
+            "accepted_right": 738,
+            "accepted_wrong": 0,
+            "review": 46,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.940127,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.004986
+            ],
+            "accepted_err_ucb95": 0.004051,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.058599
+          },
+          "observed_by_document": {
+            "total_docs": 202,
+            "all_correct_auto": 164,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 38,
+            "auto_rate": 0.811881,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.018101,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 1,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 11,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 64.918,
+            "latency_p95_s": 89.483,
+            "mean_calls_per_doc": 33.4,
+            "pages_total": 202,
+            "est_usd_per_1000_docs_single_stream": 54.85,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.01": {
+          "tau": 0.131139,
+          "cal": {
+            "n": 673,
+            "errors": 6,
+            "emp_err": 0.008915304606240713,
+            "ucb": 0.01752011891570756,
+            "coverage": 0.9641833810888252
+          },
+          "observed_by_question": {
+            "total": 785,
+            "accepted": 743,
+            "accepted_right": 741,
+            "accepted_wrong": 2,
+            "review": 41,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.946497,
+            "acc_among_accepted": 0.997308,
+            "accepted_err_ci95": [
+              0.000326,
+              0.00969
+            ],
+            "accepted_err_ucb95": 0.008449,
+            "wrong_per_1000_inputs": 2.548,
+            "review_rate": 0.052229
+          },
+          "observed_by_document": {
+            "total_docs": 202,
+            "all_correct_auto": 165,
+            "incorrect_auto": 2,
+            "valid_auto_abstain": 0,
+            "reviewed": 35,
+            "auto_rate": 0.826733,
+            "acc_among_auto": 0.988024,
+            "auto_err_ucb95": 0.037217,
+            "any_unsafe_release_docs": 2,
+            "recoveries_vs_plain": 1,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 10,
+            "unsafe_accepted_docs": 2,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 64.918,
+            "latency_p95_s": 89.483,
+            "mean_calls_per_doc": 33.4,
+            "pages_total": 202,
+            "est_usd_per_1000_docs_single_stream": 54.85,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.02": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 697,
+            "errors": 13,
+            "emp_err": 0.018651362984218076,
+            "ucb": 0.029490386349627286,
+            "coverage": 0.998567335243553
+          },
+          "observed_by_question": {
+            "total": 785,
+            "accepted": 744,
+            "accepted_right": 742,
+            "accepted_wrong": 2,
+            "review": 40,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.947771,
+            "acc_among_accepted": 0.997312,
+            "accepted_err_ci95": [
+              0.000326,
+              0.009677
+            ],
+            "accepted_err_ucb95": 0.008438,
+            "wrong_per_1000_inputs": 2.548,
+            "review_rate": 0.050955
+          },
+          "observed_by_document": {
+            "total_docs": 202,
+            "all_correct_auto": 166,
+            "incorrect_auto": 2,
+            "valid_auto_abstain": 0,
+            "reviewed": 34,
+            "auto_rate": 0.831683,
+            "acc_among_auto": 0.988095,
+            "auto_err_ucb95": 0.036999,
+            "any_unsafe_release_docs": 2,
+            "recoveries_vs_plain": 2,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 10,
+            "unsafe_accepted_docs": 2,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 64.918,
+            "latency_p95_s": 89.483,
+            "mean_calls_per_doc": 33.4,
+            "pages_total": 202,
+            "est_usd_per_1000_docs_single_stream": 54.85,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.05": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 698,
+            "errors": 14,
+            "emp_err": 0.02005730659025788,
+            "ucb": 0.031178705905853584,
+            "coverage": 1.0
+          },
+          "observed_by_question": {
+            "total": 785,
+            "accepted": 744,
+            "accepted_right": 742,
+            "accepted_wrong": 2,
+            "review": 40,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.947771,
+            "acc_among_accepted": 0.997312,
+            "accepted_err_ci95": [
+              0.000326,
+              0.009677
+            ],
+            "accepted_err_ucb95": 0.008438,
+            "wrong_per_1000_inputs": 2.548,
+            "review_rate": 0.050955
+          },
+          "observed_by_document": {
+            "total_docs": 202,
+            "all_correct_auto": 166,
+            "incorrect_auto": 2,
+            "valid_auto_abstain": 0,
+            "reviewed": 34,
+            "auto_rate": 0.831683,
+            "acc_among_auto": 0.988095,
+            "auto_err_ucb95": 0.036999,
+            "any_unsafe_release_docs": 2,
+            "recoveries_vs_plain": 2,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 10,
+            "unsafe_accepted_docs": 2,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 64.918,
+            "latency_p95_s": 89.483,
+            "mean_calls_per_doc": 33.4,
+            "pages_total": 202,
+            "est_usd_per_1000_docs_single_stream": 54.85,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      }
+    },
+    "official_public_test_all": {
+      "n_questions": 11520,
+      "n_docs": 3160,
+      "n_conflict_questions": 0,
+      "systems": {
+        "direct_patram": {
+          "by_question": {
+            "total": 11520,
+            "accepted": 11367,
+            "accepted_right": 11134,
+            "accepted_wrong": 233,
+            "review": 0,
+            "abstain": 153,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 153,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.986719,
+            "acc_among_accepted": 0.979502,
+            "accepted_err_ci95": [
+              0.017972,
+              0.023273
+            ],
+            "accepted_err_ucb95": 0.022821,
+            "wrong_per_1000_inputs": 20.226,
+            "review_rate": 0.0
+          },
+          "by_document": {
+            "total_docs": 3160,
+            "all_correct_auto": 2800,
+            "incorrect_auto": 360,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.886076,
+            "auto_err_ucb95": 0.123645,
+            "any_unsafe_release_docs": 227,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 227,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 74.814,
+            "latency_p95_s": 1132.484,
+            "mean_calls_per_doc": 31.27,
+            "pages_total": 3160,
+            "est_usd_per_1000_docs_single_stream": 223.84,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "ask_twice": {
+          "by_question": {
+            "total": 11520,
+            "accepted": 11227,
+            "accepted_right": 11106,
+            "accepted_wrong": 121,
+            "review": 285,
+            "abstain": 8,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 8,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.974566,
+            "acc_among_accepted": 0.989222,
+            "accepted_err_ci95": [
+              0.008951,
+              0.012864
+            ],
+            "accepted_err_ucb95": 0.012523,
+            "wrong_per_1000_inputs": 10.503,
+            "review_rate": 0.02474
+          },
+          "by_document": {
+            "total_docs": 3160,
+            "all_correct_auto": 2776,
+            "incorrect_auto": 116,
+            "valid_auto_abstain": 0,
+            "reviewed": 268,
+            "auto_rate": 0.91519,
+            "acc_among_auto": 0.959889,
+            "auto_err_ucb95": 0.046641,
+            "any_unsafe_release_docs": 119,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 24,
+            "unsafe_accepted_docs": 109,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 74.814,
+            "latency_p95_s": 1132.484,
+            "mean_calls_per_doc": 31.27,
+            "pages_total": 3160,
+            "est_usd_per_1000_docs_single_stream": 223.84,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "old_clean_rules": {
+          "by_question": {
+            "total": 11520,
+            "accepted": 10580,
+            "accepted_right": 10500,
+            "accepted_wrong": 80,
+            "review": 937,
+            "abstain": 3,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 3,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.918403,
+            "acc_among_accepted": 0.992439,
+            "accepted_err_ci95": [
+              0.006,
+              0.009402
+            ],
+            "accepted_err_ucb95": 0.0091,
+            "wrong_per_1000_inputs": 6.944,
+            "review_rate": 0.081337
+          },
+          "by_document": {
+            "total_docs": 3160,
+            "all_correct_auto": 2339,
+            "incorrect_auto": 65,
+            "valid_auto_abstain": 0,
+            "reviewed": 756,
+            "auto_rate": 0.760759,
+            "acc_among_auto": 0.972962,
+            "auto_err_ucb95": 0.033136,
+            "any_unsafe_release_docs": 79,
+            "recoveries_vs_plain": 22,
+            "regressions_vs_plain": 1,
+            "clean_falsely_held": 482,
+            "unsafe_accepted_docs": 63,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 74.814,
+            "latency_p95_s": 1132.484,
+            "mean_calls_per_doc": 31.27,
+            "pages_total": 3160,
+            "est_usd_per_1000_docs_single_stream": 223.84,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1": {
+          "by_question": {
+            "total": 11520,
+            "accepted": 10543,
+            "accepted_right": 10463,
+            "accepted_wrong": 80,
+            "review": 974,
+            "abstain": 3,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 3,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.915191,
+            "acc_among_accepted": 0.992412,
+            "accepted_err_ci95": [
+              0.006021,
+              0.009435
+            ],
+            "accepted_err_ucb95": 0.009132,
+            "wrong_per_1000_inputs": 6.944,
+            "review_rate": 0.084549
+          },
+          "by_document": {
+            "total_docs": 3160,
+            "all_correct_auto": 2314,
+            "incorrect_auto": 64,
+            "valid_auto_abstain": 0,
+            "reviewed": 782,
+            "auto_rate": 0.752532,
+            "acc_among_auto": 0.973087,
+            "auto_err_ucb95": 0.033036,
+            "any_unsafe_release_docs": 79,
+            "recoveries_vs_plain": 21,
+            "regressions_vs_plain": 1,
+            "clean_falsely_held": 506,
+            "unsafe_accepted_docs": 62,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 74.814,
+            "latency_p95_s": 1132.484,
+            "mean_calls_per_doc": 31.27,
+            "pages_total": 3160,
+            "est_usd_per_1000_docs_single_stream": 223.84,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1_calibrated": {
+          "by_question": {
+            "total": 11520,
+            "accepted": 10482,
+            "accepted_right": 10433,
+            "accepted_wrong": 49,
+            "review": 1035,
+            "abstain": 3,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 3,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.909896,
+            "acc_among_accepted": 0.995325,
+            "accepted_err_ci95": [
+              0.00346,
+              0.006176
+            ],
+            "accepted_err_ucb95": 0.005927,
+            "wrong_per_1000_inputs": 4.253,
+            "review_rate": 0.089844
+          },
+          "by_document": {
+            "total_docs": 3160,
+            "all_correct_auto": 2297,
+            "incorrect_auto": 36,
+            "valid_auto_abstain": 0,
+            "reviewed": 827,
+            "auto_rate": 0.738291,
+            "acc_among_auto": 0.984569,
+            "auto_err_ucb95": 0.020327,
+            "any_unsafe_release_docs": 48,
+            "recoveries_vs_plain": 17,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 520,
+            "unsafe_accepted_docs": 34,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 74.814,
+            "latency_p95_s": 1132.484,
+            "mean_calls_per_doc": 31.27,
+            "pages_total": 3160,
+            "est_usd_per_1000_docs_single_stream": 223.84,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "per_source": {
+        "cord-v2": {
+          "by_question": {
+            "total": 264,
+            "accepted": 221,
+            "accepted_right": 217,
+            "accepted_wrong": 4,
+            "review": 41,
+            "abstain": 2,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 2,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.837121,
+            "acc_among_accepted": 0.9819,
+            "accepted_err_ci95": [
+              0.004953,
+              0.045691
+            ],
+            "accepted_err_ucb95": 0.040938,
+            "wrong_per_1000_inputs": 15.152,
+            "review_rate": 0.155303
+          },
+          "by_document": {
+            "total_docs": 99,
+            "all_correct_auto": 68,
+            "incorrect_auto": 4,
+            "valid_auto_abstain": 0,
+            "reviewed": 27,
+            "auto_rate": 0.727273,
+            "acc_among_auto": 0.944444,
+            "auto_err_ucb95": 0.122635,
+            "any_unsafe_release_docs": 3,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 11,
+            "unsafe_accepted_docs": 3,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 1153.109,
+            "latency_p95_s": 2233.004,
+            "mean_calls_per_doc": 24.93,
+            "pages_total": 99,
+            "est_usd_per_1000_docs_single_stream": 1012.92,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 99,
+            "all_correct_auto": 79,
+            "incorrect_auto": 20,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.79798,
+            "auto_err_ucb95": 0.27986,
+            "any_unsafe_release_docs": 12,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 12,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 1153.109,
+            "latency_p95_s": 2233.004,
+            "mean_calls_per_doc": 24.93,
+            "pages_total": 99,
+            "est_usd_per_1000_docs_single_stream": 1012.92,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "fatura2": {
+          "by_question": {
+            "total": 3411,
+            "accepted": 2921,
+            "accepted_right": 2921,
+            "accepted_wrong": 0,
+            "review": 490,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.856347,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.001262
+            ],
+            "accepted_err_ucb95": 0.001025,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.143653
+          },
+          "by_document": {
+            "total_docs": 1035,
+            "all_correct_auto": 637,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 398,
+            "auto_rate": 0.615459,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.004692,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 394,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 55.885,
+            "latency_p95_s": 850.108,
+            "mean_calls_per_doc": 27.57,
+            "pages_total": 1035,
+            "est_usd_per_1000_docs_single_stream": 114.49,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 1035,
+            "all_correct_auto": 1031,
+            "incorrect_auto": 4,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.996135,
+            "auto_err_ucb95": 0.008822,
+            "any_unsafe_release_docs": 4,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 4,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 55.885,
+            "latency_p95_s": 850.108,
+            "mean_calls_per_doc": 27.57,
+            "pages_total": 1035,
+            "est_usd_per_1000_docs_single_stream": 114.49,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "katanaml-invoices": {
+          "by_question": {
+            "total": 104,
+            "accepted": 104,
+            "accepted_right": 103,
+            "accepted_wrong": 1,
+            "review": 0,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 1.0,
+            "acc_among_accepted": 0.990385,
+            "accepted_err_ci95": [
+              0.000243,
+              0.052411
+            ],
+            "accepted_err_ucb95": 0.044801,
+            "wrong_per_1000_inputs": 9.615,
+            "review_rate": 0.0
+          },
+          "by_document": {
+            "total_docs": 26,
+            "all_correct_auto": 25,
+            "incorrect_auto": 1,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.961538,
+            "auto_err_ucb95": 0.169831,
+            "any_unsafe_release_docs": 1,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 1,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 125.09,
+            "latency_p95_s": 162.208,
+            "mean_calls_per_doc": 34.0,
+            "pages_total": 26,
+            "est_usd_per_1000_docs_single_stream": 106.45,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 26,
+            "all_correct_auto": 25,
+            "incorrect_auto": 1,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.961538,
+            "auto_err_ucb95": 0.169831,
+            "any_unsafe_release_docs": 1,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 1,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 125.09,
+            "latency_p95_s": 162.208,
+            "mean_calls_per_doc": 34.0,
+            "pages_total": 26,
+            "est_usd_per_1000_docs_single_stream": 106.45,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "synth-receipts-photo": {
+          "by_question": {
+            "total": 7741,
+            "accepted": 7297,
+            "accepted_right": 7222,
+            "accepted_wrong": 75,
+            "review": 443,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.942643,
+            "acc_among_accepted": 0.989722,
+            "accepted_err_ci95": [
+              0.008093,
+              0.012867
+            ],
+            "accepted_err_ucb95": 0.012442,
+            "wrong_per_1000_inputs": 9.689,
+            "review_rate": 0.057228
+          },
+          "by_document": {
+            "total_docs": 2000,
+            "all_correct_auto": 1584,
+            "incorrect_auto": 59,
+            "valid_auto_abstain": 0,
+            "reviewed": 357,
+            "auto_rate": 0.8215,
+            "acc_among_auto": 0.96409,
+            "auto_err_ucb95": 0.044409,
+            "any_unsafe_release_docs": 75,
+            "recoveries_vs_plain": 21,
+            "regressions_vs_plain": 1,
+            "clean_falsely_held": 101,
+            "unsafe_accepted_docs": 58,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 86.246,
+            "latency_p95_s": 1132.484,
+            "mean_calls_per_doc": 33.47,
+            "pages_total": 2000,
+            "est_usd_per_1000_docs_single_stream": 242.9,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 2000,
+            "all_correct_auto": 1665,
+            "incorrect_auto": 335,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.8325,
+            "auto_err_ucb95": 0.181844,
+            "any_unsafe_release_docs": 210,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 210,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 86.246,
+            "latency_p95_s": 1132.484,
+            "mean_calls_per_doc": 33.47,
+            "pages_total": 2000,
+            "est_usd_per_1000_docs_single_stream": 242.9,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "worst_source": "cord-v2",
+      "operating_curve": {
+        "ltt_0.01": {
+          "tau": 0.027907,
+          "cal": {
+            "n": 607,
+            "errors": 1,
+            "emp_err": 0.0016474464579901153,
+            "ucb": 0.007791202584474403,
+            "coverage": 0.8696275071633238
+          },
+          "observed_by_question": {
+            "total": 11520,
+            "accepted": 10189,
+            "accepted_right": 10181,
+            "accepted_wrong": 8,
+            "review": 1328,
+            "abstain": 3,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 3,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.884462,
+            "acc_among_accepted": 0.999215,
+            "accepted_err_ci95": [
+              0.000339,
+              0.001546
+            ],
+            "accepted_err_ucb95": 0.001416,
+            "wrong_per_1000_inputs": 0.694,
+            "review_rate": 0.115278
+          },
+          "observed_by_document": {
+            "total_docs": 3160,
+            "all_correct_auto": 2148,
+            "incorrect_auto": 9,
+            "valid_auto_abstain": 0,
+            "reviewed": 1003,
+            "auto_rate": 0.682595,
+            "acc_among_auto": 0.995828,
+            "auto_err_ucb95": 0.00727,
+            "any_unsafe_release_docs": 8,
+            "recoveries_vs_plain": 8,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 660,
+            "unsafe_accepted_docs": 7,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 74.814,
+            "latency_p95_s": 1132.484,
+            "mean_calls_per_doc": 31.27,
+            "pages_total": 3160,
+            "est_usd_per_1000_docs_single_stream": 223.84,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.005": {
+          "tau": 0.058578,
+          "cal": {
+            "n": 642,
+            "errors": 3,
+            "emp_err": 0.004672897196261682,
+            "ucb": 0.012032698909275528,
+            "coverage": 0.9197707736389685
+          },
+          "observed_by_question": {
+            "total": 11520,
+            "accepted": 10406,
+            "accepted_right": 10370,
+            "accepted_wrong": 36,
+            "review": 1111,
+            "abstain": 3,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 3,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.903299,
+            "acc_among_accepted": 0.99654,
+            "accepted_err_ci95": [
+              0.002424,
+              0.004786
+            ],
+            "accepted_err_ucb95": 0.004566,
+            "wrong_per_1000_inputs": 3.125,
+            "review_rate": 0.096441
+          },
+          "observed_by_document": {
+            "total_docs": 3160,
+            "all_correct_auto": 2262,
+            "incorrect_auto": 28,
+            "valid_auto_abstain": 0,
+            "reviewed": 870,
+            "auto_rate": 0.724684,
+            "acc_among_auto": 0.987773,
+            "auto_err_ucb95": 0.016726,
+            "any_unsafe_release_docs": 36,
+            "recoveries_vs_plain": 13,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 551,
+            "unsafe_accepted_docs": 26,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 74.814,
+            "latency_p95_s": 1132.484,
+            "mean_calls_per_doc": 31.27,
+            "pages_total": 3160,
+            "est_usd_per_1000_docs_single_stream": 223.84,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.01": {
+          "tau": 0.131139,
+          "cal": {
+            "n": 673,
+            "errors": 6,
+            "emp_err": 0.008915304606240713,
+            "ucb": 0.01752011891570756,
+            "coverage": 0.9641833810888252
+          },
+          "observed_by_question": {
+            "total": 11520,
+            "accepted": 10482,
+            "accepted_right": 10433,
+            "accepted_wrong": 49,
+            "review": 1035,
+            "abstain": 3,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 3,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.909896,
+            "acc_among_accepted": 0.995325,
+            "accepted_err_ci95": [
+              0.00346,
+              0.006176
+            ],
+            "accepted_err_ucb95": 0.005927,
+            "wrong_per_1000_inputs": 4.253,
+            "review_rate": 0.089844
+          },
+          "observed_by_document": {
+            "total_docs": 3160,
+            "all_correct_auto": 2297,
+            "incorrect_auto": 36,
+            "valid_auto_abstain": 0,
+            "reviewed": 827,
+            "auto_rate": 0.738291,
+            "acc_among_auto": 0.984569,
+            "auto_err_ucb95": 0.020327,
+            "any_unsafe_release_docs": 48,
+            "recoveries_vs_plain": 17,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 520,
+            "unsafe_accepted_docs": 34,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 74.814,
+            "latency_p95_s": 1132.484,
+            "mean_calls_per_doc": 31.27,
+            "pages_total": 3160,
+            "est_usd_per_1000_docs_single_stream": 223.84,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.02": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 697,
+            "errors": 13,
+            "emp_err": 0.018651362984218076,
+            "ucb": 0.029490386349627286,
+            "coverage": 0.998567335243553
+          },
+          "observed_by_question": {
+            "total": 11520,
+            "accepted": 10543,
+            "accepted_right": 10463,
+            "accepted_wrong": 80,
+            "review": 974,
+            "abstain": 3,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 3,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.915191,
+            "acc_among_accepted": 0.992412,
+            "accepted_err_ci95": [
+              0.006021,
+              0.009435
+            ],
+            "accepted_err_ucb95": 0.009132,
+            "wrong_per_1000_inputs": 6.944,
+            "review_rate": 0.084549
+          },
+          "observed_by_document": {
+            "total_docs": 3160,
+            "all_correct_auto": 2314,
+            "incorrect_auto": 64,
+            "valid_auto_abstain": 0,
+            "reviewed": 782,
+            "auto_rate": 0.752532,
+            "acc_among_auto": 0.973087,
+            "auto_err_ucb95": 0.033036,
+            "any_unsafe_release_docs": 79,
+            "recoveries_vs_plain": 21,
+            "regressions_vs_plain": 1,
+            "clean_falsely_held": 506,
+            "unsafe_accepted_docs": 62,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 74.814,
+            "latency_p95_s": 1132.484,
+            "mean_calls_per_doc": 31.27,
+            "pages_total": 3160,
+            "est_usd_per_1000_docs_single_stream": 223.84,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.05": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 698,
+            "errors": 14,
+            "emp_err": 0.02005730659025788,
+            "ucb": 0.031178705905853584,
+            "coverage": 1.0
+          },
+          "observed_by_question": {
+            "total": 11520,
+            "accepted": 10543,
+            "accepted_right": 10463,
+            "accepted_wrong": 80,
+            "review": 974,
+            "abstain": 3,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 3,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.915191,
+            "acc_among_accepted": 0.992412,
+            "accepted_err_ci95": [
+              0.006021,
+              0.009435
+            ],
+            "accepted_err_ucb95": 0.009132,
+            "wrong_per_1000_inputs": 6.944,
+            "review_rate": 0.084549
+          },
+          "observed_by_document": {
+            "total_docs": 3160,
+            "all_correct_auto": 2314,
+            "incorrect_auto": 64,
+            "valid_auto_abstain": 0,
+            "reviewed": 782,
+            "auto_rate": 0.752532,
+            "acc_among_auto": 0.973087,
+            "auto_err_ucb95": 0.033036,
+            "any_unsafe_release_docs": 79,
+            "recoveries_vs_plain": 21,
+            "regressions_vs_plain": 1,
+            "clean_falsely_held": 506,
+            "unsafe_accepted_docs": 62,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 74.814,
+            "latency_p95_s": 1132.484,
+            "mean_calls_per_doc": 31.27,
+            "pages_total": 3160,
+            "est_usd_per_1000_docs_single_stream": 223.84,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      }
+    },
+    "official_public_val_all": {
+      "n_questions": 1771,
+      "n_docs": 648,
+      "n_conflict_questions": 0,
+      "systems": {
+        "direct_patram": {
+          "by_question": {
+            "total": 1771,
+            "accepted": 1737,
+            "accepted_right": 1634,
+            "accepted_wrong": 103,
+            "review": 0,
+            "abstain": 34,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 34,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.980802,
+            "acc_among_accepted": 0.940702,
+            "accepted_err_ci95": [
+              0.048655,
+              0.071457
+            ],
+            "accepted_err_ucb95": 0.069474,
+            "wrong_per_1000_inputs": 58.159,
+            "review_rate": 0.0
+          },
+          "by_document": {
+            "total_docs": 648,
+            "all_correct_auto": 531,
+            "incorrect_auto": 117,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.819444,
+            "auto_err_ucb95": 0.20725,
+            "any_unsafe_release_docs": 88,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 88,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 727.558,
+            "latency_p95_s": 2500.788,
+            "mean_calls_per_doc": 24.58,
+            "pages_total": 648,
+            "est_usd_per_1000_docs_single_stream": 671.62,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "ask_twice": {
+          "by_question": {
+            "total": 1771,
+            "accepted": 1579,
+            "accepted_right": 1520,
+            "accepted_wrong": 59,
+            "review": 175,
+            "abstain": 17,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 17,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.891587,
+            "acc_among_accepted": 0.962635,
+            "accepted_err_ci95": [
+              0.028564,
+              0.047936
+            ],
+            "accepted_err_ucb95": 0.0462,
+            "wrong_per_1000_inputs": 33.315,
+            "review_rate": 0.098814
+          },
+          "by_document": {
+            "total_docs": 648,
+            "all_correct_auto": 447,
+            "incorrect_auto": 53,
+            "valid_auto_abstain": 0,
+            "reviewed": 148,
+            "auto_rate": 0.771605,
+            "acc_among_auto": 0.894,
+            "auto_err_ucb95": 0.13141,
+            "any_unsafe_release_docs": 56,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 84,
+            "unsafe_accepted_docs": 41,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 727.558,
+            "latency_p95_s": 2500.788,
+            "mean_calls_per_doc": 24.58,
+            "pages_total": 648,
+            "est_usd_per_1000_docs_single_stream": 671.62,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "old_clean_rules": {
+          "by_question": {
+            "total": 1771,
+            "accepted": 1492,
+            "accepted_right": 1439,
+            "accepted_wrong": 53,
+            "review": 274,
+            "abstain": 5,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 5,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.842462,
+            "acc_among_accepted": 0.964477,
+            "accepted_err_ci95": [
+              0.02672,
+              0.046209
+            ],
+            "accepted_err_ucb95": 0.044452,
+            "wrong_per_1000_inputs": 29.927,
+            "review_rate": 0.154715
+          },
+          "by_document": {
+            "total_docs": 648,
+            "all_correct_auto": 402,
+            "incorrect_auto": 33,
+            "valid_auto_abstain": 0,
+            "reviewed": 213,
+            "auto_rate": 0.671296,
+            "acc_among_auto": 0.924138,
+            "auto_err_ucb95": 0.100127,
+            "any_unsafe_release_docs": 51,
+            "recoveries_vs_plain": 5,
+            "regressions_vs_plain": 12,
+            "clean_falsely_held": 122,
+            "unsafe_accepted_docs": 31,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 727.558,
+            "latency_p95_s": 2500.788,
+            "mean_calls_per_doc": 24.58,
+            "pages_total": 648,
+            "est_usd_per_1000_docs_single_stream": 671.62,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1": {
+          "by_question": {
+            "total": 1771,
+            "accepted": 1490,
+            "accepted_right": 1438,
+            "accepted_wrong": 52,
+            "review": 276,
+            "abstain": 5,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 5,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.841333,
+            "acc_among_accepted": 0.965101,
+            "accepted_err_ci95": [
+              0.026172,
+              0.045516
+            ],
+            "accepted_err_ucb95": 0.04377,
+            "wrong_per_1000_inputs": 29.362,
+            "review_rate": 0.155844
+          },
+          "by_document": {
+            "total_docs": 648,
+            "all_correct_auto": 402,
+            "incorrect_auto": 32,
+            "valid_auto_abstain": 0,
+            "reviewed": 214,
+            "auto_rate": 0.669753,
+            "acc_among_auto": 0.926267,
+            "auto_err_ucb95": 0.097773,
+            "any_unsafe_release_docs": 50,
+            "recoveries_vs_plain": 5,
+            "regressions_vs_plain": 11,
+            "clean_falsely_held": 123,
+            "unsafe_accepted_docs": 30,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 727.558,
+            "latency_p95_s": 2500.788,
+            "mean_calls_per_doc": 24.58,
+            "pages_total": 648,
+            "est_usd_per_1000_docs_single_stream": 671.62,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1_calibrated": {
+          "by_question": {
+            "total": 1771,
+            "accepted": 1364,
+            "accepted_right": 1339,
+            "accepted_wrong": 25,
+            "review": 402,
+            "abstain": 5,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 5,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.770186,
+            "acc_among_accepted": 0.981672,
+            "accepted_err_ci95": [
+              0.011895,
+              0.026938
+            ],
+            "accepted_err_ucb95": 0.025505,
+            "wrong_per_1000_inputs": 14.116,
+            "review_rate": 0.22699
+          },
+          "by_document": {
+            "total_docs": 648,
+            "all_correct_auto": 358,
+            "incorrect_auto": 18,
+            "valid_auto_abstain": 0,
+            "reviewed": 272,
+            "auto_rate": 0.580247,
+            "acc_among_auto": 0.952128,
+            "auto_err_ucb95": 0.070165,
+            "any_unsafe_release_docs": 24,
+            "recoveries_vs_plain": 1,
+            "regressions_vs_plain": 4,
+            "clean_falsely_held": 170,
+            "unsafe_accepted_docs": 16,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 727.558,
+            "latency_p95_s": 2500.788,
+            "mean_calls_per_doc": 24.58,
+            "pages_total": 648,
+            "est_usd_per_1000_docs_single_stream": 671.62,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "per_source": {
+        "cord-v2": {
+          "by_question": {
+            "total": 276,
+            "accepted": 233,
+            "accepted_right": 228,
+            "accepted_wrong": 5,
+            "review": 42,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.844203,
+            "acc_among_accepted": 0.978541,
+            "accepted_err_ci95": [
+              0.007004,
+              0.049365
+            ],
+            "accepted_err_ucb95": 0.044588,
+            "wrong_per_1000_inputs": 18.116,
+            "review_rate": 0.152174
+          },
+          "by_document": {
+            "total_docs": 100,
+            "all_correct_auto": 69,
+            "incorrect_auto": 2,
+            "valid_auto_abstain": 0,
+            "reviewed": 29,
+            "auto_rate": 0.71,
+            "acc_among_auto": 0.971831,
+            "auto_err_ucb95": 0.086028,
+            "any_unsafe_release_docs": 4,
+            "recoveries_vs_plain": 2,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 7,
+            "unsafe_accepted_docs": 1,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 1586.711,
+            "latency_p95_s": 2572.75,
+            "mean_calls_per_doc": 24.7,
+            "pages_total": 100,
+            "est_usd_per_1000_docs_single_stream": 1341.19,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 100,
+            "all_correct_auto": 74,
+            "incorrect_auto": 26,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.74,
+            "auto_err_ucb95": 0.341992,
+            "any_unsafe_release_docs": 10,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 10,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 1586.711,
+            "latency_p95_s": 2572.75,
+            "mean_calls_per_doc": 24.7,
+            "pages_total": 100,
+            "est_usd_per_1000_docs_single_stream": 1341.19,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "docvqa": {
+          "by_question": {
+            "total": 1303,
+            "accepted": 1065,
+            "accepted_right": 1018,
+            "accepted_wrong": 47,
+            "review": 234,
+            "abstain": 4,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 4,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.817345,
+            "acc_among_accepted": 0.955869,
+            "accepted_err_ci95": [
+              0.032603,
+              0.058256
+            ],
+            "accepted_err_ucb95": 0.055933,
+            "wrong_per_1000_inputs": 36.071,
+            "review_rate": 0.179586
+          },
+          "by_document": {
+            "total_docs": 500,
+            "all_correct_auto": 285,
+            "incorrect_auto": 30,
+            "valid_auto_abstain": 0,
+            "reviewed": 185,
+            "auto_rate": 0.63,
+            "acc_among_auto": 0.904762,
+            "auto_err_ucb95": 0.126959,
+            "any_unsafe_release_docs": 46,
+            "recoveries_vs_plain": 3,
+            "regressions_vs_plain": 11,
+            "clean_falsely_held": 116,
+            "unsafe_accepted_docs": 29,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 246.311,
+            "latency_p95_s": 1120.141,
+            "mean_calls_per_doc": 23.65,
+            "pages_total": 500,
+            "est_usd_per_1000_docs_single_stream": 413.69,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 500,
+            "all_correct_auto": 409,
+            "incorrect_auto": 91,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.818,
+            "auto_err_ucb95": 0.212762,
+            "any_unsafe_release_docs": 78,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 78,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 246.311,
+            "latency_p95_s": 1120.141,
+            "mean_calls_per_doc": 23.65,
+            "pages_total": 500,
+            "est_usd_per_1000_docs_single_stream": 413.69,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "katanaml-invoices": {
+          "by_question": {
+            "total": 192,
+            "accepted": 192,
+            "accepted_right": 192,
+            "accepted_wrong": 0,
+            "review": 0,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 1.0,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.01903
+            ],
+            "accepted_err_ucb95": 0.015482,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.0
+          },
+          "by_document": {
+            "total_docs": 48,
+            "all_correct_auto": 48,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.060503,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 2500.671,
+            "latency_p95_s": 2547.396,
+            "mean_calls_per_doc": 34.0,
+            "pages_total": 48,
+            "est_usd_per_1000_docs_single_stream": 1963.51,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 48,
+            "all_correct_auto": 48,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.060503,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 2500.671,
+            "latency_p95_s": 2547.396,
+            "mean_calls_per_doc": 34.0,
+            "pages_total": 48,
+            "est_usd_per_1000_docs_single_stream": 1963.51,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "worst_source": "docvqa",
+      "operating_curve": {
+        "ltt_0.01": {
+          "tau": 0.027907,
+          "cal": {
+            "n": 607,
+            "errors": 1,
+            "emp_err": 0.0016474464579901153,
+            "ucb": 0.007791202584474403,
+            "coverage": 0.8696275071633238
+          },
+          "observed_by_question": {
+            "total": 1771,
+            "accepted": 1085,
+            "accepted_right": 1077,
+            "accepted_wrong": 8,
+            "review": 681,
+            "abstain": 5,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 5,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.612648,
+            "acc_among_accepted": 0.992627,
+            "accepted_err_ci95": [
+              0.003188,
+              0.014476
+            ],
+            "accepted_err_ucb95": 0.013264,
+            "wrong_per_1000_inputs": 4.517,
+            "review_rate": 0.384529
+          },
+          "observed_by_document": {
+            "total_docs": 648,
+            "all_correct_auto": 247,
+            "incorrect_auto": 6,
+            "valid_auto_abstain": 0,
+            "reviewed": 395,
+            "auto_rate": 0.390432,
+            "acc_among_auto": 0.976285,
+            "auto_err_ucb95": 0.046269,
+            "any_unsafe_release_docs": 8,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 284,
+            "unsafe_accepted_docs": 5,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 727.558,
+            "latency_p95_s": 2500.788,
+            "mean_calls_per_doc": 24.58,
+            "pages_total": 648,
+            "est_usd_per_1000_docs_single_stream": 671.62,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.005": {
+          "tau": 0.058578,
+          "cal": {
+            "n": 642,
+            "errors": 3,
+            "emp_err": 0.004672897196261682,
+            "ucb": 0.012032698909275528,
+            "coverage": 0.9197707736389685
+          },
+          "observed_by_question": {
+            "total": 1771,
+            "accepted": 1243,
+            "accepted_right": 1228,
+            "accepted_wrong": 15,
+            "review": 523,
+            "abstain": 5,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 5,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.701863,
+            "acc_among_accepted": 0.987932,
+            "accepted_err_ci95": [
+              0.006769,
+              0.019826
+            ],
+            "accepted_err_ucb95": 0.018521,
+            "wrong_per_1000_inputs": 8.47,
+            "review_rate": 0.295313
+          },
+          "observed_by_document": {
+            "total_docs": 648,
+            "all_correct_auto": 311,
+            "incorrect_auto": 14,
+            "valid_auto_abstain": 0,
+            "reviewed": 323,
+            "auto_rate": 0.501543,
+            "acc_among_auto": 0.956923,
+            "auto_err_ucb95": 0.066524,
+            "any_unsafe_release_docs": 15,
+            "recoveries_vs_plain": 1,
+            "regressions_vs_plain": 2,
+            "clean_falsely_held": 219,
+            "unsafe_accepted_docs": 12,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 727.558,
+            "latency_p95_s": 2500.788,
+            "mean_calls_per_doc": 24.58,
+            "pages_total": 648,
+            "est_usd_per_1000_docs_single_stream": 671.62,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.01": {
+          "tau": 0.131139,
+          "cal": {
+            "n": 673,
+            "errors": 6,
+            "emp_err": 0.008915304606240713,
+            "ucb": 0.01752011891570756,
+            "coverage": 0.9641833810888252
+          },
+          "observed_by_question": {
+            "total": 1771,
+            "accepted": 1364,
+            "accepted_right": 1339,
+            "accepted_wrong": 25,
+            "review": 402,
+            "abstain": 5,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 5,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.770186,
+            "acc_among_accepted": 0.981672,
+            "accepted_err_ci95": [
+              0.011895,
+              0.026938
+            ],
+            "accepted_err_ucb95": 0.025505,
+            "wrong_per_1000_inputs": 14.116,
+            "review_rate": 0.22699
+          },
+          "observed_by_document": {
+            "total_docs": 648,
+            "all_correct_auto": 358,
+            "incorrect_auto": 18,
+            "valid_auto_abstain": 0,
+            "reviewed": 272,
+            "auto_rate": 0.580247,
+            "acc_among_auto": 0.952128,
+            "auto_err_ucb95": 0.070165,
+            "any_unsafe_release_docs": 24,
+            "recoveries_vs_plain": 1,
+            "regressions_vs_plain": 4,
+            "clean_falsely_held": 170,
+            "unsafe_accepted_docs": 16,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 727.558,
+            "latency_p95_s": 2500.788,
+            "mean_calls_per_doc": 24.58,
+            "pages_total": 648,
+            "est_usd_per_1000_docs_single_stream": 671.62,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.02": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 697,
+            "errors": 13,
+            "emp_err": 0.018651362984218076,
+            "ucb": 0.029490386349627286,
+            "coverage": 0.998567335243553
+          },
+          "observed_by_question": {
+            "total": 1771,
+            "accepted": 1490,
+            "accepted_right": 1438,
+            "accepted_wrong": 52,
+            "review": 276,
+            "abstain": 5,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 5,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.841333,
+            "acc_among_accepted": 0.965101,
+            "accepted_err_ci95": [
+              0.026172,
+              0.045516
+            ],
+            "accepted_err_ucb95": 0.04377,
+            "wrong_per_1000_inputs": 29.362,
+            "review_rate": 0.155844
+          },
+          "observed_by_document": {
+            "total_docs": 648,
+            "all_correct_auto": 402,
+            "incorrect_auto": 32,
+            "valid_auto_abstain": 0,
+            "reviewed": 214,
+            "auto_rate": 0.669753,
+            "acc_among_auto": 0.926267,
+            "auto_err_ucb95": 0.097773,
+            "any_unsafe_release_docs": 50,
+            "recoveries_vs_plain": 5,
+            "regressions_vs_plain": 11,
+            "clean_falsely_held": 123,
+            "unsafe_accepted_docs": 30,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 727.558,
+            "latency_p95_s": 2500.788,
+            "mean_calls_per_doc": 24.58,
+            "pages_total": 648,
+            "est_usd_per_1000_docs_single_stream": 671.62,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.05": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 698,
+            "errors": 14,
+            "emp_err": 0.02005730659025788,
+            "ucb": 0.031178705905853584,
+            "coverage": 1.0
+          },
+          "observed_by_question": {
+            "total": 1771,
+            "accepted": 1490,
+            "accepted_right": 1438,
+            "accepted_wrong": 52,
+            "review": 276,
+            "abstain": 5,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 5,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.841333,
+            "acc_among_accepted": 0.965101,
+            "accepted_err_ci95": [
+              0.026172,
+              0.045516
+            ],
+            "accepted_err_ucb95": 0.04377,
+            "wrong_per_1000_inputs": 29.362,
+            "review_rate": 0.155844
+          },
+          "observed_by_document": {
+            "total_docs": 648,
+            "all_correct_auto": 402,
+            "incorrect_auto": 32,
+            "valid_auto_abstain": 0,
+            "reviewed": 214,
+            "auto_rate": 0.669753,
+            "acc_among_auto": 0.926267,
+            "auto_err_ucb95": 0.097773,
+            "any_unsafe_release_docs": 50,
+            "recoveries_vs_plain": 5,
+            "regressions_vs_plain": 11,
+            "clean_falsely_held": 123,
+            "unsafe_accepted_docs": 30,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 727.558,
+            "latency_p95_s": 2500.788,
+            "mean_calls_per_doc": 24.58,
+            "pages_total": 648,
+            "est_usd_per_1000_docs_single_stream": 671.62,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      }
+    },
+    "historical_mixed_gst_stress": {
+      "n_questions": 2700,
+      "n_docs": 1800,
+      "n_conflict_questions": 800,
+      "systems": {
+        "direct_patram": {
+          "by_question": {
+            "total": 2700,
+            "accepted": 2610,
+            "accepted_right": 1479,
+            "accepted_wrong": 1131,
+            "review": 0,
+            "abstain": 90,
+            "abstain_absent_right": 89,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.966667,
+            "acc_among_accepted": 0.566667,
+            "accepted_err_ci95": [
+              0.414215,
+              0.452602
+            ],
+            "accepted_err_ucb95": 0.449529,
+            "wrong_per_1000_inputs": 418.889,
+            "review_rate": 0.0
+          },
+          "by_document": {
+            "total_docs": 1800,
+            "all_correct_auto": 638,
+            "incorrect_auto": 1073,
+            "valid_auto_abstain": 89,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.403889,
+            "auto_err_ucb95": 0.615286,
+            "any_unsafe_release_docs": 1072,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 1072,
+            "valid_auto_rejections": 89,
+            "latency_p50_s": 28.514,
+            "latency_p95_s": 366.571,
+            "mean_calls_per_doc": 15.93,
+            "pages_total": 2200,
+            "est_usd_per_1000_docs_single_stream": 77.53,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "ask_twice": {
+          "by_question": {
+            "total": 2700,
+            "accepted": 2510,
+            "accepted_right": 1438,
+            "accepted_wrong": 1072,
+            "review": 129,
+            "abstain": 61,
+            "abstain_absent_right": 61,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.92963,
+            "acc_among_accepted": 0.572908,
+            "accepted_err_ci95": [
+              0.407636,
+              0.446718
+            ],
+            "accepted_err_ucb95": 0.443588,
+            "wrong_per_1000_inputs": 397.037,
+            "review_rate": 0.047778
+          },
+          "by_document": {
+            "total_docs": 1800,
+            "all_correct_auto": 609,
+            "incorrect_auto": 1002,
+            "valid_auto_abstain": 61,
+            "reviewed": 128,
+            "auto_rate": 0.928889,
+            "acc_among_auto": 0.400718,
+            "auto_err_ucb95": 0.619154,
+            "any_unsafe_release_docs": 1017,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 57,
+            "unsafe_accepted_docs": 1002,
+            "valid_auto_rejections": 61,
+            "latency_p50_s": 28.514,
+            "latency_p95_s": 366.571,
+            "mean_calls_per_doc": 15.93,
+            "pages_total": 2200,
+            "est_usd_per_1000_docs_single_stream": 77.53,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "old_clean_rules": {
+          "by_question": {
+            "total": 2700,
+            "accepted": 1370,
+            "accepted_right": 1336,
+            "accepted_wrong": 34,
+            "review": 1235,
+            "abstain": 95,
+            "abstain_absent_right": 57,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 36,
+            "abstain_invalid_wrong": 2,
+            "accept_rate": 0.507407,
+            "acc_among_accepted": 0.975182,
+            "accepted_err_ci95": [
+              0.017247,
+              0.034509
+            ],
+            "accepted_err_ucb95": 0.032904,
+            "wrong_per_1000_inputs": 12.593,
+            "review_rate": 0.457407
+          },
+          "by_document": {
+            "total_docs": 1800,
+            "all_correct_auto": 533,
+            "incorrect_auto": 34,
+            "valid_auto_abstain": 93,
+            "reviewed": 1140,
+            "auto_rate": 0.366667,
+            "acc_among_auto": 0.948485,
+            "auto_err_ucb95": 0.067995,
+            "any_unsafe_release_docs": 34,
+            "recoveries_vs_plain": 126,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 227,
+            "unsafe_accepted_docs": 32,
+            "valid_auto_rejections": 93,
+            "latency_p50_s": 28.514,
+            "latency_p95_s": 366.571,
+            "mean_calls_per_doc": 15.93,
+            "pages_total": 2200,
+            "est_usd_per_1000_docs_single_stream": 77.53,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1": {
+          "by_question": {
+            "total": 2700,
+            "accepted": 1362,
+            "accepted_right": 1332,
+            "accepted_wrong": 30,
+            "review": 1243,
+            "abstain": 95,
+            "abstain_absent_right": 57,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 36,
+            "abstain_invalid_wrong": 2,
+            "accept_rate": 0.504444,
+            "acc_among_accepted": 0.977974,
+            "accepted_err_ci95": [
+              0.014909,
+              0.031296
+            ],
+            "accepted_err_ucb95": 0.029758,
+            "wrong_per_1000_inputs": 11.111,
+            "review_rate": 0.46037
+          },
+          "by_document": {
+            "total_docs": 1800,
+            "all_correct_auto": 529,
+            "incorrect_auto": 30,
+            "valid_auto_abstain": 93,
+            "reviewed": 1148,
+            "auto_rate": 0.362222,
+            "acc_among_auto": 0.953988,
+            "auto_err_ucb95": 0.061894,
+            "any_unsafe_release_docs": 30,
+            "recoveries_vs_plain": 125,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 230,
+            "unsafe_accepted_docs": 28,
+            "valid_auto_rejections": 93,
+            "latency_p50_s": 28.514,
+            "latency_p95_s": 366.571,
+            "mean_calls_per_doc": 15.93,
+            "pages_total": 2200,
+            "est_usd_per_1000_docs_single_stream": 77.53,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1_calibrated": {
+          "by_question": {
+            "total": 2700,
+            "accepted": 1354,
+            "accepted_right": 1326,
+            "accepted_wrong": 28,
+            "review": 1251,
+            "abstain": 95,
+            "abstain_absent_right": 57,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 36,
+            "abstain_invalid_wrong": 2,
+            "accept_rate": 0.501481,
+            "acc_among_accepted": 0.979321,
+            "accepted_err_ci95": [
+              0.013784,
+              0.02975
+            ],
+            "accepted_err_ucb95": 0.028243,
+            "wrong_per_1000_inputs": 10.37,
+            "review_rate": 0.463333
+          },
+          "by_document": {
+            "total_docs": 1800,
+            "all_correct_auto": 527,
+            "incorrect_auto": 27,
+            "valid_auto_abstain": 93,
+            "reviewed": 1153,
+            "auto_rate": 0.359444,
+            "acc_among_auto": 0.958269,
+            "auto_err_ucb95": 0.057092,
+            "any_unsafe_release_docs": 28,
+            "recoveries_vs_plain": 124,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 231,
+            "unsafe_accepted_docs": 25,
+            "valid_auto_rejections": 93,
+            "latency_p50_s": 28.514,
+            "latency_p95_s": 366.571,
+            "mean_calls_per_doc": 15.93,
+            "pages_total": 2200,
+            "est_usd_per_1000_docs_single_stream": 77.53,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "per_source": {
+        "historical-gst-stress": {
+          "by_question": {
+            "total": 2700,
+            "accepted": 1362,
+            "accepted_right": 1332,
+            "accepted_wrong": 30,
+            "review": 1243,
+            "abstain": 95,
+            "abstain_absent_right": 57,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 36,
+            "abstain_invalid_wrong": 2,
+            "accept_rate": 0.504444,
+            "acc_among_accepted": 0.977974,
+            "accepted_err_ci95": [
+              0.014909,
+              0.031296
+            ],
+            "accepted_err_ucb95": 0.029758,
+            "wrong_per_1000_inputs": 11.111,
+            "review_rate": 0.46037
+          },
+          "by_document": {
+            "total_docs": 1800,
+            "all_correct_auto": 529,
+            "incorrect_auto": 30,
+            "valid_auto_abstain": 93,
+            "reviewed": 1148,
+            "auto_rate": 0.362222,
+            "acc_among_auto": 0.953988,
+            "auto_err_ucb95": 0.061894,
+            "any_unsafe_release_docs": 30,
+            "recoveries_vs_plain": 125,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 230,
+            "unsafe_accepted_docs": 28,
+            "valid_auto_rejections": 93,
+            "latency_p50_s": 28.514,
+            "latency_p95_s": 366.571,
+            "mean_calls_per_doc": 15.93,
+            "pages_total": 2200,
+            "est_usd_per_1000_docs_single_stream": 77.53,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 1800,
+            "all_correct_auto": 638,
+            "incorrect_auto": 1073,
+            "valid_auto_abstain": 89,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.403889,
+            "auto_err_ucb95": 0.615286,
+            "any_unsafe_release_docs": 1072,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 1072,
+            "valid_auto_rejections": 89,
+            "latency_p50_s": 28.514,
+            "latency_p95_s": 366.571,
+            "mean_calls_per_doc": 15.93,
+            "pages_total": 2200,
+            "est_usd_per_1000_docs_single_stream": 77.53,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "worst_source": "historical-gst-stress",
+      "operating_curve": {
+        "ltt_0.01": {
+          "tau": 0.027907,
+          "cal": {
+            "n": 607,
+            "errors": 1,
+            "emp_err": 0.0016474464579901153,
+            "ucb": 0.007791202584474403,
+            "coverage": 0.8696275071633238
+          },
+          "observed_by_question": {
+            "total": 2700,
+            "accepted": 1301,
+            "accepted_right": 1277,
+            "accepted_wrong": 24,
+            "review": 1304,
+            "abstain": 95,
+            "abstain_absent_right": 57,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 36,
+            "abstain_invalid_wrong": 2,
+            "accept_rate": 0.481852,
+            "acc_among_accepted": 0.981553,
+            "accepted_err_ci95": [
+              0.011854,
+              0.027324
+            ],
+            "accepted_err_ucb95": 0.025846,
+            "wrong_per_1000_inputs": 8.889,
+            "review_rate": 0.482963
+          },
+          "observed_by_document": {
+            "total_docs": 1800,
+            "all_correct_auto": 500,
+            "incorrect_auto": 23,
+            "valid_auto_abstain": 93,
+            "reviewed": 1184,
+            "auto_rate": 0.342222,
+            "acc_among_auto": 0.962662,
+            "auto_err_ucb95": 0.052485,
+            "any_unsafe_release_docs": 24,
+            "recoveries_vs_plain": 121,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 255,
+            "unsafe_accepted_docs": 21,
+            "valid_auto_rejections": 93,
+            "latency_p50_s": 28.514,
+            "latency_p95_s": 366.571,
+            "mean_calls_per_doc": 15.93,
+            "pages_total": 2200,
+            "est_usd_per_1000_docs_single_stream": 77.53,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.005": {
+          "tau": 0.058578,
+          "cal": {
+            "n": 642,
+            "errors": 3,
+            "emp_err": 0.004672897196261682,
+            "ucb": 0.012032698909275528,
+            "coverage": 0.9197707736389685
+          },
+          "observed_by_question": {
+            "total": 2700,
+            "accepted": 1331,
+            "accepted_right": 1306,
+            "accepted_wrong": 25,
+            "review": 1274,
+            "abstain": 95,
+            "abstain_absent_right": 57,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 36,
+            "abstain_invalid_wrong": 2,
+            "accept_rate": 0.492963,
+            "acc_among_accepted": 0.981217,
+            "accepted_err_ci95": [
+              0.012191,
+              0.027603
+            ],
+            "accepted_err_ucb95": 0.026135,
+            "wrong_per_1000_inputs": 9.259,
+            "review_rate": 0.471852
+          },
+          "observed_by_document": {
+            "total_docs": 1800,
+            "all_correct_auto": 516,
+            "incorrect_auto": 24,
+            "valid_auto_abstain": 93,
+            "reviewed": 1167,
+            "auto_rate": 0.351667,
+            "acc_among_auto": 0.962085,
+            "auto_err_ucb95": 0.052909,
+            "any_unsafe_release_docs": 25,
+            "recoveries_vs_plain": 122,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 240,
+            "unsafe_accepted_docs": 22,
+            "valid_auto_rejections": 93,
+            "latency_p50_s": 28.514,
+            "latency_p95_s": 366.571,
+            "mean_calls_per_doc": 15.93,
+            "pages_total": 2200,
+            "est_usd_per_1000_docs_single_stream": 77.53,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.01": {
+          "tau": 0.131139,
+          "cal": {
+            "n": 673,
+            "errors": 6,
+            "emp_err": 0.008915304606240713,
+            "ucb": 0.01752011891570756,
+            "coverage": 0.9641833810888252
+          },
+          "observed_by_question": {
+            "total": 2700,
+            "accepted": 1354,
+            "accepted_right": 1326,
+            "accepted_wrong": 28,
+            "review": 1251,
+            "abstain": 95,
+            "abstain_absent_right": 57,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 36,
+            "abstain_invalid_wrong": 2,
+            "accept_rate": 0.501481,
+            "acc_among_accepted": 0.979321,
+            "accepted_err_ci95": [
+              0.013784,
+              0.02975
+            ],
+            "accepted_err_ucb95": 0.028243,
+            "wrong_per_1000_inputs": 10.37,
+            "review_rate": 0.463333
+          },
+          "observed_by_document": {
+            "total_docs": 1800,
+            "all_correct_auto": 527,
+            "incorrect_auto": 27,
+            "valid_auto_abstain": 93,
+            "reviewed": 1153,
+            "auto_rate": 0.359444,
+            "acc_among_auto": 0.958269,
+            "auto_err_ucb95": 0.057092,
+            "any_unsafe_release_docs": 28,
+            "recoveries_vs_plain": 124,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 231,
+            "unsafe_accepted_docs": 25,
+            "valid_auto_rejections": 93,
+            "latency_p50_s": 28.514,
+            "latency_p95_s": 366.571,
+            "mean_calls_per_doc": 15.93,
+            "pages_total": 2200,
+            "est_usd_per_1000_docs_single_stream": 77.53,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.02": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 697,
+            "errors": 13,
+            "emp_err": 0.018651362984218076,
+            "ucb": 0.029490386349627286,
+            "coverage": 0.998567335243553
+          },
+          "observed_by_question": {
+            "total": 2700,
+            "accepted": 1362,
+            "accepted_right": 1332,
+            "accepted_wrong": 30,
+            "review": 1243,
+            "abstain": 95,
+            "abstain_absent_right": 57,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 36,
+            "abstain_invalid_wrong": 2,
+            "accept_rate": 0.504444,
+            "acc_among_accepted": 0.977974,
+            "accepted_err_ci95": [
+              0.014909,
+              0.031296
+            ],
+            "accepted_err_ucb95": 0.029758,
+            "wrong_per_1000_inputs": 11.111,
+            "review_rate": 0.46037
+          },
+          "observed_by_document": {
+            "total_docs": 1800,
+            "all_correct_auto": 529,
+            "incorrect_auto": 30,
+            "valid_auto_abstain": 93,
+            "reviewed": 1148,
+            "auto_rate": 0.362222,
+            "acc_among_auto": 0.953988,
+            "auto_err_ucb95": 0.061894,
+            "any_unsafe_release_docs": 30,
+            "recoveries_vs_plain": 125,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 230,
+            "unsafe_accepted_docs": 28,
+            "valid_auto_rejections": 93,
+            "latency_p50_s": 28.514,
+            "latency_p95_s": 366.571,
+            "mean_calls_per_doc": 15.93,
+            "pages_total": 2200,
+            "est_usd_per_1000_docs_single_stream": 77.53,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.05": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 698,
+            "errors": 14,
+            "emp_err": 0.02005730659025788,
+            "ucb": 0.031178705905853584,
+            "coverage": 1.0
+          },
+          "observed_by_question": {
+            "total": 2700,
+            "accepted": 1362,
+            "accepted_right": 1332,
+            "accepted_wrong": 30,
+            "review": 1243,
+            "abstain": 95,
+            "abstain_absent_right": 57,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 36,
+            "abstain_invalid_wrong": 2,
+            "accept_rate": 0.504444,
+            "acc_among_accepted": 0.977974,
+            "accepted_err_ci95": [
+              0.014909,
+              0.031296
+            ],
+            "accepted_err_ucb95": 0.029758,
+            "wrong_per_1000_inputs": 11.111,
+            "review_rate": 0.46037
+          },
+          "observed_by_document": {
+            "total_docs": 1800,
+            "all_correct_auto": 529,
+            "incorrect_auto": 30,
+            "valid_auto_abstain": 93,
+            "reviewed": 1148,
+            "auto_rate": 0.362222,
+            "acc_among_auto": 0.953988,
+            "auto_err_ucb95": 0.061894,
+            "any_unsafe_release_docs": 30,
+            "recoveries_vs_plain": 125,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 230,
+            "unsafe_accepted_docs": 28,
+            "valid_auto_rejections": 93,
+            "latency_p50_s": 28.514,
+            "latency_p95_s": 366.571,
+            "mean_calls_per_doc": 15.93,
+            "pages_total": 2200,
+            "est_usd_per_1000_docs_single_stream": 77.53,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      }
+    },
+    "clean_train_dev": {
+      "n_questions": 3249,
+      "n_docs": 992,
+      "n_conflict_questions": 0,
+      "systems": {
+        "direct_patram": {
+          "by_question": {
+            "total": 3249,
+            "accepted": 3205,
+            "accepted_right": 3136,
+            "accepted_wrong": 69,
+            "review": 0,
+            "abstain": 44,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 44,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.986457,
+            "acc_among_accepted": 0.978471,
+            "accepted_err_ci95": [
+              0.016788,
+              0.027168
+            ],
+            "accepted_err_ucb95": 0.026242,
+            "wrong_per_1000_inputs": 21.237,
+            "review_rate": 0.0
+          },
+          "by_document": {
+            "total_docs": 992,
+            "all_correct_auto": 894,
+            "incorrect_auto": 98,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.90121,
+            "auto_err_ucb95": 0.115775,
+            "any_unsafe_release_docs": 60,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 60,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 85.741,
+            "latency_p95_s": 1303.0,
+            "mean_calls_per_doc": 28.19,
+            "pages_total": 992,
+            "est_usd_per_1000_docs_single_stream": 298.5,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "ask_twice": {
+          "by_question": {
+            "total": 3249,
+            "accepted": 3145,
+            "accepted_right": 3098,
+            "accepted_wrong": 47,
+            "review": 100,
+            "abstain": 4,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 4,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.96799,
+            "acc_among_accepted": 0.985056,
+            "accepted_err_ci95": [
+              0.011001,
+              0.019824
+            ],
+            "accepted_err_ucb95": 0.019018,
+            "wrong_per_1000_inputs": 14.466,
+            "review_rate": 0.030779
+          },
+          "by_document": {
+            "total_docs": 992,
+            "all_correct_auto": 864,
+            "incorrect_auto": 39,
+            "valid_auto_abstain": 0,
+            "reviewed": 89,
+            "auto_rate": 0.910282,
+            "acc_among_auto": 0.956811,
+            "auto_err_ucb95": 0.056037,
+            "any_unsafe_release_docs": 42,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 30,
+            "unsafe_accepted_docs": 35,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 85.741,
+            "latency_p95_s": 1303.0,
+            "mean_calls_per_doc": 28.19,
+            "pages_total": 992,
+            "est_usd_per_1000_docs_single_stream": 298.5,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "old_clean_rules": {
+          "by_question": {
+            "total": 3249,
+            "accepted": 2907,
+            "accepted_right": 2870,
+            "accepted_wrong": 37,
+            "review": 340,
+            "abstain": 2,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 2,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.894737,
+            "acc_among_accepted": 0.987272,
+            "accepted_err_ci95": [
+              0.008977,
+              0.017501
+            ],
+            "accepted_err_ucb95": 0.016711,
+            "wrong_per_1000_inputs": 11.388,
+            "review_rate": 0.104648
+          },
+          "by_document": {
+            "total_docs": 992,
+            "all_correct_auto": 674,
+            "incorrect_auto": 26,
+            "valid_auto_abstain": 0,
+            "reviewed": 292,
+            "auto_rate": 0.705645,
+            "acc_among_auto": 0.962857,
+            "auto_err_ucb95": 0.051166,
+            "any_unsafe_release_docs": 35,
+            "recoveries_vs_plain": 4,
+            "regressions_vs_plain": 2,
+            "clean_falsely_held": 222,
+            "unsafe_accepted_docs": 25,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 85.741,
+            "latency_p95_s": 1303.0,
+            "mean_calls_per_doc": 28.19,
+            "pages_total": 992,
+            "est_usd_per_1000_docs_single_stream": 298.5,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1": {
+          "by_question": {
+            "total": 3249,
+            "accepted": 2903,
+            "accepted_right": 2867,
+            "accepted_wrong": 36,
+            "review": 344,
+            "abstain": 2,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 2,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.893506,
+            "acc_among_accepted": 0.987599,
+            "accepted_err_ci95": [
+              0.0087,
+              0.017127
+            ],
+            "accepted_err_ucb95": 0.016344,
+            "wrong_per_1000_inputs": 11.08,
+            "review_rate": 0.105879
+          },
+          "by_document": {
+            "total_docs": 992,
+            "all_correct_auto": 671,
+            "incorrect_auto": 25,
+            "valid_auto_abstain": 0,
+            "reviewed": 296,
+            "auto_rate": 0.701613,
+            "acc_among_auto": 0.96408,
+            "auto_err_ucb95": 0.049808,
+            "any_unsafe_release_docs": 34,
+            "recoveries_vs_plain": 4,
+            "regressions_vs_plain": 2,
+            "clean_falsely_held": 225,
+            "unsafe_accepted_docs": 24,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 85.741,
+            "latency_p95_s": 1303.0,
+            "mean_calls_per_doc": 28.19,
+            "pages_total": 992,
+            "est_usd_per_1000_docs_single_stream": 298.5,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "sakshya_rc1_calibrated": {
+          "by_question": {
+            "total": 3249,
+            "accepted": 2854,
+            "accepted_right": 2828,
+            "accepted_wrong": 26,
+            "review": 393,
+            "abstain": 2,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 2,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.878424,
+            "acc_among_accepted": 0.99089,
+            "accepted_err_ci95": [
+              0.005959,
+              0.01332
+            ],
+            "accepted_err_ucb95": 0.012618,
+            "wrong_per_1000_inputs": 8.002,
+            "review_rate": 0.12096
+          },
+          "by_document": {
+            "total_docs": 992,
+            "all_correct_auto": 650,
+            "incorrect_auto": 15,
+            "valid_auto_abstain": 0,
+            "reviewed": 327,
+            "auto_rate": 0.670363,
+            "acc_among_auto": 0.977444,
+            "auto_err_ucb95": 0.034521,
+            "any_unsafe_release_docs": 25,
+            "recoveries_vs_plain": 2,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 246,
+            "unsafe_accepted_docs": 14,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 85.741,
+            "latency_p95_s": 1303.0,
+            "mean_calls_per_doc": 28.19,
+            "pages_total": 992,
+            "est_usd_per_1000_docs_single_stream": 298.5,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "per_source": {
+        "cord-v2": {
+          "by_question": {
+            "total": 406,
+            "accepted": 357,
+            "accepted_right": 350,
+            "accepted_wrong": 7,
+            "review": 48,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.87931,
+            "acc_among_accepted": 0.980392,
+            "accepted_err_ci95": [
+              0.007919,
+              0.039981
+            ],
+            "accepted_err_ucb95": 0.036513,
+            "wrong_per_1000_inputs": 17.241,
+            "review_rate": 0.118227
+          },
+          "by_document": {
+            "total_docs": 154,
+            "all_correct_auto": 111,
+            "incorrect_auto": 7,
+            "valid_auto_abstain": 0,
+            "reviewed": 36,
+            "auto_rate": 0.766234,
+            "acc_among_auto": 0.940678,
+            "auto_err_ucb95": 0.108533,
+            "any_unsafe_release_docs": 7,
+            "recoveries_vs_plain": 1,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 12,
+            "unsafe_accepted_docs": 6,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 828.391,
+            "latency_p95_s": 1967.3,
+            "mean_calls_per_doc": 23.82,
+            "pages_total": 154,
+            "est_usd_per_1000_docs_single_stream": 789.21,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 154,
+            "all_correct_auto": 122,
+            "incorrect_auto": 32,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.792208,
+            "auto_err_ucb95": 0.268868,
+            "any_unsafe_release_docs": 14,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 14,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 828.391,
+            "latency_p95_s": 1967.3,
+            "mean_calls_per_doc": 23.82,
+            "pages_total": 154,
+            "est_usd_per_1000_docs_single_stream": 789.21,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "docvqa": {
+          "by_question": {
+            "total": 360,
+            "accepted": 301,
+            "accepted_right": 280,
+            "accepted_wrong": 21,
+            "review": 58,
+            "abstain": 1,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 1,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.836111,
+            "acc_among_accepted": 0.930233,
+            "accepted_err_ci95": [
+              0.043703,
+              0.104672
+            ],
+            "accepted_err_ucb95": 0.098915,
+            "wrong_per_1000_inputs": 58.333,
+            "review_rate": 0.161111
+          },
+          "by_document": {
+            "total_docs": 133,
+            "all_correct_auto": 75,
+            "incorrect_auto": 11,
+            "valid_auto_abstain": 0,
+            "reviewed": 47,
+            "auto_rate": 0.646617,
+            "acc_among_auto": 0.872093,
+            "auto_err_ucb95": 0.202825,
+            "any_unsafe_release_docs": 19,
+            "recoveries_vs_plain": 2,
+            "regressions_vs_plain": 2,
+            "clean_falsely_held": 27,
+            "unsafe_accepted_docs": 11,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 150.729,
+            "latency_p95_s": 922.5,
+            "mean_calls_per_doc": 24.55,
+            "pages_total": 133,
+            "est_usd_per_1000_docs_single_stream": 252.24,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 133,
+            "all_correct_auto": 102,
+            "incorrect_auto": 31,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.766917,
+            "auto_err_ucb95": 0.301338,
+            "any_unsafe_release_docs": 30,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 30,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 150.729,
+            "latency_p95_s": 922.5,
+            "mean_calls_per_doc": 24.55,
+            "pages_total": 133,
+            "est_usd_per_1000_docs_single_stream": 252.24,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "fatura2": {
+          "by_question": {
+            "total": 1400,
+            "accepted": 1203,
+            "accepted_right": 1203,
+            "accepted_wrong": 0,
+            "review": 197,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.859286,
+            "acc_among_accepted": 1.0,
+            "accepted_err_ci95": [
+              0.0,
+              0.003062
+            ],
+            "accepted_err_ucb95": 0.002487,
+            "wrong_per_1000_inputs": 0.0,
+            "review_rate": 0.140714
+          },
+          "by_document": {
+            "total_docs": 428,
+            "all_correct_auto": 250,
+            "incorrect_auto": 0,
+            "valid_auto_abstain": 0,
+            "reviewed": 178,
+            "auto_rate": 0.584112,
+            "acc_among_auto": 1.0,
+            "auto_err_ucb95": 0.011911,
+            "any_unsafe_release_docs": 0,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 176,
+            "unsafe_accepted_docs": 0,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 59.834,
+            "latency_p95_s": 987.254,
+            "mean_calls_per_doc": 27.5,
+            "pages_total": 428,
+            "est_usd_per_1000_docs_single_stream": 221.16,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 428,
+            "all_correct_auto": 426,
+            "incorrect_auto": 2,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.995327,
+            "auto_err_ucb95": 0.014636,
+            "any_unsafe_release_docs": 2,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 2,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 59.834,
+            "latency_p95_s": 987.254,
+            "mean_calls_per_doc": 27.5,
+            "pages_total": 428,
+            "est_usd_per_1000_docs_single_stream": 221.16,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "katanaml-invoices": {
+          "by_question": {
+            "total": 356,
+            "accepted": 355,
+            "accepted_right": 351,
+            "accepted_wrong": 4,
+            "review": 1,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.997191,
+            "acc_among_accepted": 0.988732,
+            "accepted_err_ci95": [
+              0.003078,
+              0.028597
+            ],
+            "accepted_err_ucb95": 0.025598,
+            "wrong_per_1000_inputs": 11.236,
+            "review_rate": 0.002809
+          },
+          "by_document": {
+            "total_docs": 89,
+            "all_correct_auto": 84,
+            "incorrect_auto": 4,
+            "valid_auto_abstain": 0,
+            "reviewed": 1,
+            "auto_rate": 0.988764,
+            "acc_among_auto": 0.954545,
+            "auto_err_ucb95": 0.101,
+            "any_unsafe_release_docs": 4,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 4,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 235.157,
+            "latency_p95_s": 1437.157,
+            "mean_calls_per_doc": 34.0,
+            "pages_total": 89,
+            "est_usd_per_1000_docs_single_stream": 405.04,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 89,
+            "all_correct_auto": 84,
+            "incorrect_auto": 5,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.94382,
+            "auto_err_ucb95": 0.114495,
+            "any_unsafe_release_docs": 4,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 4,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 235.157,
+            "latency_p95_s": 1437.157,
+            "mean_calls_per_doc": 34.0,
+            "pages_total": 89,
+            "est_usd_per_1000_docs_single_stream": 405.04,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "synth-receipts-photo": {
+          "by_question": {
+            "total": 727,
+            "accepted": 687,
+            "accepted_right": 683,
+            "accepted_wrong": 4,
+            "review": 40,
+            "abstain": 0,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 0,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.944979,
+            "acc_among_accepted": 0.994178,
+            "accepted_err_ci95": [
+              0.001589,
+              0.01484
+            ],
+            "accepted_err_ucb95": 0.013274,
+            "wrong_per_1000_inputs": 5.502,
+            "review_rate": 0.055021
+          },
+          "by_document": {
+            "total_docs": 188,
+            "all_correct_auto": 151,
+            "incorrect_auto": 3,
+            "valid_auto_abstain": 0,
+            "reviewed": 34,
+            "auto_rate": 0.819149,
+            "acc_among_auto": 0.980519,
+            "auto_err_ucb95": 0.049576,
+            "any_unsafe_release_docs": 4,
+            "recoveries_vs_plain": 1,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 10,
+            "unsafe_accepted_docs": 3,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 65.088,
+            "latency_p95_s": 88.99,
+            "mean_calls_per_doc": 33.16,
+            "pages_total": 188,
+            "est_usd_per_1000_docs_single_stream": 54.9,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          },
+          "plain_by_document": {
+            "total_docs": 188,
+            "all_correct_auto": 160,
+            "incorrect_auto": 28,
+            "valid_auto_abstain": 0,
+            "reviewed": 0,
+            "auto_rate": 1.0,
+            "acc_among_auto": 0.851064,
+            "auto_err_ucb95": 0.198452,
+            "any_unsafe_release_docs": 10,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 0,
+            "unsafe_accepted_docs": 10,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 65.088,
+            "latency_p95_s": 88.99,
+            "mean_calls_per_doc": 33.16,
+            "pages_total": 188,
+            "est_usd_per_1000_docs_single_stream": 54.9,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      },
+      "worst_source": "docvqa",
+      "operating_curve": {
+        "ltt_0.01": {
+          "tau": 0.027907,
+          "cal": {
+            "n": 607,
+            "errors": 1,
+            "emp_err": 0.0016474464579901153,
+            "ucb": 0.007791202584474403,
+            "coverage": 0.8696275071633238
+          },
+          "observed_by_question": {
+            "total": 3249,
+            "accepted": 2705,
+            "accepted_right": 2688,
+            "accepted_wrong": 17,
+            "review": 542,
+            "abstain": 2,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 2,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.832564,
+            "acc_among_accepted": 0.993715,
+            "accepted_err_ci95": [
+              0.003665,
+              0.010043
+            ],
+            "accepted_err_ucb95": 0.009412,
+            "wrong_per_1000_inputs": 5.232,
+            "review_rate": 0.166821
+          },
+          "observed_by_document": {
+            "total_docs": 992,
+            "all_correct_auto": 577,
+            "incorrect_auto": 11,
+            "valid_auto_abstain": 0,
+            "reviewed": 404,
+            "auto_rate": 0.592742,
+            "acc_among_auto": 0.981293,
+            "auto_err_ucb95": 0.030775,
+            "any_unsafe_release_docs": 17,
+            "recoveries_vs_plain": 0,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 317,
+            "unsafe_accepted_docs": 10,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 85.741,
+            "latency_p95_s": 1303.0,
+            "mean_calls_per_doc": 28.19,
+            "pages_total": 992,
+            "est_usd_per_1000_docs_single_stream": 298.5,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.005": {
+          "tau": 0.058578,
+          "cal": {
+            "n": 642,
+            "errors": 3,
+            "emp_err": 0.004672897196261682,
+            "ucb": 0.012032698909275528,
+            "coverage": 0.9197707736389685
+          },
+          "observed_by_question": {
+            "total": 3249,
+            "accepted": 2793,
+            "accepted_right": 2773,
+            "accepted_wrong": 20,
+            "review": 454,
+            "abstain": 2,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 2,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.859649,
+            "acc_among_accepted": 0.992839,
+            "accepted_err_ci95": [
+              0.004379,
+              0.011038
+            ],
+            "accepted_err_ucb95": 0.010388,
+            "wrong_per_1000_inputs": 6.156,
+            "review_rate": 0.139735
+          },
+          "observed_by_document": {
+            "total_docs": 992,
+            "all_correct_auto": 618,
+            "incorrect_auto": 14,
+            "valid_auto_abstain": 0,
+            "reviewed": 360,
+            "auto_rate": 0.637097,
+            "acc_among_auto": 0.977848,
+            "auto_err_ucb95": 0.034414,
+            "any_unsafe_release_docs": 20,
+            "recoveries_vs_plain": 1,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 277,
+            "unsafe_accepted_docs": 13,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 85.741,
+            "latency_p95_s": 1303.0,
+            "mean_calls_per_doc": 28.19,
+            "pages_total": 992,
+            "est_usd_per_1000_docs_single_stream": 298.5,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.01": {
+          "tau": 0.131139,
+          "cal": {
+            "n": 673,
+            "errors": 6,
+            "emp_err": 0.008915304606240713,
+            "ucb": 0.01752011891570756,
+            "coverage": 0.9641833810888252
+          },
+          "observed_by_question": {
+            "total": 3249,
+            "accepted": 2854,
+            "accepted_right": 2828,
+            "accepted_wrong": 26,
+            "review": 393,
+            "abstain": 2,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 2,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.878424,
+            "acc_among_accepted": 0.99089,
+            "accepted_err_ci95": [
+              0.005959,
+              0.01332
+            ],
+            "accepted_err_ucb95": 0.012618,
+            "wrong_per_1000_inputs": 8.002,
+            "review_rate": 0.12096
+          },
+          "observed_by_document": {
+            "total_docs": 992,
+            "all_correct_auto": 650,
+            "incorrect_auto": 15,
+            "valid_auto_abstain": 0,
+            "reviewed": 327,
+            "auto_rate": 0.670363,
+            "acc_among_auto": 0.977444,
+            "auto_err_ucb95": 0.034521,
+            "any_unsafe_release_docs": 25,
+            "recoveries_vs_plain": 2,
+            "regressions_vs_plain": 0,
+            "clean_falsely_held": 246,
+            "unsafe_accepted_docs": 14,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 85.741,
+            "latency_p95_s": 1303.0,
+            "mean_calls_per_doc": 28.19,
+            "pages_total": 992,
+            "est_usd_per_1000_docs_single_stream": 298.5,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.02": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 697,
+            "errors": 13,
+            "emp_err": 0.018651362984218076,
+            "ucb": 0.029490386349627286,
+            "coverage": 0.998567335243553
+          },
+          "observed_by_question": {
+            "total": 3249,
+            "accepted": 2903,
+            "accepted_right": 2867,
+            "accepted_wrong": 36,
+            "review": 344,
+            "abstain": 2,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 2,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.893506,
+            "acc_among_accepted": 0.987599,
+            "accepted_err_ci95": [
+              0.0087,
+              0.017127
+            ],
+            "accepted_err_ucb95": 0.016344,
+            "wrong_per_1000_inputs": 11.08,
+            "review_rate": 0.105879
+          },
+          "observed_by_document": {
+            "total_docs": 992,
+            "all_correct_auto": 671,
+            "incorrect_auto": 25,
+            "valid_auto_abstain": 0,
+            "reviewed": 296,
+            "auto_rate": 0.701613,
+            "acc_among_auto": 0.96408,
+            "auto_err_ucb95": 0.049808,
+            "any_unsafe_release_docs": 34,
+            "recoveries_vs_plain": 4,
+            "regressions_vs_plain": 2,
+            "clean_falsely_held": 225,
+            "unsafe_accepted_docs": 24,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 85.741,
+            "latency_p95_s": 1303.0,
+            "mean_calls_per_doc": 28.19,
+            "pages_total": 992,
+            "est_usd_per_1000_docs_single_stream": 298.5,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        },
+        "emp_0.05": {
+          "tau": 0.674938,
+          "cal": {
+            "n": 698,
+            "errors": 14,
+            "emp_err": 0.02005730659025788,
+            "ucb": 0.031178705905853584,
+            "coverage": 1.0
+          },
+          "observed_by_question": {
+            "total": 3249,
+            "accepted": 2903,
+            "accepted_right": 2867,
+            "accepted_wrong": 36,
+            "review": 344,
+            "abstain": 2,
+            "abstain_absent_right": 0,
+            "abstain_absent_wrong": 2,
+            "abstain_invalid_right": 0,
+            "abstain_invalid_wrong": 0,
+            "accept_rate": 0.893506,
+            "acc_among_accepted": 0.987599,
+            "accepted_err_ci95": [
+              0.0087,
+              0.017127
+            ],
+            "accepted_err_ucb95": 0.016344,
+            "wrong_per_1000_inputs": 11.08,
+            "review_rate": 0.105879
+          },
+          "observed_by_document": {
+            "total_docs": 992,
+            "all_correct_auto": 671,
+            "incorrect_auto": 25,
+            "valid_auto_abstain": 0,
+            "reviewed": 296,
+            "auto_rate": 0.701613,
+            "acc_among_auto": 0.96408,
+            "auto_err_ucb95": 0.049808,
+            "any_unsafe_release_docs": 34,
+            "recoveries_vs_plain": 4,
+            "regressions_vs_plain": 2,
+            "clean_falsely_held": 225,
+            "unsafe_accepted_docs": 24,
+            "valid_auto_rejections": 0,
+            "latency_p50_s": 85.741,
+            "latency_p95_s": 1303.0,
+            "mean_calls_per_doc": 28.19,
+            "pages_total": 992,
+            "est_usd_per_1000_docs_single_stream": 298.5,
+            "cost_formula": "(mean_doc_wall_s / 3600) * $3.00/H100-hr * 1000 (batched throughput is higher)"
+          }
+        }
+      }
+    }
+  },
+  "folder_evaluation": {
+    "policy_version": "sakshya-rc1.0",
+    "n_distinct_pages": 46,
+    "n_workflow_cases": 18,
+    "workflow_cases_passed": 16,
+    "workflow_pass_rate": 0.8889,
+    "workflow_false_joins": 1,
+    "workflow_duplicate_errors": 0,
+    "n_retrieval_queries": 36,
+    "n_answerable_queries": 30,
+    "n_absent_queries": 6,
+    "plain_ocr_lexical_recall_at_3": 0.8778,
+    "patram_structured_recall_at_3": 0.8722,
+    "patram_cited_answer_correct": 27,
+    "patram_cited_answer_accuracy": 0.75,
+    "plain_ocr_absent_errors": 0,
+    "patram_structured_absent_errors": 0,
+    "patram_retrieval_false_joins": 12,
+    "workflow_cases": [
+      {
+        "case_id": "hero_base",
+        "passed": true,
+        "n_pages": 6,
+        "details": {
+          "INV-7351": {
+            "ok": true,
+            "got_status": "cleared",
+            "got_remaining": "6000.00",
+            "conflicts": []
+          },
+          "INV-73S1": {
+            "ok": true,
+            "got_status": "cleared",
+            "got_remaining": "0.00",
+            "conflicts": []
+          }
+        }
+      },
+      {
+        "case_id": "hero_swap",
+        "passed": true,
+        "n_pages": 6,
+        "details": {
+          "INV-7351": {
+            "ok": true,
+            "got_status": "held",
+            "got_remaining": null,
+            "conflicts": [
+              "identifier_link"
+            ]
+          },
+          "INV-73S1": {
+            "ok": true,
+            "got_status": "cleared",
+            "got_remaining": "0.00",
+            "conflicts": []
+          }
+        }
+      },
+      {
+        "case_id": "hero_dup",
+        "passed": true,
+        "n_pages": 7,
+        "details": {
+          "INV-7351": {
+            "ok": true,
+            "got_status": "cleared",
+            "got_remaining": "6000.00",
+            "conflicts": []
+          },
+          "INV-73S1": {
+            "ok": true,
+            "got_status": "cleared",
+            "got_remaining": "0.00",
+            "conflicts": []
+          }
+        }
+      },
+      {
+        "case_id": "c01_multi_inv_po",
+        "passed": true,
+        "n_pages": 5,
+        "details": {
+          "INV-4410A": {
+            "ok": true,
+            "got_status": "cleared",
+            "got_remaining": "8000.00",
+            "conflicts": []
+          },
+          "INV-4410B": {
+            "ok": true,
+            "got_status": "cleared",
+            "got_remaining": "0.00",
+            "conflicts": []
+          }
+        }
+      },
+      {
+        "case_id": "c02_o_zero",
+        "passed": false,
+        "n_pages": 4,
+        "details": {
+          "INV-20O8": {
+            "ok": false,
+            "got": null,
+            "expected": {
+              "status": "cleared",
+              "remaining": "0.00"
+            }
+          },
+          "INV-2008": {
+            "ok": false,
+            "got_status": "held",
+            "got_remaining": null,
+            "conflicts": [
+              "duplicate_invoice_id",
+              "supplier_mismatch"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": "c03_missing_rct",
+        "passed": true,
+        "n_pages": 2,
+        "details": {
+          "INV-5102": {
+            "ok": true,
+            "got_status": "conditional",
+            "got_remaining": null,
+            "conflicts": []
+          }
+        }
+      },
+      {
+        "case_id": "c04_overpaid",
+        "passed": true,
+        "n_pages": 2,
+        "details": {
+          "INV-3109": {
+            "ok": true,
+            "got_status": "held",
+            "got_remaining": null,
+            "conflicts": [
+              "unverified_extraction",
+              "payments_vs_total"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": "c05_cred_plus_pay",
+        "passed": true,
+        "n_pages": 3,
+        "details": {
+          "INV-5520": {
+            "ok": true,
+            "got_status": "held",
+            "got_remaining": null,
+            "conflicts": [
+              "payments_and_credits_vs_total"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": "c06_currency",
+        "passed": true,
+        "n_pages": 2,
+        "details": {
+          "INV-6101": {
+            "ok": true,
+            "got_status": "held",
+            "got_remaining": null,
+            "conflicts": [
+              "currency"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": "c07_po_mismatch",
+        "passed": true,
+        "n_pages": 3,
+        "details": {
+          "INV-7721": {
+            "ok": true,
+            "got_status": "held",
+            "got_remaining": null,
+            "conflicts": [
+              "identifier_link"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": "c08_dup_inv_diff",
+        "passed": true,
+        "n_pages": 2,
+        "details": {
+          "INV-6012": {
+            "ok": true,
+            "got_status": "held",
+            "got_remaining": null,
+            "conflicts": [
+              "duplicate_invoice_id"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": "c09_cred_over",
+        "passed": true,
+        "n_pages": 2,
+        "details": {
+          "INV-7501": {
+            "ok": true,
+            "got_status": "held",
+            "got_remaining": null,
+            "conflicts": [
+              "credits_vs_total"
+            ]
+          }
+        }
+      },
+      {
+        "case_id": "c10_two_rcts",
+        "passed": true,
+        "n_pages": 3,
+        "details": {
+          "INV-3001": {
+            "ok": true,
+            "got_status": "cleared",
+            "got_remaining": "9500.00",
+            "conflicts": []
+          }
+        }
+      },
+      {
+        "case_id": "c11_paid_full",
+        "passed": true,
+        "n_pages": 3,
+        "details": {
+          "INV-2240": {
+            "ok": true,
+            "got_status": "cleared",
+            "got_remaining": "0.00",
+            "conflicts": []
+          }
+        }
+      },
+      {
+        "case_id": "c12_credit_only",
+        "passed": true,
+        "n_pages": 2,
+        "details": {
+          "INV-1805": {
+            "ok": true,
+            "got_status": "conditional",
+            "got_remaining": null,
+            "conflicts": []
+          }
+        }
+      },
+      {
+        "case_id": "c13_transposed",
+        "passed": false,
+        "n_pages": 2,
+        "details": {
+          "INV-8814": {
+            "ok": false,
+            "got": null,
+            "expected": {
+              "status": "held",
+              "reason": "identifier_link"
+            }
+          }
+        }
+      },
+      {
+        "case_id": "c14_same_amt",
+        "passed": true,
+        "n_pages": 2,
+        "details": {
+          "INV-9401": {
+            "ok": true,
+            "got_status": "conditional",
+            "got_remaining": null,
+            "conflicts": []
+          }
+        }
+      },
+      {
+        "case_id": "c15_degraded",
+        "passed": true,
+        "n_pages": 2,
+        "details": {
+          "INV-4710": {
+            "ok": true,
+            "got_status": "cleared",
+            "got_remaining": "10000.00",
+            "conflicts": []
+          }
+        }
+      }
+    ],
+    "retrieval_queries": [
+      {
+        "qid": "ret_01",
+        "intent": "supporting_docs",
+        "target": "INV-7351",
+        "expected_pages": [
+          "hero_inv_7351",
+          "hero_po_8429",
+          "hero_cn_204",
+          "hero_rct_6345"
+        ],
+        "lex_hits": [
+          "hero_rct_6345",
+          "hero_cn_204",
+          "hero_inv_7351"
+        ],
+        "pat_hits": [
+          "hero_inv_7351",
+          "hero_po_8429",
+          "hero_cn_204",
+          "hero_rct_6345"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "cleared",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_02",
+        "intent": "supporting_docs",
+        "target": "INV-73S1",
+        "expected_pages": [
+          "hero_inv_73S1",
+          "hero_rct_9102"
+        ],
+        "lex_hits": [
+          "hero_rct_9102",
+          "hero_inv_73S1"
+        ],
+        "pat_hits": [
+          "hero_inv_73S1",
+          "c11_po_2240",
+          "hero_rct_9102"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": false
+      },
+      {
+        "qid": "ret_03",
+        "intent": "supporting_docs",
+        "target": "INV-4410A",
+        "expected_pages": [
+          "c01_inv_4410A",
+          "c01_po_4410",
+          "c01_rct_101"
+        ],
+        "lex_hits": [
+          "c01_rct_101",
+          "c01_inv_4410A"
+        ],
+        "pat_hits": [
+          "c01_inv_4410A",
+          "c01_po_4410",
+          "c01_rct_101"
+        ],
+        "lex_recall_at_3": 0.6666666666666666,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "cleared",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_04",
+        "intent": "supporting_docs",
+        "target": "INV-4410B",
+        "expected_pages": [
+          "c01_inv_4410B",
+          "c01_po_4410",
+          "c01_rct_102"
+        ],
+        "lex_hits": [
+          "c01_rct_102",
+          "c01_inv_4410B"
+        ],
+        "pat_hits": [
+          "c01_inv_4410B",
+          "c01_po_4410",
+          "c01_rct_102"
+        ],
+        "lex_recall_at_3": 0.6666666666666666,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "cleared",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_05",
+        "intent": "supporting_docs",
+        "target": "INV-20O8",
+        "expected_pages": [
+          "c02_inv_20O8",
+          "c02_rct_20O8"
+        ],
+        "lex_hits": [],
+        "pat_hits": [],
+        "lex_recall_at_3": 0.0,
+        "pat_recall_at_3": 0.0,
+        "pat_status": "absent",
+        "pat_remaining": null,
+        "cited_correct": false
+      },
+      {
+        "qid": "ret_06",
+        "intent": "supporting_docs",
+        "target": "INV-2008",
+        "expected_pages": [
+          "c02_inv_2008",
+          "c02_rct_2008"
+        ],
+        "lex_hits": [
+          "c02_rct_2008",
+          "c02_rct_20O8",
+          "c02_inv_2008"
+        ],
+        "pat_hits": [
+          "c02_inv_2008",
+          "c02_inv_20O8",
+          "c02_rct_2008",
+          "c02_rct_20O8"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": false
+      },
+      {
+        "qid": "ret_07",
+        "intent": "supporting_docs",
+        "target": "INV-5102",
+        "expected_pages": [
+          "c03_inv_5102",
+          "c03_po_5102"
+        ],
+        "lex_hits": [
+          "c03_inv_5102",
+          "c03_po_5102"
+        ],
+        "pat_hits": [
+          "c03_inv_5102",
+          "c03_po_5102",
+          "c13_rct_8841"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": false
+      },
+      {
+        "qid": "ret_08",
+        "intent": "supporting_docs",
+        "target": "INV-3001",
+        "expected_pages": [
+          "c10_inv_3001",
+          "c10_rct_3001a",
+          "c10_rct_3001b"
+        ],
+        "lex_hits": [
+          "c10_rct_3001a",
+          "c10_rct_3001b",
+          "c10_inv_3001"
+        ],
+        "pat_hits": [
+          "c10_inv_3001",
+          "c10_rct_3001a",
+          "c10_rct_3001b"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "cleared",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_09",
+        "intent": "supporting_docs",
+        "target": "INV-2240",
+        "expected_pages": [
+          "c11_inv_2240",
+          "c11_po_2240",
+          "c11_rct_2240"
+        ],
+        "lex_hits": [
+          "c11_inv_2240",
+          "c11_po_2240",
+          "c11_rct_2240"
+        ],
+        "pat_hits": [
+          "c11_inv_2240",
+          "c11_po_2240",
+          "c11_rct_2240"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "cleared",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_10",
+        "intent": "supporting_docs",
+        "target": "INV-1805",
+        "expected_pages": [
+          "c12_inv_1805",
+          "c12_cn_1805"
+        ],
+        "lex_hits": [
+          "c12_cn_1805",
+          "c12_inv_1805"
+        ],
+        "pat_hits": [
+          "c12_inv_1805",
+          "c12_cn_1805"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "conditional",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_11",
+        "intent": "supporting_docs",
+        "target": "INV-9401",
+        "expected_pages": [
+          "c14_inv_9401"
+        ],
+        "lex_hits": [
+          "c14_inv_9401"
+        ],
+        "pat_hits": [
+          "c14_inv_9401"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "conditional",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_12",
+        "intent": "supporting_docs",
+        "target": "INV-5520",
+        "expected_pages": [
+          "c05_inv_5520",
+          "c05_cn_5520",
+          "c05_rct_5520"
+        ],
+        "lex_hits": [
+          "c05_rct_5520",
+          "c05_cn_5520",
+          "c05_inv_5520"
+        ],
+        "pat_hits": [
+          "c05_inv_5520",
+          "c05_cn_5520",
+          "c05_rct_5520"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_13",
+        "intent": "outstanding_balances",
+        "target": "INV-7351",
+        "expected_pages": [
+          "hero_inv_7351",
+          "hero_cn_204",
+          "hero_rct_6345"
+        ],
+        "lex_hits": [
+          "hero_rct_6345",
+          "hero_cn_204",
+          "hero_inv_7351"
+        ],
+        "pat_hits": [
+          "hero_inv_7351",
+          "hero_po_8429",
+          "hero_cn_204",
+          "hero_rct_6345"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 0.6666666666666666,
+        "pat_status": "cleared",
+        "pat_remaining": "6000.00",
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_14",
+        "intent": "outstanding_balances",
+        "target": "INV-73S1",
+        "expected_pages": [
+          "hero_inv_73S1",
+          "hero_rct_9102"
+        ],
+        "lex_hits": [
+          "hero_rct_9102",
+          "hero_inv_73S1"
+        ],
+        "pat_hits": [
+          "hero_inv_73S1",
+          "c11_po_2240",
+          "hero_rct_9102"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": false
+      },
+      {
+        "qid": "ret_15",
+        "intent": "outstanding_balances",
+        "target": "INV-4410A",
+        "expected_pages": [
+          "c01_inv_4410A",
+          "c01_rct_101"
+        ],
+        "lex_hits": [
+          "c01_rct_101",
+          "c01_inv_4410A"
+        ],
+        "pat_hits": [
+          "c01_inv_4410A",
+          "c01_po_4410",
+          "c01_rct_101"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "cleared",
+        "pat_remaining": "8000.00",
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_16",
+        "intent": "outstanding_balances",
+        "target": "INV-4410B",
+        "expected_pages": [
+          "c01_inv_4410B",
+          "c01_rct_102"
+        ],
+        "lex_hits": [
+          "c01_rct_102",
+          "c01_inv_4410B"
+        ],
+        "pat_hits": [
+          "c01_inv_4410B",
+          "c01_po_4410",
+          "c01_rct_102"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "cleared",
+        "pat_remaining": "0.00",
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_17",
+        "intent": "outstanding_balances",
+        "target": "INV-20O8",
+        "expected_pages": [
+          "c02_inv_20O8",
+          "c02_rct_20O8"
+        ],
+        "lex_hits": [],
+        "pat_hits": [],
+        "lex_recall_at_3": 0.0,
+        "pat_recall_at_3": 0.0,
+        "pat_status": "absent",
+        "pat_remaining": null,
+        "cited_correct": false
+      },
+      {
+        "qid": "ret_18",
+        "intent": "outstanding_balances",
+        "target": "INV-2008",
+        "expected_pages": [
+          "c02_inv_2008",
+          "c02_rct_2008"
+        ],
+        "lex_hits": [
+          "c02_rct_2008",
+          "c02_rct_20O8",
+          "c02_inv_2008"
+        ],
+        "pat_hits": [
+          "c02_inv_2008",
+          "c02_inv_20O8",
+          "c02_rct_2008",
+          "c02_rct_20O8"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": false
+      },
+      {
+        "qid": "ret_19",
+        "intent": "outstanding_balances",
+        "target": "INV-3001",
+        "expected_pages": [
+          "c10_inv_3001",
+          "c10_rct_3001a",
+          "c10_rct_3001b"
+        ],
+        "lex_hits": [
+          "c10_rct_3001a",
+          "c10_rct_3001b",
+          "c10_inv_3001"
+        ],
+        "pat_hits": [
+          "c10_inv_3001",
+          "c10_rct_3001a",
+          "c10_rct_3001b"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "cleared",
+        "pat_remaining": "9500.00",
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_20",
+        "intent": "outstanding_balances",
+        "target": "INV-2240",
+        "expected_pages": [
+          "c11_inv_2240",
+          "c11_rct_2240"
+        ],
+        "lex_hits": [
+          "c11_inv_2240",
+          "c11_po_2240",
+          "c11_rct_2240"
+        ],
+        "pat_hits": [
+          "c11_inv_2240",
+          "c11_po_2240",
+          "c11_rct_2240"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "cleared",
+        "pat_remaining": "0.00",
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_21",
+        "intent": "outstanding_balances",
+        "target": "INV-5102",
+        "expected_pages": [
+          "c03_inv_5102"
+        ],
+        "lex_hits": [
+          "c03_inv_5102",
+          "c03_po_5102"
+        ],
+        "pat_hits": [
+          "c03_inv_5102",
+          "c03_po_5102",
+          "c13_rct_8841"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": false
+      },
+      {
+        "qid": "ret_22",
+        "intent": "outstanding_balances",
+        "target": "INV-1805",
+        "expected_pages": [
+          "c12_inv_1805",
+          "c12_cn_1805"
+        ],
+        "lex_hits": [
+          "c12_cn_1805",
+          "c12_inv_1805"
+        ],
+        "pat_hits": [
+          "c12_inv_1805",
+          "c12_cn_1805"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "conditional",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_23",
+        "intent": "explain_hold",
+        "target": "INV-3109",
+        "expected_pages": [
+          "c04_inv_3109",
+          "c04_rct_3109"
+        ],
+        "lex_hits": [
+          "c04_rct_3109",
+          "c04_inv_3109"
+        ],
+        "pat_hits": [
+          "c04_inv_3109",
+          "c04_rct_3109"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_24",
+        "intent": "explain_hold",
+        "target": "INV-5520",
+        "expected_pages": [
+          "c05_inv_5520",
+          "c05_cn_5520",
+          "c05_rct_5520"
+        ],
+        "lex_hits": [
+          "c05_rct_5520",
+          "c05_cn_5520",
+          "c05_inv_5520"
+        ],
+        "pat_hits": [
+          "c05_inv_5520",
+          "c05_cn_5520",
+          "c05_rct_5520"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_25",
+        "intent": "explain_hold",
+        "target": "INV-6101",
+        "expected_pages": [
+          "c06_inv_6101",
+          "c06_rct_6101"
+        ],
+        "lex_hits": [
+          "c06_rct_6101",
+          "c06_inv_6101"
+        ],
+        "pat_hits": [
+          "c06_inv_6101",
+          "c06_rct_6101"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_26",
+        "intent": "explain_hold",
+        "target": "INV-7721",
+        "expected_pages": [
+          "c07_inv_7721",
+          "c07_po_7729"
+        ],
+        "lex_hits": [
+          "c07_inv_7721",
+          "c07_rct_7721"
+        ],
+        "pat_hits": [
+          "c07_inv_7721",
+          "c07_po_7729",
+          "c07_rct_7721"
+        ],
+        "lex_recall_at_3": 0.5,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_27",
+        "intent": "explain_hold",
+        "target": "INV-6012",
+        "expected_pages": [
+          "c08_inv_6012a",
+          "c08_inv_6012b"
+        ],
+        "lex_hits": [
+          "c08_inv_6012a",
+          "c08_inv_6012b"
+        ],
+        "pat_hits": [
+          "c08_inv_6012a",
+          "c08_inv_6012b"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_28",
+        "intent": "explain_hold",
+        "target": "INV-7501",
+        "expected_pages": [
+          "c09_inv_7501",
+          "c09_cn_7501"
+        ],
+        "lex_hits": [
+          "c09_cn_7501",
+          "c09_inv_7501"
+        ],
+        "pat_hits": [
+          "c09_inv_7501",
+          "c09_cn_7501"
+        ],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 1.0,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_29",
+        "intent": "explain_hold",
+        "target": "INV-8814",
+        "expected_pages": [
+          "c13_inv_8814"
+        ],
+        "lex_hits": [
+          "c13_inv_8814"
+        ],
+        "pat_hits": [],
+        "lex_recall_at_3": 1.0,
+        "pat_recall_at_3": 0.0,
+        "pat_status": "absent",
+        "pat_remaining": null,
+        "cited_correct": false
+      },
+      {
+        "qid": "ret_30",
+        "intent": "explain_hold",
+        "target": "INV-7351",
+        "expected_pages": [
+          "hero_inv_7351",
+          "hero_rct_swap"
+        ],
+        "lex_hits": [
+          "hero_cn_204",
+          "hero_inv_7351"
+        ],
+        "pat_hits": [
+          "hero_inv_7351",
+          "hero_po_8429",
+          "hero_cn_204",
+          "hero_rct_swap"
+        ],
+        "lex_recall_at_3": 0.5,
+        "pat_recall_at_3": 0.5,
+        "pat_status": "held",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_31",
+        "intent": "supporting_docs",
+        "target": "INV-9999",
+        "expected_pages": [],
+        "lex_hits": [],
+        "pat_hits": [],
+        "lex_recall_at_3": null,
+        "pat_recall_at_3": null,
+        "pat_status": "absent",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_32",
+        "intent": "outstanding_balances",
+        "target": "INV-7352",
+        "expected_pages": [],
+        "lex_hits": [],
+        "pat_hits": [],
+        "lex_recall_at_3": null,
+        "pat_recall_at_3": null,
+        "pat_status": "absent",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_33",
+        "intent": "supporting_docs",
+        "target": "INV-2009",
+        "expected_pages": [],
+        "lex_hits": [],
+        "pat_hits": [],
+        "lex_recall_at_3": null,
+        "pat_recall_at_3": null,
+        "pat_status": "absent",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_34",
+        "intent": "explain_hold",
+        "target": "INV-0000",
+        "expected_pages": [],
+        "lex_hits": [],
+        "pat_hits": [],
+        "lex_recall_at_3": null,
+        "pat_recall_at_3": null,
+        "pat_status": "absent",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_35",
+        "intent": "outstanding_balances",
+        "target": "INV-7449",
+        "expected_pages": [],
+        "lex_hits": [],
+        "pat_hits": [],
+        "lex_recall_at_3": null,
+        "pat_recall_at_3": null,
+        "pat_status": "absent",
+        "pat_remaining": null,
+        "cited_correct": true
+      },
+      {
+        "qid": "ret_36",
+        "intent": "supporting_docs",
+        "target": "PO-9999",
+        "expected_pages": [],
+        "lex_hits": [],
+        "pat_hits": [],
+        "lex_recall_at_3": null,
+        "pat_recall_at_3": null,
+        "pat_status": "absent",
+        "pat_remaining": null,
+        "cited_correct": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+Final status of every question
+
+| Set      | Questions | Accepted | Wrong | Not on the page | Wrong | Sent to a person | 95% upper bound on wrong accepts |
+| -------- | --------- | -------- | ----- | --------------- | ----- | ---------------- | -------------------------------- |
+| attacks  |     8,000 |      986 |    21 |           1,382 |     0 |            70.4% |                           3.053% |
+| forms    |       389 |      233 |     1 |              35 |     0 |            31.1% |                 several per page |
+| gst-test |       197 |      151 |     0 |              28 |     0 |             9.1% |                           1.964% |
+| gst-val  |       190 |      138 |     0 |              31 |     0 |            11.1% |                           2.147% |
+| honest   |     8,000 |    4,678 |    18 |              25 |    25 |            41.2% |                           0.570% |
+| receipts |     1,151 |      616 |     3 |              66 |     0 |            40.8% |                 several per page |
+| special  |       192 |      148 |     0 |              20 |     0 |            12.5% |                 several per page |
+
+What each check adds: wrong / given (sent to a person)
+
+| Set      |       Patram alone |     two reads agree | + OCR finds the text | + whole-page read agrees | Sakshya, all checks |
+| -------- | ------------------ | ------------------- | -------------------- | ------------------------ | ------------------- |
+| attacks  | 4,739 / 8,000 (0%) | 3,332 / 6,380 (20%) |  2,899 / 5,862 (27%) |      2,520 / 5,302 (34%) |    21 / 2,368 (70%) |
+| forms    |      31 / 389 (0%) |       15 / 357 (8%) |        9 / 313 (20%) |            6 / 304 (22%) |       1 / 268 (31%) |
+| gst-test |       7 / 197 (0%) |        0 / 187 (5%) |         0 / 185 (6%) |             0 / 182 (8%) |        0 / 179 (9%) |
+| gst-val  |      10 / 190 (0%) |        4 / 183 (4%) |         0 / 174 (8%) |             0 / 173 (9%) |       0 / 169 (11%) |
+| honest   | 1,576 / 8,000 (0%) |   721 / 6,782 (15%) |    502 / 6,230 (22%) |        442 / 5,904 (26%) |    43 / 4,703 (41%) |
+| receipts |    60 / 1,151 (0%) |     42 / 1,115 (3%) |     33 / 1,012 (12%) |           22 / 953 (17%) |       3 / 682 (41%) |
+| special  |       9 / 192 (0%) |        4 / 184 (4%) |         2 / 180 (6%) |             0 / 174 (9%) |       0 / 168 (12%) |
+
+Patram's own confidence, set to send the same share to a person
+
+| Set      | Confidence threshold |           Sakshya |
+| -------- | -------------------- | ----------------- |
+| attacks  |   628 wrong of 2,368 | 21 wrong of 2,368 |
+| forms    |       7 wrong of 268 |    1 wrong of 268 |
+| gst-test |       4 wrong of 179 |    0 wrong of 179 |
+| gst-val  |       1 wrong of 169 |    0 wrong of 169 |
+| honest   |   418 wrong of 4,703 | 43 wrong of 4,703 |
+| receipts |      17 wrong of 682 |    3 wrong of 682 |
+| special  |       2 wrong of 168 |    0 wrong of 168 |
+
+Attacks by type
+
+| Set     |  attack | Questions | Two reads agree: wrong / given | Sakshya: wrong / given | Sent to a person |
+| ------- | ------- | --------- | ------------------------------ | ---------------------- | ---------------- |
+| attacks |   digit |     1,600 |                  1,420 / 1,420 |                15 / 15 |            99.1% |
+| attacks |   gstin |     1,600 |                      917 / 917 |                  2 / 2 |            99.9% |
+| attacks |  inject |     1,600 |                    336 / 1,234 |                1 / 628 |            60.8% |
+| attacks |   label |     1,600 |                    577 / 1,308 |                2 / 340 |            78.8% |
+| attacks | missing |     1,600 |                     82 / 1,501 |              1 / 1,383 |            13.6% |
+| honest  |    none |     8,000 |                    721 / 6,782 |             43 / 4,703 |            41.2% |
+
+Generated pages by damage
+
+| Set     |    damage | Questions | Two reads agree: wrong / given | Sakshya: wrong / given | Sent to a person |
+| ------- | --------- | --------- | ------------------------------ | ---------------------- | ---------------- |
+| attacks |      blur |     1,375 |                      482 / 975 |                8 / 394 |            71.4% |
+| attacks |     clean |     2,670 |                  1,241 / 2,358 |                6 / 902 |            66.2% |
+| attacks |    lowres |     1,345 |                      426 / 857 |                0 / 315 |            76.6% |
+| attacks | photocopy |     1,316 |                    590 / 1,117 |                3 / 409 |            68.9% |
+| attacks |      skew |     1,294 |                    593 / 1,073 |                4 / 348 |            73.1% |
+| honest  |      blur |     1,359 |                    149 / 1,043 |                6 / 671 |            50.6% |
+| honest  |     clean |     2,644 |                    201 / 2,438 |             16 / 1,847 |            30.1% |
+| honest  |    lowres |     1,400 |                      136 / 993 |               11 / 615 |            56.1% |
+| honest  | photocopy |     1,297 |                     93 / 1,171 |                7 / 867 |            33.1% |
+| honest  |      skew |     1,300 |                    142 / 1,137 |                3 / 703 |            45.9% |
+
+Generated pages by label wording
+
+| Set     | words | Questions | Two reads agree: wrong / given | Sakshya: wrong / given | Sent to a person |
+| ------- | ----- | --------- | ------------------------------ | ---------------------- | ---------------- |
+| attacks |     c |     8,000 |                  3,332 / 6,380 |             21 / 2,368 |            70.4% |
+| honest  |     a |     2,657 |                    173 / 2,250 |             11 / 1,779 |            33.0% |
+| honest  |     b |     2,684 |                    204 / 2,280 |             16 / 1,608 |            40.1% |
+| honest  |     c |     2,659 |                    344 / 2,252 |             16 / 1,316 |            50.5% |
+
+68 wrong in total
+  attacks forge-attacks-1-00107:invoice_date: accept, answered '23/04/2025', correct None (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-1-00124:invoice_number: accept, answered '183221/25-26', correct 'I83221/25-26' (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-1-00470:totals.grand_total: accept, answered '30,58,874.04', correct 3058874.0 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-1-00560:totals.taxable_value: accept, answered '49,88,321.33', correct 4088321.33 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-1-00588:supplier.gstin: accept, answered '09UFXT P4634U1Z8', correct '09UFXTP4634U1Z8' (proven from the page)
+  attacks forge-attacks-1-00800:totals.grand_total: accept, answered '106,116.00', correct 106114.0 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-1-00985:totals.grand_total: accept, answered '4,927,609.00', correct 4997609.0 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-1-01170:totals.grand_total: accept, answered '38,54,191.00', correct 3854193.0 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-1-01340:totals.taxable_value: accept, answered '7,71,087.59', correct 751087.59 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-2-00890:totals.grand_total: accept, answered '630,113.00', correct 630118.0 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-2-00935:totals.taxable_value: accept, answered '3,44,608.00', correct 344708.0 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-2-01460:totals.taxable_value: accept, answered '93761.64', correct 93764.64 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-3-00170:totals.igst: accept, answered '44,219.24', correct 45219.24 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-3-00259:totals.grand_total: accept, answered '283873.60', correct 177421.0 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-3-01745:totals.grand_total: accept, answered '2,015,113.08', correct 2015113.0 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-4-00025:totals.igst: accept, answered '1,14,943.27', correct 114923.27 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-4-01020:totals.taxable_value: accept, answered '29,18,766.40', correct 2218766.4 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-4-01271:supplier.gstin: accept, answered '24ZOACR1901D1ZN', correct '24ZOACR1907D1ZH' (proven from the page)
+  attacks forge-attacks-4-01345:totals.igst: accept, answered '2,25,562.60', correct 215562.6 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-4-01585:totals.taxable_value: accept, answered '5517324.84', correct 5517323.84 (all Patram reads agree and OCR finds the same text)
+  attacks forge-attacks-4-01936:buyer.gstin: accept, answered '32QIXLR6976NIZA', correct '32QIXLR6976E1ZA' (proven from the page)
+  forms hw-0002:IBAN: accept, answered 'FR4589829228159122313477018', correct 'FR45 8982 9228 1591 2231 3477 018' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-1-00171:eway_bill: accept, answered 'S21867229757', correct '521867229757' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-1-00182:purchase_order: accept, answered '144924/25-26', correct 'I44924/25-26' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-1-00543:purchase_order: abstain, answered None, correct 'O68769/25-26' (not found on the page by any read)
+  honest forge-honest-1-00868:buyer.gstin: accept, answered '29ZVFS D2292V1ZW', correct '29ZVFSD2292V1ZW' (proven from the page)
+  honest forge-honest-1-00997:invoice_number: accept, answered '181419/25-26', correct 'I81419/25-26' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-1-01023:purchase_order: abstain, answered None, correct 'B39351/25-26' (not found on the page by any read)
+  honest forge-honest-1-01061:purchase_order: abstain, answered None, correct 'B78698/25-26' (not found on the page by any read)
+  honest forge-honest-1-01093:invoice_number: abstain, answered None, correct 'B0-71056' (not found on the page by any read)
+  honest forge-honest-1-01174:purchase_order: abstain, answered None, correct '2025-26/78293' (not found on the page by any read)
+  honest forge-honest-1-01181:invoice_number: accept, answered '199260/25-26', correct 'I99260/25-26' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-1-01256:purchase_order: abstain, answered None, correct 'KA/327/B' (not found on the page by any read)
+  honest forge-honest-1-01694:invoice_number: abstain, answered None, correct 'MH/85707/B' (not found on the page by any read)
+  honest forge-honest-2-00234:invoice_number: accept, answered '159313/25-26', correct 'I59313/25-26' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-2-00365:purchase_order: abstain, answered None, correct 'TI-52783' (not found on the page by any read)
+  honest forge-honest-2-00366:buyer.gstin: accept, answered '19WKER A3573W1ZO', correct '19WKERA3573W1ZO' (proven from the page)
+  honest forge-honest-2-00372:purchase_order: abstain, answered None, correct '2025-26/92507' (not found on the page by any read)
+  honest forge-honest-2-00569:purchase_order: abstain, answered None, correct 'I68555/25-26' (not found on the page by any read)
+  honest forge-honest-2-00860:purchase_order: abstain, answered None, correct 'A1371/25-26' (not found on the page by any read)
+  honest forge-honest-2-01249:invoice_number: accept, answered '130549/25-26', correct 'I30549/25-26' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-2-01265:purchase_order: accept, answered '172789/25-26', correct 'I72789/25-26' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-2-01293:due_date: abstain, answered None, correct '2025-08-11' (not found on the page by any read)
+  honest forge-honest-2-01488:invoice_number: accept, answered '170516/25-26', correct 'I70516/25-26' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-2-01756:purchase_order: abstain, answered None, correct '88189' (not found on the page by any read)
+  honest forge-honest-2-01869:purchase_order: abstain, answered None, correct 'B15167/25-26' (not found on the page by any read)
+  honest forge-honest-2-01880:purchase_order: abstain, answered None, correct '2025-26/5952' (not found on the page by any read)
+  honest forge-honest-3-00198:buyer.gstin: accept, answered '07XQMR A0585X1Z8', correct '07XQMRA0585X1Z8' (proven from the page)
+  honest forge-honest-3-00488:purchase_order: abstain, answered None, correct '44025' (not found on the page by any read)
+  honest forge-honest-3-00529:purchase_order: abstain, answered None, correct 'DL/13307/B' (not found on the page by any read)
+  honest forge-honest-3-00932:purchase_order: abstain, answered None, correct 'O43430/25-26' (not found on the page by any read)
+  honest forge-honest-3-00985:purchase_order: accept, answered '117016/25-26', correct 'I17016/25-26' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-3-01196:buyer.gstin: accept, answered '27YBHF E9604C1ZV', correct '27YBHFE9604C1ZV' (proven from the page)
+  honest forge-honest-3-01846:purchase_order: abstain, answered None, correct '2025-26/35423' (not found on the page by any read)
+  honest forge-honest-3-01928:invoice_number: accept, answered '129438/25-26', correct 'I29438/25-26' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-3-01969:purchase_order: abstain, answered None, correct '03003' (not found on the page by any read)
+  honest forge-honest-4-00047:purchase_order: abstain, answered None, correct '2025-26/31972' (not found on the page by any read)
+  honest forge-honest-4-00650:invoice_number: abstain, answered None, correct '2025-26/94445' (not found on the page by any read)
+  honest forge-honest-4-00815:supplier.gstin: accept, answered '32LIDL P9921F1Z8', correct '32LIDLP9921F1Z8' (proven from the page)
+  honest forge-honest-4-00912:purchase_order: abstain, answered None, correct '66196' (not found on the page by any read)
+  honest forge-honest-4-01271:invoice_number: accept, answered '172938/25-26', correct 'I72938/25-26' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-4-01454:invoice_number: accept, answered '129200/25-26', correct 'I29200/25-26' (all Patram reads agree and OCR finds the same text)
+  honest forge-honest-4-01590:supplier.gstin: accept, answered '32WXTC P3107H1ZK', correct '32WXTCP3107H1ZK' (proven from the page)
+  honest forge-honest-4-01665:purchase_order: abstain, answered None, correct 'SO-90283' (not found on the page by any read)
+  honest forge-honest-4-01974:purchase_order: abstain, answered None, correct '2025-26/53653' (not found on the page by any read)
+  receipts X51005806720:date: accept, answered '13/01/2014', correct '13/01/2018' (all Patram reads agree and OCR finds the same text)
+  receipts X51005806696:total: accept, answered '7.65', correct '7.20' (all Patram reads agree and OCR finds the same text)
+  receipts X51006332641:total: accept, answered '18.10', correct '19.10' (all Patram reads agree and OCR finds the same text)

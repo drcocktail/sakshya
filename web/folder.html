@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sakshya · Messy Supplier Folder Reconciliation</title>
+<link rel="stylesheet" href="/web/style.css">
+<style>
+body{max-width:1540px;margin:auto;padding:0 1rem 2rem}
+a{color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:.8rem 0;border-bottom:1px solid rgba(38,42,120,.15);font-weight:620;flex-wrap:wrap;gap:.5rem}
+header{margin:1.1rem 0 .9rem}
+header h1{margin:0 0 .3rem;font-size:1.75rem}
+header p{margin:0;max-width:68rem;color:var(--soft)}
+.mode-bar,.controls,.intent-bar{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin:.7rem 0}
+.pill{padding:.22rem .6rem;border-radius:3px;font-size:.8rem;font-weight:650;border:1px solid rgba(38,42,120,.22);background:#fff}
+.pill.live{background:#e6f4f0;color:#0b5d4c;border-color:#0b5d4c}
+.pill.saved{background:#eef1fb;color:#262a78;border-color:#262a78}
+.banner{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;margin:.9rem 0}
+.kpi{background:#fff;border:1px solid rgba(38,42,120,.15);border-left:4px solid var(--ink);padding:.65rem .8rem;border-radius:4px}
+.kpi.ok{border-left-color:#0b5d4c}.kpi.bad{border-left-color:var(--wrong)}.kpi.warn{border-left-color:#b7791f}
+.kpi small{display:block;color:var(--soft);font-size:.76rem;text-transform:uppercase;letter-spacing:.03em}
+.kpi strong{font-size:1.35rem;display:block;margin-top:.15rem}
+.grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:1rem;align-items:start}
+.panel{background:#fff;border:1px solid rgba(38,42,120,.15);border-radius:4px;padding:.9rem}
+.panel h2{margin:0 0 .6rem;font-size:1.12rem;display:flex;justify-content:space-between;align-items:center}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th,td{padding:.45rem .4rem;border-bottom:1px solid var(--desk);text-align:left;vertical-align:top}
+th{font-size:.78rem;text-transform:uppercase;color:var(--soft)}
+.tag{display:inline-block;padding:.12rem .42rem;border-radius:3px;font-size:.74rem;font-weight:680}
+.tag.cleared{background:#e6f4f0;color:#0b5d4c}.tag.held{background:#ffe9ee;color:var(--wrong)}.tag.conditional{background:#fff5d6;color:#7a4b00}.tag.rev{background:#eef1fb;color:#262a78}
+.query-out{background:#f7f8fc;border:1px solid rgba(38,42,120,.16);padding:.75rem;border-radius:4px;margin-top:.6rem;font-size:.9rem}
+.docs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:.85rem;margin-top:.85rem}
+.doc-card{background:#fff;border:1px solid rgba(38,42,120,.16);border-radius:4px;padding:.75rem}
+.doc-card.conflict{border-color:var(--wrong);box-shadow:0 0 0 1px var(--wrong)}
+.doc-card h3{margin:0 0 .45rem;font-size:.96rem;display:flex;justify-content:space-between;gap:.4rem}
+.paper{position:relative;border:1px solid var(--desk);background:#fff;margin-bottom:.5rem}
+.paper img{width:100%;display:block}
+.box{position:absolute;background:#ffe27a60;outline:2px solid #be7807;pointer-events:none}
+.box.bad{background:#ffc2d185;outline-color:var(--wrong)}
+.frow{display:flex;justify-content:space-between;gap:.4rem;font-size:.82rem;padding:.24rem .2rem;border-bottom:1px solid var(--desk);cursor:pointer}
+.frow:hover{background:var(--yellow)}
+.frow.held{color:var(--wrong);font-weight:650}
+.review-form{display:flex;gap:.35rem;margin-top:.35rem;flex-wrap:wrap}
+.review-form input{flex:1;min-width:110px;padding:.25rem .4rem;font-size:.82rem}
+.review-form button{padding:.25rem .55rem;font-size:.78rem}
+.foot{font-size:.82rem;color:var(--soft);margin-top:1.2rem;border-top:1px solid rgba(38,42,120,.14);padding-top:.7rem}
+#search-input{padding:.42rem .6rem;min-width:220px;font-size:.92rem}
+@media(max-width:1000px){.grid2{grid-template-columns:1fr}.banner{grid-template-columns:1fr 1fr}}
+</style>
+<nav>
+  <div><a href="/">← Single page</a> · <a href="/web/packet.html">3-doc packet</a> · <strong>Messy supplier folder</strong></div>
+  <div><span id="mode-pill" class="pill saved">Saved H100 Patram 1.5 evidence</span></div>
+</nav>
+<header>
+  <h1>Which invoices still show an outstanding balance, how much, and which ones need me?</h1>
+  <p>Drop an unordered folder of Indian distributor bills — invoices, purchase orders, credit notes, payment receipts, visually similar IDs (<code>INV-7351</code> vs <code>INV-73S1</code>), and duplicates. Frozen Patram 1.5 extracts every typed record through one verified Track 3 policy (<code>sakshya-rc1.0</code>); Sakshya links documents conservatively, blocks conflicts, and keeps held items out of verified totals.</p>
+</header>
+
+<div class="controls" aria-label="Hero intervention controls">
+  <strong>Hero intervention:</strong>
+  <button data-scenario="baseline">1 · Baseline folder (₹6,000 remaining)</button>
+  <button data-scenario="swap_receipt">2 · Swap receipt #1 → INV-7449 (conflict)</button>
+  <button data-scenario="add_duplicate">3 · Restore + add duplicate receipt</button>
+  <button id="btn-csv">Download verified CSV</button>
+  <label class="pill" id="live-upload-wrap" hidden style="cursor:pointer">
+    Live Patram: Upload messy folder <input id="live-files" type="file" multiple accept="image/png,image/jpeg,application/pdf" hidden>
+  </label>
+</div>
+
+<div class="banner" id="kpis"></div>
+
+<div class="grid2">
+  <section class="panel">
+    <h2>Supplier Reconciliation Ledger <span id="dup-note" class="tag rev" hidden></span></h2>
+    <table id="ledger-table">
+      <thead><tr><th>Invoice</th><th>Vendor</th><th>Total</th><th>Credits</th><th>Paid</th><th>Remaining</th><th>Status</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div id="assumptions" style="margin-top:.7rem;font-size:.78rem;color:var(--soft)"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Ask the Folder (3 Verified Intents + Absent Path)</h2>
+    <div class="intent-bar">
+      <input id="search-input" value="INV-7351" placeholder="Invoice or PO ID (e.g. INV-7351, INV-73S1, INV-9999)">
+      <button data-intent="supporting_docs">Find supporting docs</button>
+      <button data-intent="outstanding_balances">Outstanding balance</button>
+      <button data-intent="explain_hold">Explain hold</button>
+      <button id="btn-absent">Test absent (INV-9999)</button>
+    </div>
+    <div id="query-out" class="query-out">Select an intent above to inspect cited pages, conflicting printed references, or absent-query behavior.</div>
+    <details style="margin-top:.7rem"><summary>Inspect machine-verifiable ledger JSON</summary><pre id="ledger-json" style="max-height:260px;overflow:auto;background:#1d2044;color:#eef2ff;padding:.7rem;border-radius:4px;font-size:.74rem"></pre></details>
+  </section>
+</div>
+
+<h2 style="margin:1.2rem 0 .35rem;font-size:1.15rem">Folder Pages &amp; Printed Evidence (click any field to highlight crop; edit any held/conflicting field to review live)</h2>
+<div class="docs-grid" id="docs-grid"></div>
+
+<p class="foot">Consistency across supplied documents does not establish legal authenticity. Missing receipts remain conditional/unknown and are never assumed to mean zero paid. No payment is initiated. All reads come from frozen <code>bharatgenai/Patram1.5-7B</code> through <code>sakshya/policy.py</code>.</p>
+<script src="/web/folder.js"></script>
+</html>

@@ -1,0 +1,311 @@
+{
+"adbuys-078b984c-7349-8b2c-eac4-32517a7ac1be:contract": {
+"leave_out": "two answers are fair"
+},
+"adbuys-4a299a7d-62bb-0861-a4e2-70060c7f5fed:contract": {
+"leave_out": "two answers are fair"
+},
+"chemist-real_train_00051:number": {
+"leave_out": "the page cannot be read by eye"
+},
+"receipts-1_AirTicket_135:date": {
+"right": "2012-10-09"
+},
+"receipts-1_AirTicket_179:passport": {
+"leave_out": "two answers are fair"
+},
+"receipts-1_AirTicket_375:date": {
+"right": "190CT"
+},
+"receipts-1_DiningTicket_218:number": {
+"right": "B00006266"
+},
+"receipts-1_DiningTicket_280:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-1_DiningTicket_38:gstin": {
+"right": "07CIWPS2488F2ZT"
+},
+"receipts-1_DiningTicket_65:date": {
+"right": "2014-09-07"
+},
+"receipts-1_HotelBill_251:total": {
+"leave_out": "two answers are fair"
+},
+"receipts-1_HotelBill_261:number": {
+"right": null
+},
+"receipts-1_HotelBill_261:total": {
+"right": "-281.00 AUD"
+},
+"receipts-1_HotelBill_53:number": {
+"right": "202110"
+},
+"receipts-1_PurchaseTicket_1189:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-1_PurchaseTicket_1500:total": {
+"right": null
+},
+"receipts-1_PurchaseTicket_422:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-1_PurchaseTicket_744:total": {
+"right": null
+},
+"receipts-2_CarBusTicket_20:gstin": {
+"right": null
+},
+"receipts-2_CarBusTicket_29:date": {
+"right": "2019-07-14"
+},
+"receipts-2_CarRentalTicket_18:total": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_DiningTicket_19:total": {
+"right": "8.05"
+},
+"receipts-2_FuelFee_122:number": {
+"right": "E/8904756"
+},
+"receipts-2_FuelFee_130:number": {
+"right": null
+},
+"receipts-2_FuelFee_55:number": {
+"right": "D2363"
+},
+"receipts-2_FuelFee_83:number": {
+"right": "I5847"
+},
+"receipts-2_HotelBill_141:date": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_HotelBill_141:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_HotelBill_152:number": {
+"right": "5572"
+},
+"receipts-2_HotelBill_295:number": {
+"right": "6230O/2021/00747"
+},
+"receipts-2_HotelBill_296:number": {
+"right": "GMB026274"
+},
+"receipts-2_HotelBill_444:date": {
+"leave_out": "the page cannot be read by eye"
+},
+"receipts-2_HotelBill_444:number": {
+"leave_out": "the page cannot be read by eye"
+},
+"receipts-2_HotelBill_472:date": {
+"leave_out": "the page cannot be read by eye"
+},
+"receipts-2_HotelBill_472:number": {
+"leave_out": "the page cannot be read by eye"
+},
+"receipts-2_HotelBill_574:number": {
+"right": null
+},
+"receipts-2_HotelBill_574:total": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_HotelBill_657:number": {
+"right": "G06HL22I03659439"
+},
+"receipts-2_HotelBill_703:number": {
+"right": "16937"
+},
+"receipts-2_HotelBill_713:total": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_HotelBill_733:date": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_HotelBill_819:number": {
+"right": "LIL02-1658"
+},
+"receipts-2_HotelBill_822:number": {
+"right": "SKY/183"
+},
+"receipts-2_HotelBill_844:gstin": {
+"right": "29AAACZ7344R1ZD"
+},
+"receipts-2_HotelBill_892:number": {
+"right": "FO20222459"
+},
+"receipts-2_InternetFee_25:number": {
+"right": "176614401041425"
+},
+"receipts-2_LaundryFee_24:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_PurchaseTicket_102:total": {
+"right": "464.00"
+},
+"receipts-2_PurchaseTicket_10:date": {
+"right": "2018-08-24"
+},
+"receipts-2_PurchaseTicket_183:date": {
+"right": "24 二月 15"
+},
+"receipts-2_PurchaseTicket_197:total": {
+"right": "16.52"
+},
+"receipts-2_PurchaseTicket_205:date": {
+"right": "2016-09-12"
+},
+"receipts-2_PurchaseTicket_510:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_PurchaseTicket_530:number": {
+"right": "V001-201060"
+},
+"receipts-2_SubwayTicket_90:total": {
+"right": "10.00"
+},
+"receipts-2_TaxiTicket_11:number": {
+"right": null
+},
+"receipts-2_TaxiTicket_15:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_TaxiTicket_15:total": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_TaxiTicket_25:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_TaxiTicket_25:total": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_TaxiTicket_78:date": {
+"right": "2020-08-25"
+},
+"receipts-2_TaxiTicket_79:date": {
+"right": "2020-08-24"
+},
+"receipts-2_TollFee_12:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_TollFee_20:number": {
+"right": "20181216001102201016558"
+},
+"receipts-2_TollFee_23:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_TollFee_26:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_TollFee_45:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-2_TrainTicket_122:gstin": {
+"right": null
+},
+"receipts-2_TrainTicket_122:number": {
+"right": null
+},
+"receipts-2_TrainTicket_122:total": {
+"right": "£30.60X"
+},
+"receipts-2_TrainTicket_141:total": {
+"right": "3639.0"
+},
+"receipts-3_BusTicket_108:date": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_DiningPurchaseTicket_1019:number": {
+"right": "1250817-0049"
+},
+"receipts-3_DiningPurchaseTicket_205:total": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_FlightItinerary_1111:date": {
+"right": "2025-06-27"
+},
+"receipts-3_FlightItinerary_166:date": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_FlightItinerary_211:passport": {
+"right": "PASSPORT-1"
+},
+"receipts-3_FlightItinerary_267:passport": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_FlightItinerary_879:total": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_FlightItinerary_87:total": {
+"right": "4703"
+},
+"receipts-3_FlightItinerary_964:gstin": {
+"right": "06AADCM5146R1ZZ"
+},
+"receipts-3_HotelBill_01:number": {
+"right": "G06HL23I00550856"
+},
+"receipts-3_HotelBill_05:number": {
+"right": "1000000082128160"
+},
+"receipts-3_TaxiTicket_194:total": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_TaxiTicket_271:chassis": {
+"right": "MZBGA813LPN120000"
+},
+"receipts-3_TaxiTicket_480:total": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_TaxiTicket_489:date": {
+"right": "2017-08-14"
+},
+"receipts-3_TaxiTicket_490:date": {
+"right": "2017-08-14"
+},
+"receipts-3_TaxiTicket_498:date": {
+"right": "2017-08-14"
+},
+"receipts-3_TaxiTicket_688:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_TaxiTicket_825:total": {
+"right": "443.00"
+},
+"receipts-3_TaxiTicket_873:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_TaxiTicket_884:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_TrainTicket_105:total": {
+"right": "620.0"
+},
+"receipts-3_TrainTicket_144:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_TrainTicket_145:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_TrainTicket_146:number": {
+"leave_out": "two answers are fair"
+},
+"receipts-3_TrainTicket_75:total": {
+"right": "BDT 545.00 (২৪৫.০০ টাকা)"
+},
+"receipts-4_MLFlightTicket_16:total": {
+"leave_out": "two answers are fair"
+},
+"tractors-173587365_2_pg25:total": {
+"right": "6.30,000"
+},
+"tractors-173686358_1_pg39:total": {
+"right": "8.20.000"
+},
+"wild-67c10ac3c0:total": {
+"right": "Rs1,971.11"
+},
+"wild-cadbc9b575:date": {
+"right": "May 31 17"
+}
+}

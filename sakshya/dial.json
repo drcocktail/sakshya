@@ -1,0 +1,43 @@
+{
+ "names": [
+  "rules accept",
+  "rules say absent",
+  "share of reads",
+  "all reads agree",
+  "values seen",
+  "pages that agree",
+  "pages that differ",
+  "first read agrees",
+  "nothing read",
+  "sums doubt",
+  "truth doubt",
+  "different pages",
+  "close look failed",
+  "money",
+  "more pages",
+  "read together",
+  "read together agrees",
+  "not all pages read"
+ ],
+ "start": 0.5432999278067201,
+ "each": [
+  -1.9086930443452927,
+  -2.461621712814017,
+  -0.48641984846151015,
+  1.1256701710237669,
+  0.5526206069473455,
+  -2.2720705799872576,
+  1.4627922597157905,
+  -0.911829210684515,
+  -3.860077411573653,
+  1.6736433968972677,
+  2.3878226670256475,
+  5.829621971218457,
+  0.7917176568115779,
+  -0.8458166789202567,
+  -1.7698770928633583,
+  -0.4134061004254261,
+  -3.915612560263617,
+  -2.143101195341473
+ ]
+}

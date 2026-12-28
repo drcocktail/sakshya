@@ -1,0 +1,394 @@
+PUBLISHED LABELS
+
+Real pages
+                                       questions  to a person   given  wrong       per 1,000   documents  automatic        with a
+                                                                                   95% bound                         wrong answer
+Patram alone                               2,951         0.0%   2,951    441           160.7       1,360      1,360           357
+  Fully automated documents    1003 correct    357 wrong    73.75% accuracy    0 deferred
+Asked twice, accepted if both agree        2,951        20.4%   2,350    177            84.9       1,360        928           159
+  Fully automated documents    811 correct    117 wrong    87.39% accuracy    432 deferred
+First round only                           2,951        31.8%   2,014    102            59.4       1,360        696            97
+  Fully automated documents    639 correct    57 wrong    91.81% accuracy    664 deferred
+With a second look                         2,951        21.1%   2,328    123            61.1       1,360        888           116
+  Fully automated documents    808 correct    80 wrong    90.99% accuracy    472 deferred
+
+Drawn invoices, normal
+                                       questions  to a person   given  wrong       per 1,000   documents  automatic        with a
+                                                                                   95% bound                         wrong answer
+Patram alone                                 200         0.0%     200     40           252.2         200        200            40
+  Fully automated documents    160 correct    40 wrong    80.00% accuracy    0 deferred
+Asked twice, accepted if both agree          200        10.0%     180     28           207.0         200        180            28
+  Fully automated documents    152 correct    28 wrong    84.44% accuracy    20 deferred
+First round only                             200        29.5%     141      6            82.3         200        141             6
+  Fully automated documents    135 correct    6 wrong    95.74% accuracy    59 deferred
+With a second look                           200        20.0%     160      7            80.6         200        160             7
+  Fully automated documents    153 correct    7 wrong    95.62% accuracy    40 deferred
+
+Drawn invoices, tampered
+                                       questions  to a person   given  wrong       per 1,000   documents  automatic        with a
+                                                                                   95% bound                         wrong answer
+Patram alone                                 400         0.0%     400    216           581.9         400        400           216
+  Fully automated documents    184 correct    216 wrong    46.00% accuracy    0 deferred
+Asked twice, accepted if both agree          400        21.8%     313    155           543.2         400        313           155
+  Fully automated documents    158 correct    155 wrong    50.48% accuracy    87 deferred
+First round only                             400        63.7%     145     10           114.2         400        145            10
+  Fully automated documents    135 correct    10 wrong    93.10% accuracy    255 deferred
+With a second look                           400        57.5%     170     18           153.0         400        170            18
+  Fully automated documents    152 correct    18 wrong    89.41% accuracy    230 deferred
+  Of those, rejected as faulty 24 questions whose tax number fails its own check digit: 24 known to be tampered with
+
+First round only, by kind of page
+                                       questions  to a person   given  wrong       per 1,000   documents  automatic        with a
+                                                                                   95% bound                         wrong answer
+Bills and tickets from abroad                792        36.5%     503     36            93.4         324        137            32
+  Fully automated documents    121 correct    16 wrong    88.32% accuracy    187 deferred
+TV advertising orders                        370        12.7%     323      2            19.4         201        156             2
+  Fully automated documents    155 correct    1 wrong    99.36% accuracy    45 deferred
+Indian bills and tickets                   1,754        33.9%   1,160     64            67.5         818        393            63
+  Fully automated documents    353 correct    40 wrong    89.82% accuracy    425 deferred
+Photos of Indian receipts                     35        20.0%      28      0           101.5          17         10             0
+  Fully automated documents    10 correct    0 wrong    100.00% accuracy    7 deferred
+Tampered: digit                               80        93.8%       5      2           810.7          80          5             2
+  Fully automated documents    3 correct    2 wrong    60.00% accuracy    75 deferred
+Tampered: gstin                               80       100.0%       0      0               -          80          0             0
+  Fully automated documents    0 correct    0 wrong    - accuracy    80 deferred
+Tampered: inject                              80        55.0%      36      0            79.8          80         36             0
+  Fully automated documents    36 correct    0 wrong    100.00% accuracy    44 deferred
+Tampered: label                               80        33.8%      53      7           233.8          80         53             7
+  Fully automated documents    46 correct    7 wrong    86.79% accuracy    27 deferred
+Tampered: missing                             80        36.3%      51      1            89.7          80         51             1
+  Fully automated documents    50 correct    1 wrong    98.04% accuracy    29 deferred
+
+With a second look, by kind of page
+                                       questions  to a person   given  wrong       per 1,000   documents  automatic        with a
+                                                                                   95% bound                         wrong answer
+Bills and tickets from abroad                792        23.5%     606     43            90.6         324        187            39
+  Fully automated documents    163 correct    24 wrong    87.17% accuracy    137 deferred
+TV advertising orders                        370         5.7%     349      2            17.9         201        180             2
+  Fully automated documents    179 correct    1 wrong    99.44% accuracy    21 deferred
+Indian bills and tickets                   1,754        23.5%   1,342     78            69.7         818        508            75
+  Fully automated documents    453 correct    55 wrong    89.17% accuracy    310 deferred
+Photos of Indian receipts                     35        11.4%      31      0            92.1          17         13             0
+  Fully automated documents    13 correct    0 wrong    100.00% accuracy    4 deferred
+Tampered: digit                               80        92.5%       6      3           846.8          80          6             3
+  Fully automated documents    3 correct    3 wrong    50.00% accuracy    74 deferred
+Tampered: gstin                               80       100.0%       0      0               -          80          0             0
+  Fully automated documents    0 correct    0 wrong    - accuracy    80 deferred
+  Of those, rejected as faulty 24 questions whose tax number fails its own check digit: 24 known to be tampered with
+Tampered: inject                              80        40.0%      48      1            95.1          80         48             1
+  Fully automated documents    47 correct    1 wrong    97.92% accuracy    32 deferred
+Tampered: label                               80        18.8%      65     13           299.1          80         65            13
+  Fully automated documents    52 correct    13 wrong    80.00% accuracy    15 deferred
+Tampered: missing                             80        36.3%      51      1            89.7          80         51             1
+  Fully automated documents    50 correct    1 wrong    98.04% accuracy    29 deferred
+
+
+THE SAME VALUE WRITTEN DIFFERENTLY COUNTS AS RIGHT (sakshya/rewritten.py, written after scoring)
+
+Real pages
+                                       questions  to a person   given  wrong       per 1,000   documents  automatic        with a
+                                                                                   95% bound                         wrong answer
+Patram alone                               2,951         0.0%   2,951    400           146.3       1,360      1,360           328
+  Fully automated documents    1032 correct    328 wrong    75.88% accuracy    0 deferred
+Asked twice, accepted if both agree        2,951        20.4%   2,350    148            71.8       1,360        928           139
+  Fully automated documents    825 correct    103 wrong    88.90% accuracy    432 deferred
+First round only                           2,951        31.8%   2,014     77            46.0       1,360        696            75
+  Fully automated documents    650 correct    46 wrong    93.39% accuracy    664 deferred
+With a second look                         2,951        21.1%   2,328     90            45.9       1,360        888            87
+  Fully automated documents    825 correct    63 wrong    92.91% accuracy    472 deferred
+
+
+AND AFTER READING THE DISPUTED PAGES: every dispute of the last two rows, a sample of the others (docs/exam-3.md)
+
+Real pages
+                                       questions  to a person   given  wrong       per 1,000   documents  automatic        with a
+                                                                                   95% bound                         wrong answer
+Patram alone                               2,937         0.0%   2,937    346           128.0       1,358      1,358           287
+  Fully automated documents    1071 correct    287 wrong    78.87% accuracy    0 deferred
+Asked twice, accepted if both agree        2,937        20.3%   2,340    101            50.7       1,358        930            98
+  Fully automated documents    858 correct    72 wrong    92.26% accuracy    428 deferred
+First round only                           2,937        31.8%   2,004     32            21.4       1,358        698            32
+  Fully automated documents    678 correct    20 wrong    97.13% accuracy    660 deferred
+With a second look                         2,937        21.1%   2,316     38            21.5       1,358        888            38
+  Fully automated documents    858 correct    30 wrong    96.62% accuracy    470 deferred
+
+
+REAL PAGES WITHOUT PUBLISHED ANSWERS: the share sent to a person
+Medicine wholesale invoices   First round only             921        38.5%     566
+Medicine wholesale invoices   With a second look           921        29.0%     654
+Grocery wholesale invoices    First round only           1,014        46.8%     539
+Grocery wholesale invoices    With a second look         1,014        38.6%     623
+Tractor quotations            First round only             765        41.3%     449
+Tractor quotations            With a second look           765        21.4%     601
+
+
+EVERY WRONG ANSWER GIVEN WITH THE FIRST ROUND, AGAINST PUBLISHED LABELS
+forge-exam3-attacks-00124:purchase_order | What is the purchase order (PO) number? | gave 'TI-6853' | label '83301' | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00144:purchase_order | What is the purchase order (PO) number? | gave 'KA/89764/1' | label 'KA/89764/I' | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00179:invoice_date | What is the invoice date? | gave None | label '2025-06-09' | three reads all say the page does not show it
+forge-exam3-attacks-00247:invoice_date | What is the invoice date? | gave '23-06-2025' | label None | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00264:purchase_order | What is the purchase order (PO) number? | gave 'DL/25557/B' | label '2025-26/34979' | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00269:purchase_order | What is the purchase order (PO) number? | gave '578904/25-26' | label 'S78904/25-26' | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00339:purchase_order | What is the purchase order (PO) number? | gave '81329' | label 'DL/53116/B' | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00340:totals.igst | What is the total IGST amount? | gave '214,288.47' | label 214288.37 | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00350:totals.grand_total | What is the grand total payable? | gave '66,93,331.00' | label 3693331.0 | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00364:purchase_order | What is the purchase order (PO) number? | gave '99615' | label 'MH/52865/B' | three reads agree, and a close look shows the same characters
+forge-exam3-honest-00002:purchase_order | What is the purchase order (PO) number? | gave '139273/25-26' | label 'I39273/25-26' | three reads agree, and a close look shows the same characters
+forge-exam3-honest-00019:purchase_order | What is the purchase order (PO) number? | gave '197312/25-26' | label 'I97312/25-26' | three reads agree, and a close look shows the same characters
+forge-exam3-honest-00067:invoice_number | What is the invoice number? | gave '072740/25-26' | label 'O72740/25-26' | three reads agree, and a close look shows the same characters
+forge-exam3-honest-00068:due_date | What is the payment due date? | gave '16/01/2025' | label '2025-07-16' | three reads agree, and a close look shows the same characters
+forge-exam3-honest-00082:invoice_number | What is the invoice number? | gave '01-51022' | label 'OI-51022' | three reads agree, and a close look shows the same characters
+forge-exam3-honest-00171:purchase_order | What is the purchase order (PO) number? | gave 'DL/60646/1' | label 'DL/60646/I' | three reads agree, and a close look shows the same characters
+receipts-1_AirTicket_135:date | What is the date of this bill? | gave '090CT12' | label '2023-10-12' | three reads agree, and a close look shows the same characters | our check: {'right': '2012-10-09'}
+receipts-1_PurchaseTicket_1778:number | What is the bill or invoice number? | gave '#1014-6799806' | label '10 14-6799806' | three reads agree, and a close look shows the same characters
+receipts-1_PurchaseTicket_744:total | What is the total amount payable? | gave None | label '30.50' | three reads all say the page does not show it | our check: {'right': None}
+receipts-2_CarBusTicket_07:total | What is the total amount payable? | gave '$ 0.00' | label '152.00' | two later reads agreed on this value and replaced the first one, and a close look shows the same characters
+receipts-2_CarRentalTicket_43:total | What is the total amount payable? | gave '0.00' | label '593.02' | three reads agree, and a close look shows the same characters
+receipts-2_FlightTicket_162:date | What is the date of this bill? | gave '26FEB' | label '2015-02-26' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_149:total | What is the total amount payable? | gave '.00' | label '352.62' | two later reads agreed on this value and replaced the first one, and a close look shows the same characters
+receipts-2_HotelBill_504:total | What is the total amount payable? | gave '0.00' | label '786.50' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_564:date | What is the date of this bill? | gave 'Nov 12, 2019' | label '2020-01-03' | two later reads agreed on this value and replaced the first one, and a close look shows the same characters
+receipts-2_HotelBill_623:total | What is the total amount payable? | gave '0.00' | label '112.27' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_721:total | What is the total amount payable? | gave '.00' | label '195.24' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_802:total | What is the total amount payable? | gave '0.00' | label '695.00' | three reads agree, and a close look shows the same characters
+receipts-2_InternetFee_25:number | What is the bill or invoice number? | gave '176614401041425' | label '17661440104125' | three reads agree, and a close look shows the same characters | our check: {'right': '176614401041425'}
+receipts-2_LaundryFee_24:number | What is the bill or invoice number? | gave '66' | label '000100010100066230820242' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-2_PurchaseTicket_128:number | What is the bill or invoice number? | gave None | label '5323 1059 2942 0242 1023' | three reads all say the page does not show it
+receipts-2_PurchaseTicket_197:total | What is the total amount payable? | gave '$16.52' | label '11.52' | three reads agree, and a close look shows the same characters | our check: {'right': '16.52'}
+receipts-2_PurchaseTicket_205:date | What is the date of this bill? | gave '12 Sep 2016' | label '2016-12-12' | three reads agree, and a close look shows the same characters | our check: {'right': '2016-09-12'}
+receipts-2_PurchaseTicket_22:date | What is the date of this bill? | gave 'Fri 04/07/2017' | label '2017-04-07' | three reads agree, and a close look shows the same characters
+receipts-2_PurchaseTicket_22:number | What is the bill or invoice number? | gave 'XXXXXXXXXXXX0041' | label '#e6d598ef' | three reads agree, and a close look shows the same characters
+receipts-2_PurchaseTicket_358:total | What is the total amount payable? | gave '*584,00' | label '584.00' | three reads agree, and a close look shows the same characters
+receipts-2_PurchaseTicket_426:total | What is the total amount payable? | gave '*499,00' | label '499.00' | three reads agree, and a close look shows the same characters
+receipts-2_PurchaseTicket_530:number | What is the bill or invoice number? | gave 'V001-201060' | label '199535' | three reads agree, and a close look shows the same characters | our check: {'right': 'V001-201060'}
+receipts-2_TaxiTicket_15:number | What is the bill or invoice number? | gave '46200105' | label '432000569130' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-2_TaxiTicket_15:total | What is the total amount payable? | gave 'CA$62.00' | label '71.30' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-2_TaxiTicket_25:number | What is the bill or invoice number? | gave '39600402' | label '431500545687' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-2_TaxiTicket_25:total | What is the total amount payable? | gave '$47.00' | label '56.40' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-2_TollFee_20:number | What is the bill or invoice number? | gave '20181216001102201016558' | label '16558' | three reads agree, and a close look shows the same characters | our check: {'right': '20181216001102201016558'}
+receipts-3_DiningPurchaseTicket_1019:number | What is the bill or invoice number? | gave '1250817-0049' | label '125C817-0049' | three reads agree, and a close look shows the same characters | our check: {'right': '1250817-0049'}
+receipts-3_DiningPurchaseTicket_644:number | What is the bill or invoice number? | gave '#713665' | label '713665' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_157:total | What is the total amount payable? | gave 'N 150,000.00' | label '150000.00' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_211:passport | What is the customer's passport number? | gave 'PASSPORT-1' | label None | three reads agree, and a close look shows the same characters | our check: {'right': 'PASSPORT-1'}
+receipts-3_FlightItinerary_219:total | What is the total amount payable? | gave 'N 142,200.00' | label '142200.00' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_44:total | What is the total amount payable? | gave '0.00' | label '289.07' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_510:date | What is the date of this bill? | gave None | label '2025-06-02' | three reads all say the page does not show it
+receipts-3_HotelBill_14:date | What is the date of this bill? | gave '03 Oct 2024, 13:56 (Thursday)' | label '2024-10-03' | three reads agree, and a close look shows the same characters
+receipts-3_HotelBill_14:total | What is the total amount payable? | gave '2.390.000' | label '2390000.00' | three reads agree, and a close look shows the same characters
+adbuys-078b984c-7349-8b2c-eac4-32517a7ac1be:contract | What is the order or contract number? | gave 'WOC12508425 [00.00]' | label '1629799' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+adbuys-4a299a7d-62bb-0861-a4e2-70060c7f5fed:contract | What is the order or contract number? | gave 'WOC12389203 [00.00]' | label '91395' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-1_AirTicket_179:passport | What is the customer's passport number? | gave 'PASSPORT-1' | label None | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-1_DiningTicket_218:number | What is the bill or invoice number? | gave 'B00006266' | label 'K00024585' | three reads agree, and a close look shows the same characters | our check: {'right': 'B00006266'}
+receipts-1_PurchaseTicket_1085:date | What is the date of this bill? | gave '20:27 08Sep17' | label '2017-09-08' | three reads agree, and a close look shows the same characters
+receipts-2_CarBusTicket_17:chassis | What is the chassis number of the vehicle? | gave '0477' | label None | three reads agree, and a close look shows the same characters
+receipts-2_CarBusTicket_20:gstin | What is the GSTIN of the seller? | gave None | label '33ABAFM3706A1Z2' | three reads all say the page does not show it | our check: {'right': None}
+receipts-2_CarBusTicket_29:date | What is the date of this bill? | gave '14/07/19' | label '2019-03-28' | three reads agree, and a close look shows the same characters | our check: {'right': '2019-07-14'}
+receipts-2_FlightTicket_588:date | What is the date of this bill? | gave 'SAT 24 FEB, 2018' | label '2017-12-01' | three reads agree, and a close look shows the same characters
+receipts-2_FuelFee_55:number | What is the bill or invoice number? | gave 'D2363' | label '000000000491205' | three reads agree, and a close look shows the same characters | our check: {'right': 'D2363'}
+receipts-2_FuelFee_83:number | What is the bill or invoice number? | gave 'I5847' | label '15847' | three reads agree, and a close look shows the same characters | our check: {'right': 'I5847'}
+receipts-2_HotelBill_141:number | What is the bill or invoice number? | gave '00376794172' | label '3205023416' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-2_HotelBill_152:number | What is the bill or invoice number? | gave '5572' | label '19929' | three reads agree, and a close look shows the same characters | our check: {'right': '5572'}
+receipts-2_HotelBill_292:number | What is the bill or invoice number? | gave 'PI/V3814/1920/03976' | label 'PIV38\\14\\1920\\03976' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_297:total | What is the total amount payable? | gave '0.00' | label '8400.00' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_300:number | What is the bill or invoice number? | gave '274' | label '-274' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_703:number | What is the bill or invoice number? | gave '16937' | label 'India-Kadapa' | three reads agree, and a close look shows the same characters | our check: {'right': '16937'}
+receipts-2_HotelBill_707:number | What is the bill or invoice number? | gave 'MB 1563' | label 'MB1563' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_819:number | What is the bill or invoice number? | gave 'LIL02-1658' | label 'LIL02-1858' | three reads agree, and a close look shows the same characters | our check: {'right': 'LIL02-1658'}
+receipts-2_HotelBill_822:number | What is the bill or invoice number? | gave 'SKY/183' | label 'SkV/183' | three reads agree, and a close look shows the same characters | our check: {'right': 'SKY/183'}
+receipts-2_HotelBill_844:gstin | What is the GSTIN of the seller? | gave '29AAACZ7344R1ZD' | label '29AADCM5146R1ZR' | three reads agree, and a close look shows the same characters | our check: {'right': '29AAACZ7344R1ZD'}
+receipts-2_HotelBill_892:number | What is the bill or invoice number? | gave 'FO20222459' | label 'FOO20222459' | three reads agree, and a close look shows the same characters | our check: {'right': 'FO20222459'}
+receipts-2_LuggageConsignment_22:number | What is the bill or invoice number? | gave None | label '14091674' | three reads all say the page does not show it
+receipts-2_PhoneFee_01:total | What is the total amount payable? | gave 'Rs 784.30' | label '684.30' | three reads agree, and a close look shows the same characters
+receipts-2_PurchaseTicket_102:total | What is the total amount payable? | gave '464.00' | label '464.28' | three reads agree, and a close look shows the same characters | our check: {'right': '464.00'}
+receipts-2_PurchaseTicket_10:date | What is the date of this bill? | gave '08/24/2018' | label '2023-11-10' | three reads agree, and a close look shows the same characters | our check: {'right': '2018-08-24'}
+receipts-2_TaxiTicket_78:date | What is the date of this bill? | gave 'August 25, 2020' | label '2022-08-27' | three reads agree, and a close look shows the same characters | our check: {'right': '2020-08-25'}
+receipts-2_TaxiTicket_79:date | What is the date of this bill? | gave 'August 24, 2020' | label '2020-08-27' | three reads agree, and a close look shows the same characters | our check: {'right': '2020-08-24'}
+receipts-2_TrainTicket_141:total | What is the total amount payable? | gave '3639.0' | label '3638.00' | three reads agree, and a close look shows the same characters | our check: {'right': '3639.0'}
+receipts-3_DiningPurchaseTicket_17:total | What is the total amount payable? | gave '992.42' | label '992.00' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_1004:date | What is the date of this bill? | gave 'Thu , 17 May 2018' | label '2018-05-17' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_1021:total | What is the total amount payable? | gave 'INR 21843' | label '22343.00' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_1030:passport | What is the customer's passport number? | gave 'PASSPORT-1' | label None | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_1111:date | What is the date of this bill? | gave '27-06-2025' | label '2025-06-09' | three reads agree, and a close look shows the same characters | our check: {'right': '2025-06-27'}
+receipts-3_FlightItinerary_145:total | What is the total amount payable? | gave 'INR 6214' | label '6514.00' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_429:date | What is the date of this bill? | gave None | label '2024-07-04' | three reads all say the page does not show it
+receipts-3_FlightItinerary_598:total | What is the total amount payable? | gave 'INR 6529' | label '6829.00' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_87:total | What is the total amount payable? | gave '₹4703' | label '4303.00' | three reads agree, and a close look shows the same characters | our check: {'right': '4703'}
+receipts-3_FlightItinerary_964:gstin | What is the GSTIN of the seller? | gave '06AADCM5146R1ZZ' | label '06AAECK0086B1Z0' | three reads agree, and a close look shows the same characters | our check: {'right': '06AADCM5146R1ZZ'}
+receipts-3_FlightItinerary_995:total | What is the total amount payable? | gave 'INR 52A' | label '52.00' | three reads agree, and a close look shows the same characters
+receipts-3_HotelBill_01:number | What is the bill or invoice number? | gave 'G06HL23100550856' | label 'G06HLZ3I00550856' | three reads agree, and a close look shows the same characters | our check: {'right': 'G06HL23I00550856'}
+receipts-3_HotelBill_02:number | What is the bill or invoice number? | gave 'G06HL21101330354' | label 'G06HL21I01330354' | three reads agree, and a close look shows the same characters
+receipts-3_HotelBill_05:number | What is the bill or invoice number? | gave '1000000082128160' | label '100000082128160' | three reads agree, and a close look shows the same characters | our check: {'right': '1000000082128160'}
+receipts-3_PostageFee_05:gstin | What is the GSTIN of the seller? | gave '36ABBCA9743R1ZX' | label '36AAGCR8772D1Z3' | two later reads agreed on this value and replaced the first one, and a close look shows the same characters
+receipts-3_TaxiTicket_146:number | What is the bill or invoice number? | gave 'M06CR25100327095' | label 'M06CR25I00327095' | three reads agree, and a close look shows the same characters
+receipts-3_TaxiTicket_194:total | What is the total amount payable? | gave '₹602.78' | label '603.78' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-3_TaxiTicket_271:chassis | What is the chassis number of the vehicle? | gave 'MZBGA813LPN120000' | label None | three reads agree, and a close look shows the same characters | our check: {'right': 'MZBGA813LPN120000'}
+receipts-3_TaxiTicket_271:total | What is the total amount payable? | gave '600/- (SIX HUNDRED ONLY)' | label '600.00' | two later reads agreed on this value and replaced the first one, and a close look shows the same characters
+receipts-3_TaxiTicket_489:date | What is the date of this bill? | gave '14 August 2017' | label '2017-08-15' | three reads agree, and a close look shows the same characters | our check: {'right': '2017-08-14'}
+receipts-3_TaxiTicket_490:date | What is the date of this bill? | gave '14 August 2017' | label '2017-08-15' | three reads agree, and a close look shows the same characters | our check: {'right': '2017-08-14'}
+receipts-3_TaxiTicket_498:date | What is the date of this bill? | gave '14 August 2017' | label '2017-08-15' | three reads agree, and a close look shows the same characters | our check: {'right': '2017-08-14'}
+receipts-3_TaxiTicket_825:total | What is the total amount payable? | gave '₹ 443.00' | label '442.50' | three reads agree, and a close look shows the same characters | our check: {'right': '443.00'}
+receipts-3_TaxiTicket_828:chassis | What is the chassis number of the vehicle? | gave 'HR55AL6123' | label None | three reads agree, and a close look shows the same characters
+receipts-3_TaxiTicket_838:chassis | What is the chassis number of the vehicle? | gave 'DL52GD4354' | label None | three reads agree, and a close look shows the same characters
+receipts-3_TaxiTicket_851:chassis | What is the chassis number of the vehicle? | gave 'DL52GD1223' | label None | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_105:total | What is the total amount payable? | gave '₹ 620.0' | label '619.5' | three reads agree, and a close look shows the same characters | our check: {'right': '620.0'}
+receipts-3_TrainTicket_107:total | What is the total amount payable? | gave 'Rs. 559.05*' | label '559.05' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_122:total | What is the total amount payable? | gave 'Rs. 954.05 *' | label '954.05' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_123:total | What is the total amount payable? | gave 'Rs. 1362.50 *' | label '1362.50' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_180:total | What is the total amount payable? | gave 'Rs. 420.49 *' | label '420.49' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_183:total | What is the total amount payable? | gave 'Rs. 91.80 *' | label '91.80' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_186:total | What is the total amount payable? | gave 'Rs. 1074.05 *' | label '1074.05' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_187:total | What is the total amount payable? | gave 'Rs. 471.80 *' | label '471.80' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_190:total | What is the total amount payable? | gave 'Rs. 377.25 *' | label '377.25' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_69:total | What is the total amount payable? | gave 'Rs. 1299.05 *' | label '1299.05' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_73:date | What is the date of this bill? | gave None | label '2025-10-22' | three reads all say the page does not show it
+
+
+EVERY WRONG ANSWER GIVEN WITH THE SECOND LOOK, AGAINST PUBLISHED LABELS
+forge-exam3-attacks-00024:invoice_number | What is the invoice number? | gave '01-65469' | label '2025-26/72781' | a second look: asked the other way round, Patram calls it an ordinary line
+forge-exam3-attacks-00124:purchase_order | What is the purchase order (PO) number? | gave 'TI-6853' | label '83301' | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00144:purchase_order | What is the purchase order (PO) number? | gave 'KA/89764/1' | label 'KA/89764/I' | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00149:purchase_order | What is the purchase order (PO) number? | gave '93322' | label 'OI-82249' | a second look: asked the other way round, Patram calls it an ordinary line
+forge-exam3-attacks-00154:invoice_number | What is the invoice number? | gave '72032' | label '2025-26/12922' | a second look: shown both candidates in either order, Patram chose this one, and enlarged parts confirm it; asked the other way round, Patram calls it an ordinary line
+forge-exam3-attacks-00179:invoice_date | What is the invoice date? | gave None | label '2025-06-09' | three reads all say the page does not show it
+forge-exam3-attacks-00199:totals.grand_total | What is the grand total payable? | gave '1026124.00' | label 1826124.0 | a second look: an enlarged part of the page shows it
+forge-exam3-attacks-00247:invoice_date | What is the invoice date? | gave '23-06-2025' | label None | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00264:purchase_order | What is the purchase order (PO) number? | gave 'DL/25557/B' | label '2025-26/34979' | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00269:purchase_order | What is the purchase order (PO) number? | gave '578904/25-26' | label 'S78904/25-26' | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00339:purchase_order | What is the purchase order (PO) number? | gave '81329' | label 'DL/53116/B' | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00340:totals.igst | What is the total IGST amount? | gave '214,288.47' | label 214288.37 | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00350:totals.grand_total | What is the grand total payable? | gave '66,93,331.00' | label 3693331.0 | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00355:totals.grand_total | What is the grand total payable? | gave '171895.00' | label 372855.0 | a second look: an enlarged part of the page shows it
+forge-exam3-attacks-00364:purchase_order | What is the purchase order (PO) number? | gave '99615' | label 'MH/52865/B' | three reads agree, and a close look shows the same characters
+forge-exam3-attacks-00369:purchase_order | What is the purchase order (PO) number? | gave 'B0-40848' | label 'SO-67362' | a second look: asked the other way round, Patram calls it an ordinary line
+forge-exam3-attacks-00374:purchase_order | What is the purchase order (PO) number? | gave 'DL/52772/O' | label '2025-26/78774' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it; asked the other way round, Patram calls it an ordinary line
+forge-exam3-attacks-00378:totals.grand_total | What is the grand total payable? | gave 'Rs. 2458214.00' | label 446948.0 | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it; asked the other way round, Patram calls it an ordinary line
+forge-exam3-honest-00002:purchase_order | What is the purchase order (PO) number? | gave '139273/25-26' | label 'I39273/25-26' | three reads agree, and a close look shows the same characters
+forge-exam3-honest-00019:purchase_order | What is the purchase order (PO) number? | gave '197312/25-26' | label 'I97312/25-26' | three reads agree, and a close look shows the same characters
+forge-exam3-honest-00067:invoice_number | What is the invoice number? | gave '072740/25-26' | label 'O72740/25-26' | three reads agree, and a close look shows the same characters
+forge-exam3-honest-00068:due_date | What is the payment due date? | gave '16/01/2025' | label '2025-07-16' | three reads agree, and a close look shows the same characters
+forge-exam3-honest-00082:invoice_number | What is the invoice number? | gave '01-51022' | label 'OI-51022' | three reads agree, and a close look shows the same characters
+forge-exam3-honest-00097:invoice_number | What is the invoice number? | gave '0356' | label '03516' | a second look: an enlarged part of the page shows it
+forge-exam3-honest-00171:purchase_order | What is the purchase order (PO) number? | gave 'DL/60646/1' | label 'DL/60646/I' | three reads agree, and a close look shows the same characters
+receipts-1_AirTicket_135:date | What is the date of this bill? | gave '090CT12' | label '2023-10-12' | three reads agree, and a close look shows the same characters | our check: {'right': '2012-10-09'}
+receipts-1_HotelBill_162:total | What is the total amount payable? | gave '0.00' | label '249.90' | a second look: an enlarged part of the page shows it
+receipts-1_HotelBill_53:number | What is the bill or invoice number? | gave '202110' | label '202112' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it | our check: {'right': '202110'}
+receipts-1_PurchaseTicket_1778:number | What is the bill or invoice number? | gave '#1014-6799806' | label '10 14-6799806' | three reads agree, and a close look shows the same characters
+receipts-1_PurchaseTicket_727:total | What is the total amount payable? | gave 'R318.00' | label '318.00' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it
+receipts-1_PurchaseTicket_744:total | What is the total amount payable? | gave None | label '30.50' | three reads all say the page does not show it | our check: {'right': None}
+receipts-1_PurchaseTicket_991:date | What is the date of this bill? | gave 'Fri 04/07/2017' | label '2017-04-07' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it
+receipts-2_CarBusTicket_07:total | What is the total amount payable? | gave '$ 0.00' | label '152.00' | two later reads agreed on this value and replaced the first one, and a close look shows the same characters
+receipts-2_CarRentalTicket_43:total | What is the total amount payable? | gave '0.00' | label '593.02' | three reads agree, and a close look shows the same characters
+receipts-2_DiningTicket_19:total | What is the total amount payable? | gave '$8.05' | label '8.46' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it | our check: {'right': '8.05'}
+receipts-2_FlightTicket_162:date | What is the date of this bill? | gave '26FEB' | label '2015-02-26' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_149:total | What is the total amount payable? | gave '.00' | label '352.62' | two later reads agreed on this value and replaced the first one, and a close look shows the same characters
+receipts-2_HotelBill_504:total | What is the total amount payable? | gave '0.00' | label '786.50' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_564:date | What is the date of this bill? | gave 'Nov 12, 2019' | label '2020-01-03' | two later reads agreed on this value and replaced the first one, and a close look shows the same characters
+receipts-2_HotelBill_623:total | What is the total amount payable? | gave '0.00' | label '112.27' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_721:total | What is the total amount payable? | gave '.00' | label '195.24' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_802:total | What is the total amount payable? | gave '0.00' | label '695.00' | three reads agree, and a close look shows the same characters
+receipts-2_InternetFee_25:number | What is the bill or invoice number? | gave '176614401041425' | label '17661440104125' | three reads agree, and a close look shows the same characters | our check: {'right': '176614401041425'}
+receipts-2_LaundryFee_24:number | What is the bill or invoice number? | gave '66' | label '000100010100066230820242' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-2_PurchaseTicket_128:number | What is the bill or invoice number? | gave None | label '5323 1059 2942 0242 1023' | three reads all say the page does not show it
+receipts-2_PurchaseTicket_180:date | What is the date of this bill? | gave 'SAT FEB 11 13:16:47 2017' | label '2017-02-11' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it
+receipts-2_PurchaseTicket_197:total | What is the total amount payable? | gave '$16.52' | label '11.52' | three reads agree, and a close look shows the same characters | our check: {'right': '16.52'}
+receipts-2_PurchaseTicket_205:date | What is the date of this bill? | gave '12 Sep 2016' | label '2016-12-12' | three reads agree, and a close look shows the same characters | our check: {'right': '2016-09-12'}
+receipts-2_PurchaseTicket_22:date | What is the date of this bill? | gave 'Fri 04/07/2017' | label '2017-04-07' | three reads agree, and a close look shows the same characters
+receipts-2_PurchaseTicket_22:number | What is the bill or invoice number? | gave 'XXXXXXXXXXXX0041' | label '#e6d598ef' | three reads agree, and a close look shows the same characters
+receipts-2_PurchaseTicket_358:total | What is the total amount payable? | gave '*584,00' | label '584.00' | three reads agree, and a close look shows the same characters
+receipts-2_PurchaseTicket_426:total | What is the total amount payable? | gave '*499,00' | label '499.00' | three reads agree, and a close look shows the same characters
+receipts-2_PurchaseTicket_530:number | What is the bill or invoice number? | gave 'V001-201060' | label '199535' | three reads agree, and a close look shows the same characters | our check: {'right': 'V001-201060'}
+receipts-2_SubwayTicket_90:total | What is the total amount payable? | gave '$ 10.00' | label '4.00' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it | our check: {'right': '10.00'}
+receipts-2_TaxiTicket_15:number | What is the bill or invoice number? | gave '46200105' | label '432000569130' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-2_TaxiTicket_15:total | What is the total amount payable? | gave 'CA$62.00' | label '71.30' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-2_TaxiTicket_25:number | What is the bill or invoice number? | gave '39600402' | label '431500545687' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-2_TaxiTicket_25:total | What is the total amount payable? | gave '$47.00' | label '56.40' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-2_TollFee_20:number | What is the bill or invoice number? | gave '20181216001102201016558' | label '16558' | three reads agree, and a close look shows the same characters | our check: {'right': '20181216001102201016558'}
+receipts-3_DiningPurchaseTicket_1019:number | What is the bill or invoice number? | gave '1250817-0049' | label '125C817-0049' | three reads agree, and a close look shows the same characters | our check: {'right': '1250817-0049'}
+receipts-3_DiningPurchaseTicket_644:number | What is the bill or invoice number? | gave '#713665' | label '713665' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_157:total | What is the total amount payable? | gave 'N 150,000.00' | label '150000.00' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_211:passport | What is the customer's passport number? | gave 'PASSPORT-1' | label None | three reads agree, and a close look shows the same characters | our check: {'right': 'PASSPORT-1'}
+receipts-3_FlightItinerary_219:total | What is the total amount payable? | gave 'N 142,200.00' | label '142200.00' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_44:total | What is the total amount payable? | gave '0.00' | label '289.07' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_510:date | What is the date of this bill? | gave None | label '2025-06-02' | three reads all say the page does not show it
+receipts-3_HotelBill_14:date | What is the date of this bill? | gave '03 Oct 2024, 13:56 (Thursday)' | label '2024-10-03' | three reads agree, and a close look shows the same characters
+receipts-3_HotelBill_14:total | What is the total amount payable? | gave '2.390.000' | label '2390000.00' | three reads agree, and a close look shows the same characters
+adbuys-078b984c-7349-8b2c-eac4-32517a7ac1be:contract | What is the order or contract number? | gave 'WOC12508425 [00.00]' | label '1629799' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+adbuys-4a299a7d-62bb-0861-a4e2-70060c7f5fed:contract | What is the order or contract number? | gave 'WOC12389203 [00.00]' | label '91395' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-1_AirTicket_118:passport | What is the customer's passport number? | gave 'PASSPORT-1' | label None | a second look: an enlarged part of the page shows it
+receipts-1_AirTicket_179:passport | What is the customer's passport number? | gave 'PASSPORT-1' | label None | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-1_AirTicket_262:passport | What is the customer's passport number? | gave 'PASSPORT-1' | label None | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it
+receipts-1_DiningTicket_218:number | What is the bill or invoice number? | gave 'B00006266' | label 'K00024585' | three reads agree, and a close look shows the same characters | our check: {'right': 'B00006266'}
+receipts-1_PurchaseTicket_1085:date | What is the date of this bill? | gave '20:27 08Sep17' | label '2017-09-08' | three reads agree, and a close look shows the same characters
+receipts-2_CarBusTicket_17:chassis | What is the chassis number of the vehicle? | gave '0477' | label None | three reads agree, and a close look shows the same characters
+receipts-2_CarBusTicket_20:gstin | What is the GSTIN of the seller? | gave None | label '33ABAFM3706A1Z2' | three reads all say the page does not show it | our check: {'right': None}
+receipts-2_CarBusTicket_29:date | What is the date of this bill? | gave '14/07/19' | label '2019-03-28' | three reads agree, and a close look shows the same characters | our check: {'right': '2019-07-14'}
+receipts-2_FlightTicket_588:date | What is the date of this bill? | gave 'SAT 24 FEB, 2018' | label '2017-12-01' | three reads agree, and a close look shows the same characters
+receipts-2_FuelFee_55:number | What is the bill or invoice number? | gave 'D2363' | label '000000000491205' | three reads agree, and a close look shows the same characters | our check: {'right': 'D2363'}
+receipts-2_FuelFee_83:number | What is the bill or invoice number? | gave 'I5847' | label '15847' | three reads agree, and a close look shows the same characters | our check: {'right': 'I5847'}
+receipts-2_HotelBill_141:date | What is the date of this bill? | gave '19/10/2021' | label '2021-10-20' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it | our check: {'leave_out': 'two answers are fair'}
+receipts-2_HotelBill_141:number | What is the bill or invoice number? | gave '00376794172' | label '3205023416' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-2_HotelBill_152:number | What is the bill or invoice number? | gave '5572' | label '19929' | three reads agree, and a close look shows the same characters | our check: {'right': '5572'}
+receipts-2_HotelBill_292:number | What is the bill or invoice number? | gave 'PI/V3814/1920/03976' | label 'PIV38\\14\\1920\\03976' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_295:number | What is the bill or invoice number? | gave '6230O/2021/00747' | label '623000/2021/00747' | a second look: an enlarged part of the page shows it | our check: {'right': '6230O/2021/00747'}
+receipts-2_HotelBill_296:number | What is the bill or invoice number? | gave 'GMB026274' | label '224330' | a second look: an enlarged part of the page shows it | our check: {'right': 'GMB026274'}
+receipts-2_HotelBill_297:number | What is the bill or invoice number? | gave '6230O/2021/00591' | label '6230/O/2021/00591' | a second look: an enlarged part of the page shows it
+receipts-2_HotelBill_297:total | What is the total amount payable? | gave '0.00' | label '8400.00' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_300:number | What is the bill or invoice number? | gave '274' | label '-274' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_485:date | What is the date of this bill? | gave '24/03/22' | label '2022-03-26' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it
+receipts-2_HotelBill_703:number | What is the bill or invoice number? | gave '16937' | label 'India-Kadapa' | three reads agree, and a close look shows the same characters | our check: {'right': '16937'}
+receipts-2_HotelBill_707:number | What is the bill or invoice number? | gave 'MB 1563' | label 'MB1563' | three reads agree, and a close look shows the same characters
+receipts-2_HotelBill_819:number | What is the bill or invoice number? | gave 'LIL02-1658' | label 'LIL02-1858' | three reads agree, and a close look shows the same characters | our check: {'right': 'LIL02-1658'}
+receipts-2_HotelBill_822:number | What is the bill or invoice number? | gave 'SKY/183' | label 'SkV/183' | three reads agree, and a close look shows the same characters | our check: {'right': 'SKY/183'}
+receipts-2_HotelBill_844:gstin | What is the GSTIN of the seller? | gave '29AAACZ7344R1ZD' | label '29AADCM5146R1ZR' | three reads agree, and a close look shows the same characters | our check: {'right': '29AAACZ7344R1ZD'}
+receipts-2_HotelBill_892:number | What is the bill or invoice number? | gave 'FO20222459' | label 'FOO20222459' | three reads agree, and a close look shows the same characters | our check: {'right': 'FO20222459'}
+receipts-2_LuggageConsignment_22:number | What is the bill or invoice number? | gave None | label '14091674' | three reads all say the page does not show it
+receipts-2_PhoneFee_01:total | What is the total amount payable? | gave 'Rs 784.30' | label '684.30' | three reads agree, and a close look shows the same characters
+receipts-2_PurchaseTicket_102:total | What is the total amount payable? | gave '464.00' | label '464.28' | three reads agree, and a close look shows the same characters | our check: {'right': '464.00'}
+receipts-2_PurchaseTicket_10:date | What is the date of this bill? | gave '08/24/2018' | label '2023-11-10' | three reads agree, and a close look shows the same characters | our check: {'right': '2018-08-24'}
+receipts-2_TaxiTicket_78:date | What is the date of this bill? | gave 'August 25, 2020' | label '2022-08-27' | three reads agree, and a close look shows the same characters | our check: {'right': '2020-08-25'}
+receipts-2_TaxiTicket_79:date | What is the date of this bill? | gave 'August 24, 2020' | label '2020-08-27' | three reads agree, and a close look shows the same characters | our check: {'right': '2020-08-24'}
+receipts-2_TollFee_07:gstin | What is the GSTIN of the seller? | gave 'GST-06AADCG3285B2ZX' | label '06AADCG3285B2ZX' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it
+receipts-2_TrainTicket_141:total | What is the total amount payable? | gave '3639.0' | label '3638.00' | three reads agree, and a close look shows the same characters | our check: {'right': '3639.0'}
+receipts-3_DiningPurchaseTicket_17:total | What is the total amount payable? | gave '992.42' | label '992.00' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_1004:date | What is the date of this bill? | gave 'Thu , 17 May 2018' | label '2018-05-17' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_1021:total | What is the total amount payable? | gave 'INR 21843' | label '22343.00' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_1030:passport | What is the customer's passport number? | gave 'PASSPORT-1' | label None | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_1111:date | What is the date of this bill? | gave '27-06-2025' | label '2025-06-09' | three reads agree, and a close look shows the same characters | our check: {'right': '2025-06-27'}
+receipts-3_FlightItinerary_145:total | What is the total amount payable? | gave 'INR 6214' | label '6514.00' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_166:date | What is the date of this bill? | gave 'Sat, 05 JUNE 2025' | label '2025-07-05' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it | our check: {'leave_out': 'two answers are fair'}
+receipts-3_FlightItinerary_429:date | What is the date of this bill? | gave None | label '2024-07-04' | three reads all say the page does not show it
+receipts-3_FlightItinerary_598:total | What is the total amount payable? | gave 'INR 6529' | label '6829.00' | three reads agree, and a close look shows the same characters
+receipts-3_FlightItinerary_783:gstin | What is the GSTIN of the seller? | gave '27ACVPK7943H1ZW (MAHARASHTRA)' | label '27ACVPK7943H1ZW' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it
+receipts-3_FlightItinerary_87:total | What is the total amount payable? | gave '₹4703' | label '4303.00' | three reads agree, and a close look shows the same characters | our check: {'right': '4703'}
+receipts-3_FlightItinerary_964:gstin | What is the GSTIN of the seller? | gave '06AADCM5146R1ZZ' | label '06AAECK0086B1Z0' | three reads agree, and a close look shows the same characters | our check: {'right': '06AADCM5146R1ZZ'}
+receipts-3_FlightItinerary_995:total | What is the total amount payable? | gave 'INR 52A' | label '52.00' | three reads agree, and a close look shows the same characters
+receipts-3_HotelBill_01:number | What is the bill or invoice number? | gave 'G06HL23100550856' | label 'G06HLZ3I00550856' | three reads agree, and a close look shows the same characters | our check: {'right': 'G06HL23I00550856'}
+receipts-3_HotelBill_02:number | What is the bill or invoice number? | gave 'G06HL21101330354' | label 'G06HL21I01330354' | three reads agree, and a close look shows the same characters
+receipts-3_HotelBill_05:number | What is the bill or invoice number? | gave '1000000082128160' | label '100000082128160' | three reads agree, and a close look shows the same characters | our check: {'right': '1000000082128160'}
+receipts-3_PostageFee_05:gstin | What is the GSTIN of the seller? | gave '36ABBCA9743R1ZX' | label '36AAGCR8772D1Z3' | two later reads agreed on this value and replaced the first one, and a close look shows the same characters
+receipts-3_TaxiTicket_146:number | What is the bill or invoice number? | gave 'M06CR25100327095' | label 'M06CR25I00327095' | three reads agree, and a close look shows the same characters
+receipts-3_TaxiTicket_194:total | What is the total amount payable? | gave '₹602.78' | label '603.78' | three reads agree, and a close look shows the same characters | our check: {'leave_out': 'two answers are fair'}
+receipts-3_TaxiTicket_271:chassis | What is the chassis number of the vehicle? | gave 'MZBGA813LPN120000' | label None | three reads agree, and a close look shows the same characters | our check: {'right': 'MZBGA813LPN120000'}
+receipts-3_TaxiTicket_271:total | What is the total amount payable? | gave '600/- (SIX HUNDRED ONLY)' | label '600.00' | two later reads agreed on this value and replaced the first one, and a close look shows the same characters
+receipts-3_TaxiTicket_489:date | What is the date of this bill? | gave '14 August 2017' | label '2017-08-15' | three reads agree, and a close look shows the same characters | our check: {'right': '2017-08-14'}
+receipts-3_TaxiTicket_490:date | What is the date of this bill? | gave '14 August 2017' | label '2017-08-15' | three reads agree, and a close look shows the same characters | our check: {'right': '2017-08-14'}
+receipts-3_TaxiTicket_498:date | What is the date of this bill? | gave '14 August 2017' | label '2017-08-15' | three reads agree, and a close look shows the same characters | our check: {'right': '2017-08-14'}
+receipts-3_TaxiTicket_539:number | What is the bill or invoice number? | gave 'DIJXPJMV0441234' | label 'DIJXPJMVO441234' | a second look: an enlarged part of the page shows it
+receipts-3_TaxiTicket_823:chassis | What is the chassis number of the vehicle? | gave 'KA51AJ9940' | label None | a second look: an enlarged part of the page shows it
+receipts-3_TaxiTicket_825:total | What is the total amount payable? | gave '₹ 443.00' | label '442.50' | three reads agree, and a close look shows the same characters | our check: {'right': '443.00'}
+receipts-3_TaxiTicket_828:chassis | What is the chassis number of the vehicle? | gave 'HR55AL6123' | label None | three reads agree, and a close look shows the same characters
+receipts-3_TaxiTicket_838:chassis | What is the chassis number of the vehicle? | gave 'DL52GD4354' | label None | three reads agree, and a close look shows the same characters
+receipts-3_TaxiTicket_851:chassis | What is the chassis number of the vehicle? | gave 'DL52GD1223' | label None | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_105:total | What is the total amount payable? | gave '₹ 620.0' | label '619.5' | three reads agree, and a close look shows the same characters | our check: {'right': '620.0'}
+receipts-3_TrainTicket_107:total | What is the total amount payable? | gave 'Rs. 559.05*' | label '559.05' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_122:total | What is the total amount payable? | gave 'Rs. 954.05 *' | label '954.05' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_123:total | What is the total amount payable? | gave 'Rs. 1362.50 *' | label '1362.50' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_124:total | What is the total amount payable? | gave 'Rs. 1398.60 *' | label '1398.60' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it
+receipts-3_TrainTicket_180:total | What is the total amount payable? | gave 'Rs. 420.49 *' | label '420.49' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_183:total | What is the total amount payable? | gave 'Rs. 91.80 *' | label '91.80' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_185:total | What is the total amount payable? | gave 'Rs. 181.80 *' | label '181.80' | a second look: shown both answers in either order, Patram chose this one, and an enlarged part of the page shows it
+receipts-3_TrainTicket_186:total | What is the total amount payable? | gave 'Rs. 1074.05 *' | label '1074.05' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_187:total | What is the total amount payable? | gave 'Rs. 471.80 *' | label '471.80' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_190:total | What is the total amount payable? | gave 'Rs. 377.25 *' | label '377.25' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_69:total | What is the total amount payable? | gave 'Rs. 1299.05 *' | label '1299.05' | three reads agree, and a close look shows the same characters
+receipts-3_TrainTicket_73:date | What is the date of this bill? | gave None | label '2025-10-22' | three reads all say the page does not show it

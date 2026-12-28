@@ -1,0 +1,1071 @@
+{
+  "policy_version": "sakshya-rc1.0",
+  "n_distinct_pages": 46,
+  "n_workflow_cases": 18,
+  "workflow_cases_passed": 16,
+  "workflow_pass_rate": 0.8889,
+  "workflow_false_joins": 1,
+  "workflow_duplicate_errors": 0,
+  "n_retrieval_queries": 36,
+  "n_answerable_queries": 30,
+  "n_absent_queries": 6,
+  "plain_ocr_lexical_recall_at_3": 0.8778,
+  "patram_structured_recall_at_3": 0.8722,
+  "patram_cited_answer_correct": 27,
+  "patram_cited_answer_accuracy": 0.75,
+  "plain_ocr_absent_errors": 0,
+  "patram_structured_absent_errors": 0,
+  "patram_retrieval_false_joins": 12,
+  "workflow_cases": [
+    {
+      "case_id": "hero_base",
+      "passed": true,
+      "n_pages": 6,
+      "details": {
+        "INV-7351": {
+          "ok": true,
+          "got_status": "cleared",
+          "got_remaining": "6000.00",
+          "conflicts": []
+        },
+        "INV-73S1": {
+          "ok": true,
+          "got_status": "cleared",
+          "got_remaining": "0.00",
+          "conflicts": []
+        }
+      }
+    },
+    {
+      "case_id": "hero_swap",
+      "passed": true,
+      "n_pages": 6,
+      "details": {
+        "INV-7351": {
+          "ok": true,
+          "got_status": "held",
+          "got_remaining": null,
+          "conflicts": [
+            "identifier_link"
+          ]
+        },
+        "INV-73S1": {
+          "ok": true,
+          "got_status": "cleared",
+          "got_remaining": "0.00",
+          "conflicts": []
+        }
+      }
+    },
+    {
+      "case_id": "hero_dup",
+      "passed": true,
+      "n_pages": 7,
+      "details": {
+        "INV-7351": {
+          "ok": true,
+          "got_status": "cleared",
+          "got_remaining": "6000.00",
+          "conflicts": []
+        },
+        "INV-73S1": {
+          "ok": true,
+          "got_status": "cleared",
+          "got_remaining": "0.00",
+          "conflicts": []
+        }
+      }
+    },
+    {
+      "case_id": "c01_multi_inv_po",
+      "passed": true,
+      "n_pages": 5,
+      "details": {
+        "INV-4410A": {
+          "ok": true,
+          "got_status": "cleared",
+          "got_remaining": "8000.00",
+          "conflicts": []
+        },
+        "INV-4410B": {
+          "ok": true,
+          "got_status": "cleared",
+          "got_remaining": "0.00",
+          "conflicts": []
+        }
+      }
+    },
+    {
+      "case_id": "c02_o_zero",
+      "passed": false,
+      "n_pages": 4,
+      "details": {
+        "INV-20O8": {
+          "ok": false,
+          "got": null,
+          "expected": {
+            "status": "cleared",
+            "remaining": "0.00"
+          }
+        },
+        "INV-2008": {
+          "ok": false,
+          "got_status": "held",
+          "got_remaining": null,
+          "conflicts": [
+            "duplicate_invoice_id",
+            "supplier_mismatch"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "c03_missing_rct",
+      "passed": true,
+      "n_pages": 2,
+      "details": {
+        "INV-5102": {
+          "ok": true,
+          "got_status": "conditional",
+          "got_remaining": null,
+          "conflicts": []
+        }
+      }
+    },
+    {
+      "case_id": "c04_overpaid",
+      "passed": true,
+      "n_pages": 2,
+      "details": {
+        "INV-3109": {
+          "ok": true,
+          "got_status": "held",
+          "got_remaining": null,
+          "conflicts": [
+            "unverified_extraction",
+            "payments_vs_total"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "c05_cred_plus_pay",
+      "passed": true,
+      "n_pages": 3,
+      "details": {
+        "INV-5520": {
+          "ok": true,
+          "got_status": "held",
+          "got_remaining": null,
+          "conflicts": [
+            "payments_and_credits_vs_total"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "c06_currency",
+      "passed": true,
+      "n_pages": 2,
+      "details": {
+        "INV-6101": {
+          "ok": true,
+          "got_status": "held",
+          "got_remaining": null,
+          "conflicts": [
+            "currency"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "c07_po_mismatch",
+      "passed": true,
+      "n_pages": 3,
+      "details": {
+        "INV-7721": {
+          "ok": true,
+          "got_status": "held",
+          "got_remaining": null,
+          "conflicts": [
+            "identifier_link"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "c08_dup_inv_diff",
+      "passed": true,
+      "n_pages": 2,
+      "details": {
+        "INV-6012": {
+          "ok": true,
+          "got_status": "held",
+          "got_remaining": null,
+          "conflicts": [
+            "duplicate_invoice_id"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "c09_cred_over",
+      "passed": true,
+      "n_pages": 2,
+      "details": {
+        "INV-7501": {
+          "ok": true,
+          "got_status": "held",
+          "got_remaining": null,
+          "conflicts": [
+            "credits_vs_total"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "c10_two_rcts",
+      "passed": true,
+      "n_pages": 3,
+      "details": {
+        "INV-3001": {
+          "ok": true,
+          "got_status": "cleared",
+          "got_remaining": "9500.00",
+          "conflicts": []
+        }
+      }
+    },
+    {
+      "case_id": "c11_paid_full",
+      "passed": true,
+      "n_pages": 3,
+      "details": {
+        "INV-2240": {
+          "ok": true,
+          "got_status": "cleared",
+          "got_remaining": "0.00",
+          "conflicts": []
+        }
+      }
+    },
+    {
+      "case_id": "c12_credit_only",
+      "passed": true,
+      "n_pages": 2,
+      "details": {
+        "INV-1805": {
+          "ok": true,
+          "got_status": "conditional",
+          "got_remaining": null,
+          "conflicts": []
+        }
+      }
+    },
+    {
+      "case_id": "c13_transposed",
+      "passed": false,
+      "n_pages": 2,
+      "details": {
+        "INV-8814": {
+          "ok": false,
+          "got": null,
+          "expected": {
+            "status": "held",
+            "reason": "identifier_link"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "c14_same_amt",
+      "passed": true,
+      "n_pages": 2,
+      "details": {
+        "INV-9401": {
+          "ok": true,
+          "got_status": "conditional",
+          "got_remaining": null,
+          "conflicts": []
+        }
+      }
+    },
+    {
+      "case_id": "c15_degraded",
+      "passed": true,
+      "n_pages": 2,
+      "details": {
+        "INV-4710": {
+          "ok": true,
+          "got_status": "cleared",
+          "got_remaining": "10000.00",
+          "conflicts": []
+        }
+      }
+    }
+  ],
+  "retrieval_queries": [
+    {
+      "qid": "ret_01",
+      "intent": "supporting_docs",
+      "target": "INV-7351",
+      "expected_pages": [
+        "hero_inv_7351",
+        "hero_po_8429",
+        "hero_cn_204",
+        "hero_rct_6345"
+      ],
+      "lex_hits": [
+        "hero_rct_6345",
+        "hero_cn_204",
+        "hero_inv_7351"
+      ],
+      "pat_hits": [
+        "hero_inv_7351",
+        "hero_po_8429",
+        "hero_cn_204",
+        "hero_rct_6345"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "cleared",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_02",
+      "intent": "supporting_docs",
+      "target": "INV-73S1",
+      "expected_pages": [
+        "hero_inv_73S1",
+        "hero_rct_9102"
+      ],
+      "lex_hits": [
+        "hero_rct_9102",
+        "hero_inv_73S1"
+      ],
+      "pat_hits": [
+        "hero_inv_73S1",
+        "c11_po_2240",
+        "hero_rct_9102"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": false
+    },
+    {
+      "qid": "ret_03",
+      "intent": "supporting_docs",
+      "target": "INV-4410A",
+      "expected_pages": [
+        "c01_inv_4410A",
+        "c01_po_4410",
+        "c01_rct_101"
+      ],
+      "lex_hits": [
+        "c01_rct_101",
+        "c01_inv_4410A"
+      ],
+      "pat_hits": [
+        "c01_inv_4410A",
+        "c01_po_4410",
+        "c01_rct_101"
+      ],
+      "lex_recall_at_3": 0.6666666666666666,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "cleared",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_04",
+      "intent": "supporting_docs",
+      "target": "INV-4410B",
+      "expected_pages": [
+        "c01_inv_4410B",
+        "c01_po_4410",
+        "c01_rct_102"
+      ],
+      "lex_hits": [
+        "c01_rct_102",
+        "c01_inv_4410B"
+      ],
+      "pat_hits": [
+        "c01_inv_4410B",
+        "c01_po_4410",
+        "c01_rct_102"
+      ],
+      "lex_recall_at_3": 0.6666666666666666,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "cleared",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_05",
+      "intent": "supporting_docs",
+      "target": "INV-20O8",
+      "expected_pages": [
+        "c02_inv_20O8",
+        "c02_rct_20O8"
+      ],
+      "lex_hits": [],
+      "pat_hits": [],
+      "lex_recall_at_3": 0.0,
+      "pat_recall_at_3": 0.0,
+      "pat_status": "absent",
+      "pat_remaining": null,
+      "cited_correct": false
+    },
+    {
+      "qid": "ret_06",
+      "intent": "supporting_docs",
+      "target": "INV-2008",
+      "expected_pages": [
+        "c02_inv_2008",
+        "c02_rct_2008"
+      ],
+      "lex_hits": [
+        "c02_rct_2008",
+        "c02_rct_20O8",
+        "c02_inv_2008"
+      ],
+      "pat_hits": [
+        "c02_inv_2008",
+        "c02_inv_20O8",
+        "c02_rct_2008",
+        "c02_rct_20O8"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": false
+    },
+    {
+      "qid": "ret_07",
+      "intent": "supporting_docs",
+      "target": "INV-5102",
+      "expected_pages": [
+        "c03_inv_5102",
+        "c03_po_5102"
+      ],
+      "lex_hits": [
+        "c03_inv_5102",
+        "c03_po_5102"
+      ],
+      "pat_hits": [
+        "c03_inv_5102",
+        "c03_po_5102",
+        "c13_rct_8841"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": false
+    },
+    {
+      "qid": "ret_08",
+      "intent": "supporting_docs",
+      "target": "INV-3001",
+      "expected_pages": [
+        "c10_inv_3001",
+        "c10_rct_3001a",
+        "c10_rct_3001b"
+      ],
+      "lex_hits": [
+        "c10_rct_3001a",
+        "c10_rct_3001b",
+        "c10_inv_3001"
+      ],
+      "pat_hits": [
+        "c10_inv_3001",
+        "c10_rct_3001a",
+        "c10_rct_3001b"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "cleared",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_09",
+      "intent": "supporting_docs",
+      "target": "INV-2240",
+      "expected_pages": [
+        "c11_inv_2240",
+        "c11_po_2240",
+        "c11_rct_2240"
+      ],
+      "lex_hits": [
+        "c11_inv_2240",
+        "c11_po_2240",
+        "c11_rct_2240"
+      ],
+      "pat_hits": [
+        "c11_inv_2240",
+        "c11_po_2240",
+        "c11_rct_2240"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "cleared",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_10",
+      "intent": "supporting_docs",
+      "target": "INV-1805",
+      "expected_pages": [
+        "c12_inv_1805",
+        "c12_cn_1805"
+      ],
+      "lex_hits": [
+        "c12_cn_1805",
+        "c12_inv_1805"
+      ],
+      "pat_hits": [
+        "c12_inv_1805",
+        "c12_cn_1805"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "conditional",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_11",
+      "intent": "supporting_docs",
+      "target": "INV-9401",
+      "expected_pages": [
+        "c14_inv_9401"
+      ],
+      "lex_hits": [
+        "c14_inv_9401"
+      ],
+      "pat_hits": [
+        "c14_inv_9401"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "conditional",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_12",
+      "intent": "supporting_docs",
+      "target": "INV-5520",
+      "expected_pages": [
+        "c05_inv_5520",
+        "c05_cn_5520",
+        "c05_rct_5520"
+      ],
+      "lex_hits": [
+        "c05_rct_5520",
+        "c05_cn_5520",
+        "c05_inv_5520"
+      ],
+      "pat_hits": [
+        "c05_inv_5520",
+        "c05_cn_5520",
+        "c05_rct_5520"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_13",
+      "intent": "outstanding_balances",
+      "target": "INV-7351",
+      "expected_pages": [
+        "hero_inv_7351",
+        "hero_cn_204",
+        "hero_rct_6345"
+      ],
+      "lex_hits": [
+        "hero_rct_6345",
+        "hero_cn_204",
+        "hero_inv_7351"
+      ],
+      "pat_hits": [
+        "hero_inv_7351",
+        "hero_po_8429",
+        "hero_cn_204",
+        "hero_rct_6345"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 0.6666666666666666,
+      "pat_status": "cleared",
+      "pat_remaining": "6000.00",
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_14",
+      "intent": "outstanding_balances",
+      "target": "INV-73S1",
+      "expected_pages": [
+        "hero_inv_73S1",
+        "hero_rct_9102"
+      ],
+      "lex_hits": [
+        "hero_rct_9102",
+        "hero_inv_73S1"
+      ],
+      "pat_hits": [
+        "hero_inv_73S1",
+        "c11_po_2240",
+        "hero_rct_9102"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": false
+    },
+    {
+      "qid": "ret_15",
+      "intent": "outstanding_balances",
+      "target": "INV-4410A",
+      "expected_pages": [
+        "c01_inv_4410A",
+        "c01_rct_101"
+      ],
+      "lex_hits": [
+        "c01_rct_101",
+        "c01_inv_4410A"
+      ],
+      "pat_hits": [
+        "c01_inv_4410A",
+        "c01_po_4410",
+        "c01_rct_101"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "cleared",
+      "pat_remaining": "8000.00",
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_16",
+      "intent": "outstanding_balances",
+      "target": "INV-4410B",
+      "expected_pages": [
+        "c01_inv_4410B",
+        "c01_rct_102"
+      ],
+      "lex_hits": [
+        "c01_rct_102",
+        "c01_inv_4410B"
+      ],
+      "pat_hits": [
+        "c01_inv_4410B",
+        "c01_po_4410",
+        "c01_rct_102"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "cleared",
+      "pat_remaining": "0.00",
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_17",
+      "intent": "outstanding_balances",
+      "target": "INV-20O8",
+      "expected_pages": [
+        "c02_inv_20O8",
+        "c02_rct_20O8"
+      ],
+      "lex_hits": [],
+      "pat_hits": [],
+      "lex_recall_at_3": 0.0,
+      "pat_recall_at_3": 0.0,
+      "pat_status": "absent",
+      "pat_remaining": null,
+      "cited_correct": false
+    },
+    {
+      "qid": "ret_18",
+      "intent": "outstanding_balances",
+      "target": "INV-2008",
+      "expected_pages": [
+        "c02_inv_2008",
+        "c02_rct_2008"
+      ],
+      "lex_hits": [
+        "c02_rct_2008",
+        "c02_rct_20O8",
+        "c02_inv_2008"
+      ],
+      "pat_hits": [
+        "c02_inv_2008",
+        "c02_inv_20O8",
+        "c02_rct_2008",
+        "c02_rct_20O8"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": false
+    },
+    {
+      "qid": "ret_19",
+      "intent": "outstanding_balances",
+      "target": "INV-3001",
+      "expected_pages": [
+        "c10_inv_3001",
+        "c10_rct_3001a",
+        "c10_rct_3001b"
+      ],
+      "lex_hits": [
+        "c10_rct_3001a",
+        "c10_rct_3001b",
+        "c10_inv_3001"
+      ],
+      "pat_hits": [
+        "c10_inv_3001",
+        "c10_rct_3001a",
+        "c10_rct_3001b"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "cleared",
+      "pat_remaining": "9500.00",
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_20",
+      "intent": "outstanding_balances",
+      "target": "INV-2240",
+      "expected_pages": [
+        "c11_inv_2240",
+        "c11_rct_2240"
+      ],
+      "lex_hits": [
+        "c11_inv_2240",
+        "c11_po_2240",
+        "c11_rct_2240"
+      ],
+      "pat_hits": [
+        "c11_inv_2240",
+        "c11_po_2240",
+        "c11_rct_2240"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "cleared",
+      "pat_remaining": "0.00",
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_21",
+      "intent": "outstanding_balances",
+      "target": "INV-5102",
+      "expected_pages": [
+        "c03_inv_5102"
+      ],
+      "lex_hits": [
+        "c03_inv_5102",
+        "c03_po_5102"
+      ],
+      "pat_hits": [
+        "c03_inv_5102",
+        "c03_po_5102",
+        "c13_rct_8841"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": false
+    },
+    {
+      "qid": "ret_22",
+      "intent": "outstanding_balances",
+      "target": "INV-1805",
+      "expected_pages": [
+        "c12_inv_1805",
+        "c12_cn_1805"
+      ],
+      "lex_hits": [
+        "c12_cn_1805",
+        "c12_inv_1805"
+      ],
+      "pat_hits": [
+        "c12_inv_1805",
+        "c12_cn_1805"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "conditional",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_23",
+      "intent": "explain_hold",
+      "target": "INV-3109",
+      "expected_pages": [
+        "c04_inv_3109",
+        "c04_rct_3109"
+      ],
+      "lex_hits": [
+        "c04_rct_3109",
+        "c04_inv_3109"
+      ],
+      "pat_hits": [
+        "c04_inv_3109",
+        "c04_rct_3109"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_24",
+      "intent": "explain_hold",
+      "target": "INV-5520",
+      "expected_pages": [
+        "c05_inv_5520",
+        "c05_cn_5520",
+        "c05_rct_5520"
+      ],
+      "lex_hits": [
+        "c05_rct_5520",
+        "c05_cn_5520",
+        "c05_inv_5520"
+      ],
+      "pat_hits": [
+        "c05_inv_5520",
+        "c05_cn_5520",
+        "c05_rct_5520"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_25",
+      "intent": "explain_hold",
+      "target": "INV-6101",
+      "expected_pages": [
+        "c06_inv_6101",
+        "c06_rct_6101"
+      ],
+      "lex_hits": [
+        "c06_rct_6101",
+        "c06_inv_6101"
+      ],
+      "pat_hits": [
+        "c06_inv_6101",
+        "c06_rct_6101"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_26",
+      "intent": "explain_hold",
+      "target": "INV-7721",
+      "expected_pages": [
+        "c07_inv_7721",
+        "c07_po_7729"
+      ],
+      "lex_hits": [
+        "c07_inv_7721",
+        "c07_rct_7721"
+      ],
+      "pat_hits": [
+        "c07_inv_7721",
+        "c07_po_7729",
+        "c07_rct_7721"
+      ],
+      "lex_recall_at_3": 0.5,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_27",
+      "intent": "explain_hold",
+      "target": "INV-6012",
+      "expected_pages": [
+        "c08_inv_6012a",
+        "c08_inv_6012b"
+      ],
+      "lex_hits": [
+        "c08_inv_6012a",
+        "c08_inv_6012b"
+      ],
+      "pat_hits": [
+        "c08_inv_6012a",
+        "c08_inv_6012b"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_28",
+      "intent": "explain_hold",
+      "target": "INV-7501",
+      "expected_pages": [
+        "c09_inv_7501",
+        "c09_cn_7501"
+      ],
+      "lex_hits": [
+        "c09_cn_7501",
+        "c09_inv_7501"
+      ],
+      "pat_hits": [
+        "c09_inv_7501",
+        "c09_cn_7501"
+      ],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 1.0,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_29",
+      "intent": "explain_hold",
+      "target": "INV-8814",
+      "expected_pages": [
+        "c13_inv_8814"
+      ],
+      "lex_hits": [
+        "c13_inv_8814"
+      ],
+      "pat_hits": [],
+      "lex_recall_at_3": 1.0,
+      "pat_recall_at_3": 0.0,
+      "pat_status": "absent",
+      "pat_remaining": null,
+      "cited_correct": false
+    },
+    {
+      "qid": "ret_30",
+      "intent": "explain_hold",
+      "target": "INV-7351",
+      "expected_pages": [
+        "hero_inv_7351",
+        "hero_rct_swap"
+      ],
+      "lex_hits": [
+        "hero_cn_204",
+        "hero_inv_7351"
+      ],
+      "pat_hits": [
+        "hero_inv_7351",
+        "hero_po_8429",
+        "hero_cn_204",
+        "hero_rct_swap"
+      ],
+      "lex_recall_at_3": 0.5,
+      "pat_recall_at_3": 0.5,
+      "pat_status": "held",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_31",
+      "intent": "supporting_docs",
+      "target": "INV-9999",
+      "expected_pages": [],
+      "lex_hits": [],
+      "pat_hits": [],
+      "lex_recall_at_3": null,
+      "pat_recall_at_3": null,
+      "pat_status": "absent",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_32",
+      "intent": "outstanding_balances",
+      "target": "INV-7352",
+      "expected_pages": [],
+      "lex_hits": [],
+      "pat_hits": [],
+      "lex_recall_at_3": null,
+      "pat_recall_at_3": null,
+      "pat_status": "absent",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_33",
+      "intent": "supporting_docs",
+      "target": "INV-2009",
+      "expected_pages": [],
+      "lex_hits": [],
+      "pat_hits": [],
+      "lex_recall_at_3": null,
+      "pat_recall_at_3": null,
+      "pat_status": "absent",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_34",
+      "intent": "explain_hold",
+      "target": "INV-0000",
+      "expected_pages": [],
+      "lex_hits": [],
+      "pat_hits": [],
+      "lex_recall_at_3": null,
+      "pat_recall_at_3": null,
+      "pat_status": "absent",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_35",
+      "intent": "outstanding_balances",
+      "target": "INV-7449",
+      "expected_pages": [],
+      "lex_hits": [],
+      "pat_hits": [],
+      "lex_recall_at_3": null,
+      "pat_recall_at_3": null,
+      "pat_status": "absent",
+      "pat_remaining": null,
+      "cited_correct": true
+    },
+    {
+      "qid": "ret_36",
+      "intent": "supporting_docs",
+      "target": "PO-9999",
+      "expected_pages": [],
+      "lex_hits": [],
+      "pat_hits": [],
+      "lex_recall_at_3": null,
+      "pat_recall_at_3": null,
+      "pat_status": "absent",
+      "pat_remaining": null,
+      "cited_correct": true
+    }
+  ]
+}

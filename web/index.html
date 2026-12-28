@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sakshya: try to fool it</title>
+<link rel="stylesheet" href="/web/style.css">
+<header>
+  <a href="/folder" style="float:right;color:inherit;font-weight:650;margin-left:1rem">Messy folder ledger →</a>
+  <a href="/web/packet.html" style="float:right;color:inherit;font-weight:650">Check a packet →</a>
+  <h1>Change the page. See who notices.</h1>
+  <p>Sakshya makes Patram look again wherever the page and the answer disagree, and accepts only what the page backs up.</p>
+</header>
+<main>
+  <section class="desk" aria-label="Document">
+    <div class="bar">
+      <label class="pick">Page <select id="samples"></select></label>
+      <label class="file">Upload your own<input id="file" type="file" accept="image/*,application/pdf"></label>
+      <div id="pager" class="pager" hidden>
+        <button type="button" id="prev">Prev</button>
+        <span id="page-of">Page 1 of 1</span>
+        <button type="button" id="next">Next</button>
+      </div>
+    </div>
+    <div class="tools" role="toolbar" aria-label="Ways to change the page">
+      <button data-tool="erase">Erase</button>
+      <button data-tool="write">Overwrite</button>
+      <button data-tool="note">Plant a note</button>
+      <button data-do="blur">Blur</button>
+      <button data-do="tilt">Tilt</button>
+      <button data-do="copy">Photocopy</button>
+      <button data-do="undo" class="quiet">Undo</button>
+      <button data-do="reset" class="quiet">Start again</button>
+    </div>
+    <p id="hint" role="status"></p>
+    <div class="sheet"><canvas id="page" aria-label="The page being tested"></canvas><div id="marks"></div>
+      <form id="writer" hidden><input aria-label="Text to put on the page" autocomplete="off"><button>Put on page</button></form>
+    </div>
+  </section>
+  <section class="book" aria-label="Question and answers">
+    <form id="ask">
+      <label for="question">Ask about this document</label>
+      <div class="line"><input id="question" autocomplete="off" required><button>Ask both</button></div>
+    </form>
+    <form id="extract-bar" class="extract-bar">
+      <label for="preset">Or extract all fields</label>
+      <div class="line">
+        <select id="preset">
+          <option value="invoice">GST Invoice (5 fields)</option>
+          <option value="receipt">Bill / Receipt (3 fields)</option>
+          <option value="order">Order / Contract (3 fields)</option>
+        </select>
+        <button type="submit">Extract all</button>
+      </div>
+    </form>
+    <div id="slips" aria-live="polite">
+      <article class="slip plain" id="plain"><h2>Patram alone</h2><p class="value"></p><p class="why"></p></article>
+      <article class="slip" id="checked"><h2>Patram with Sakshya</h2><p class="status"></p><p class="value"></p><ul class="why"></ul></article>
+      <article class="slip" id="extracted" hidden><h2>Document extraction</h2><p class="status"></p><ul class="fields"></ul></article>
+    </div>
+    <p id="source"></p>
+  </section>
+</main>
+<script src="/web/app.js"></script>
+</html>

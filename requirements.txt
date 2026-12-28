@@ -1,0 +1,12 @@
+# Enough to replay the evaluation, open the page with saved reads, and draw or OCR pages. No GPU needed.
+fastapi==0.115.0
+uvicorn==0.30.6
+pillow==11.3.0
+numpy==2.2.6
+rapidocr==3.10.1
+onnxruntime==1.23.2
+pyarrow==22.0.0
+pypdfium2==5.3.0
+matplotlib==3.10.6
+pytest==9.0.2
+httpx==0.28.1

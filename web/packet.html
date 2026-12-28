@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sakshya | Proof-Carrying Auditing for Patram 1.5</title>
+<link rel="stylesheet" href="/web/style.css">
+<style>
+body{max-width:1550px;margin:auto}a{color:inherit}header{margin:1.3rem 0 1.1rem}
+header h1{margin:0 0 .35rem}header p{margin:0;max-width:64rem;color:var(--soft)}
+nav,.options{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+nav{justify-content:space-between;font-weight:620}
+.pipeline{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem;margin:1rem 0 1.25rem;padding:.75rem;background:rgba(255,255,255,.55);border:1px solid rgba(38,42,120,.14);border-radius:4px}
+.step{padding:.35rem .55rem;border-left:3px solid var(--ink);font-size:.82rem;line-height:1.3}
+.step b{display:block;font-size:.86rem;color:var(--ink)}.step span{color:var(--soft)}
+details{margin:1rem 0}summary{cursor:pointer;font-weight:600}
+#summary{border-top:2px solid var(--ink);padding:1rem 0 .6rem;margin-top:1.1rem}
+#summary-top{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+#verdict{font-size:1.65rem;font-weight:720;margin:0}
+.badge{display:inline-block;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:680;letter-spacing:.02em;border:1px solid currentColor}
+.badge.ok{color:#0b5d4c;background:#e6f4f0}.badge.bad{color:var(--wrong);background:#ffe9ee}.badge.warn{color:#7a4b00;background:#fff5d6}
+#summary p{margin:.25rem 0}
+#link-graph{width:100%;max-width:780px;height:112px;margin:.6rem 0 .35rem;display:block}
+#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:.5rem}
+article{padding:1rem;background:white;border-radius:4px;box-shadow:0 1px 0 rgba(38,42,120,.08)}
+article h2{font-size:1.2rem;margin:.1rem 0 .7rem;text-transform:capitalize;display:flex;justify-content:space-between;align-items:center}
+.role-tag{font-size:.74rem;font-weight:600;color:var(--soft);text-transform:none}
+.paper{position:relative;background:white;border:1px solid var(--desk)}img{width:100%;display:block}
+.box{position:absolute;background:#ffe27a60;outline:2px solid #be7807;pointer-events:none}
+.bad{background:#ffc2d185;outline-color:var(--wrong);color:var(--wrong)}
+.field{display:flex;justify-content:space-between;gap:.5rem;width:100%;border:0;border-bottom:1px solid var(--desk);font-size:.96rem;text-align:left;padding:.45rem .35rem;background:transparent;cursor:pointer}
+.field b{overflow-wrap:anywhere;text-align:right}.field:hover,.field:focus{background:var(--yellow)}
+#checks{padding-left:1.25rem;margin:.6rem 0}
+#proof-box pre{margin:.6rem 0 0;padding:.85rem;background:#1d2044;color:#eef2ff;border-radius:4px;overflow:auto;max-height:360px;font-size:.78rem;line-height:1.4}
+.foot{font-size:.86rem;color:var(--soft);border-top:1px solid rgba(38,42,120,.15);padding-top:.75rem;margin-top:1.2rem}
+label{display:grid;max-width:100%}input{max-width:100%}
+@media(max-width:960px){.pipeline{grid-template-columns:1fr 1fr}#cards{grid-template-columns:1fr}.paper{max-width:450px;margin:auto}}
+</style>
+<nav><a href="/">← Sakshya · Single document</a><span id="source"></span></nav>
+<header>
+  <h1>Patram reads the pages. Sakshya audits the transaction.</h1>
+  <p>Even a crisp, legible invoice cannot prove a payment belongs to it. Give Sakshya a purchase order, invoice and receipt — it resolves multi-view field conflicts autonomously with Patram 1.5, links the documents by printed evidence, and blocks conflicting transactions outright without passing them through.</p>
+</header>
+<div class="pipeline" aria-label="Sakshya 5-stage architecture">
+  <div class="step"><b>1 · Patram 1.5 Read</b><span>3 diverse framings, zoomed crops, no external LLMs</span></div>
+  <div class="step"><b>2 · Multi-View Probes</b><span>Token margins, page inventory, enhanced &amp; label crops</span></div>
+  <div class="step"><b>3 · Autonomous Arbiter</b><span>Resolves conflicts &amp; checks GST, math, packet links</span></div>
+  <div class="step"><b>4 · Zero-AI Proof</b><span>Deterministic JSON certificate &amp; conflict blocking</span></div>
+  <div class="step"><b>5 · Optional Dial</b><span>Learn-Then-Test bounds for regulated workflows</span></div>
+</div>
+<div class="options" id="cases" aria-label="Saved examples">
+<button data-case="match">Matching packet</button>
+<button data-case="different_order">Swap the order</button>
+<button data-case="different_invoice">Swap the receipt</button>
+<button data-case="overpaid">Increase the payment</button>
+</div>
+<details id="upload" hidden><summary>Check your own images with live Patram</summary>
+<form id="submit"><div class="options">
+<label>Invoice<input required type="file" accept="image/png,image/jpeg" name="invoice"></label>
+<label>Purchase order<input required type="file" accept="image/png,image/jpeg" name="purchase_order"></label>
+<label>Receipt<input required type="file" accept="image/png,image/jpeg" name="receipt"></label>
+<button>Check packet</button></div></form></details>
+<div id="summary" role="status">
+  <div id="summary-top"><h2 id="verdict"></h2><span id="cert-badge" class="badge"></span></div>
+  <div id="reasons"></div>
+  <svg id="link-graph" viewBox="0 0 780 112" aria-label="Document reconciliation link graph"></svg>
+</div>
+<div id="cards"></div>
+<ul id="checks"></ul>
+<details id="proof-box"><summary>Inspect machine-verifiable JSON certificate (zero-AI reconciliation &amp; evidence boxes)</summary><pre id="proof-json"></pre></details>
+<p class="foot">These checks compare printed claims across uploaded pages. They do not establish legal authenticity; a partial payment is allowed. Zero fine-tuning; Patram 1.5 performs all document reading.</p>
+<script src="/web/packet.js"></script>
+</html>

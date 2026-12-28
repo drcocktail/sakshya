@@ -1,0 +1,986 @@
+{
+ "pages with published answers": {
+  "adbuys-05a53fa5-6421-cceb-2bf6-275a4e08a69a:gross": {
+   "read": "6025.00",
+   "why": "sample of the other disputes"
+  },
+  "adbuys-06178474-c32f-ebf6-e1c5-10837f7fc046:gross": {
+   "read": "1825.00",
+   "why": "sample of the other disputes"
+  },
+  "adbuys-078b984c-7349-8b2c-eac4-32517a7ac1be:contract": {
+   "read": [
+    "WOC12508425",
+    "WOC12508425 [00.00]",
+    "9599744",
+    "1629799"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "adbuys-13a8e616-7a22-7345-6c98-eefc9dcf15fe:chassis": {
+   "read": null,
+   "why": "sample of undisputed answers"
+  },
+  "adbuys-1b358fdc-a965-a084-7083-c275e7b7064f:chassis": {
+   "read": null,
+   "why": "sample of undisputed answers"
+  },
+  "adbuys-417792-collect-files-72076-political-file-2012-non:contract": {
+   "read": "6282550",
+   "why": "sample of undisputed answers"
+  },
+  "adbuys-4a299a7d-62bb-0861-a4e2-70060c7f5fed:contract": {
+   "read": [
+    "WOC12389203",
+    "WOC12389203 [00.00]",
+    "91395"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "adbuys-749e7f7f-371f-772d-62e9-2970b3883d56:gross": {
+   "read": "-170.00",
+   "why": "sample of the other disputes"
+  },
+  "adbuys-b2bf96ce-6a76-fe56-00ab-a39fae5aad4d:contract": {
+   "read": "2513064",
+   "why": "sample of undisputed answers"
+  },
+  "adbuys-ca356a4b-5c50-5684-c2ed-da9de3d0b37b:gross": {
+   "read": "479.00",
+   "why": "sample of undisputed answers"
+  },
+  "adbuys-d2bbcfb2-5161-3095-6498-ee67f5346032:contract": {
+   "read": "569080",
+   "why": "sample of the other disputes"
+  },
+  "adbuys-db4ee420-c938-2ff9-ea91-a7725092488e:contract": {
+   "read": "568675",
+   "why": "sample of undisputed answers"
+  },
+  "adbuys-e5e2f343-d307-1207-8671-f023d09b21ae:chassis": {
+   "read": null,
+   "why": "sample of undisputed answers"
+  },
+  "adbuys-eff55361-0e39-53a1-da0b-a337a361b66b:contract": {
+   "read": "2007974",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-1_AirTicket_118:passport": {
+   "read": null,
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-1_AirTicket_135:date": {
+   "read": "2012-10-09",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-1_AirTicket_179:passport": {
+   "read": "more than one fair answer (hidden)",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-1_AirTicket_262:passport": {
+   "read": null,
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-1_DiningTicket_218:number": {
+   "read": "B00006266",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-1_DiningTicket_28:number": {
+   "read": "T1--20860",
+   "why": "sample of the other disputes"
+  },
+  "receipts-1_DiningTicket_38:date": {
+   "read": "2025-04-12",
+   "why": "sample of the other disputes"
+  },
+  "receipts-1_DiningTicket_38:gstin": {
+   "read": "07CIWPS2488F2ZT",
+   "why": "sample of the other disputes"
+  },
+  "receipts-1_DiningTicket_38:number": {
+   "read": "38081",
+   "why": "sample of the other disputes"
+  },
+  "receipts-1_DiningTicket_65:date": {
+   "read": "2014-09-07",
+   "why": "sample of the other disputes"
+  },
+  "receipts-1_HotelBill_162:total": {
+   "read": "249.90",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-1_HotelBill_53:number": {
+   "read": "202110",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-1_PurchaseTicket_1303:gstin": {
+   "read": "07AAACL0717C1Z5",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-1_PurchaseTicket_1500:total": {
+   "read": null,
+   "why": "sample of the other disputes"
+  },
+  "receipts-1_PurchaseTicket_422:number": {
+   "read": [
+    "760",
+    "10661",
+    "#760"
+   ],
+   "why": "sample of the other disputes"
+  },
+  "receipts-1_PurchaseTicket_611:date": {
+   "read": "2012-09-08",
+   "why": "sample of the other disputes"
+  },
+  "receipts-1_PurchaseTicket_744:total": {
+   "read": null,
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-1_PurchaseTicket_748:number": {
+   "read": "2900",
+   "why": "sample of the other disputes"
+  },
+  "receipts-1_PurchaseTicket_772:number": {
+   "read": [
+    "WGSQEN2RXHJJC",
+    "A18",
+    "528200088725"
+   ],
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_CarBusTicket_07:total": {
+   "read": "152.00",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_CarBusTicket_17:chassis": {
+   "read": null,
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_CarBusTicket_20:gstin": {
+   "read": null,
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_CarBusTicket_29:date": {
+   "read": "2019-07-14",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_CarRentalTicket_43:total": {
+   "read": "593.02",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_DiningTicket_19:total": {
+   "read": "8.05",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_FlightTicket_162:date": {
+   "read": "2015-02-26",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_FlightTicket_588:date": {
+   "read": "2017-12-01",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_FuelFee_110:number": {
+   "read": [
+    "561737-ORGNL",
+    "561737"
+   ],
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_FuelFee_55:number": {
+   "read": "D2363",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_FuelFee_83:number": {
+   "read": "I5847",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_141:date": {
+   "read": [
+    "2021-10-19",
+    "2021-10-20"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_141:number": {
+   "read": [
+    "299189A",
+    "00376794172"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_149:total": {
+   "read": "352.62",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_152:number": {
+   "read": "5572",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_18:number": {
+   "read": "61533",
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_HotelBill_216:date": {
+   "read": "2020-01-07",
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_HotelBill_287:number": {
+   "read": [
+    "HTLL5XTNQB",
+    "HDAR000033631815",
+    "0055462209"
+   ],
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_HotelBill_290:date": {
+   "read": "2019-04-06",
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_HotelBill_295:number": {
+   "read": "6230O/2021/00747",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_296:number": {
+   "read": "GMB026274",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_297:total": {
+   "read": "8400.00",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_357:number": {
+   "read": [
+    "432358",
+    "NONE"
+   ],
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_HotelBill_402:number": {
+   "read": "1328",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-2_HotelBill_485:date": {
+   "read": "2022-03-26",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_500:date": {
+   "read": "2020-01-02",
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_HotelBill_504:total": {
+   "read": "786.50",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_564:date": {
+   "read": "2020-01-03",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_623:total": {
+   "read": "112.27",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_657:number": {
+   "read": "G06HL22I03659439",
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_HotelBill_657:total": {
+   "read": "1486.54",
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_HotelBill_701:number": {
+   "read": "2455 19814",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-2_HotelBill_703:number": {
+   "read": "16937",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_721:total": {
+   "read": "195.24",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_802:total": {
+   "read": "695.00",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_819:number": {
+   "read": "LIL02-1658",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_822:number": {
+   "read": "SKY/183",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_844:gstin": {
+   "read": "29AAACZ7344R1ZD",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_HotelBill_892:number": {
+   "read": "FO20222459",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_InternetFee_25:number": {
+   "read": "176614401041425",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_LaundryFee_24:number": {
+   "read": [
+    "66",
+    "000100010100066230820242"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_LuggageConsignment_22:number": {
+   "read": [
+    "14091674",
+    "228 8200504295 6"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_PhoneFee_01:total": {
+   "read": "684.30",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_PostageFee_17:total": {
+   "read": "41.30",
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_PurchaseTicket_102:total": {
+   "read": "464.00",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_PurchaseTicket_10:date": {
+   "read": "2018-08-24",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_PurchaseTicket_128:number": {
+   "read": [
+    "5323 1059 2942 0242 1023",
+    "05514"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_PurchaseTicket_128:total": {
+   "read": "50.00",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-2_PurchaseTicket_156:number": {
+   "read": [
+    "7915",
+    "660701908000050000791520210825165003"
+   ],
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_PurchaseTicket_197:total": {
+   "read": "16.52",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_PurchaseTicket_205:date": {
+   "read": "2016-09-12",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_PurchaseTicket_22:number": {
+   "read": "#e6d598ef",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_PurchaseTicket_418:date": {
+   "read": "2023-04-28",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-2_PurchaseTicket_530:number": {
+   "read": "V001-201060",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_SubwayTicket_90:total": {
+   "read": "10.00",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_TaxiTicket_15:number": {
+   "read": [
+    "46200105",
+    "432000569130"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_TaxiTicket_15:total": {
+   "read": [
+    "62.00",
+    "71.30"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_TaxiTicket_25:number": {
+   "read": [
+    "39600402",
+    "431500545687"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_TaxiTicket_25:total": {
+   "read": [
+    "47.00",
+    "56.40"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_TaxiTicket_78:date": {
+   "read": "2020-08-25",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_TaxiTicket_79:date": {
+   "read": "2020-08-24",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_TollFee_16:gstin": {
+   "read": "27AAFCP3222M1ZB",
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_TollFee_18:number": {
+   "read": "171206020500235",
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_TollFee_18:total": {
+   "read": "35.00",
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_TollFee_20:number": {
+   "read": "20181216001102201016558",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-2_TollFee_31:total": {
+   "read": "670.00",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-2_TollFee_41:number": {
+   "read": "3PZJY0W1",
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_TollFee_46:number": {
+   "read": "250416021800119",
+   "why": "sample of the other disputes"
+  },
+  "receipts-2_TollFee_51:date": {
+   "read": "2023-01-14",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-2_TrainTicket_141:total": {
+   "read": "3639.0",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_DiningPurchaseTicket_1019:number": {
+   "read": "1250817-0049",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_DiningPurchaseTicket_17:total": {
+   "read": "992.00",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_DiningPurchaseTicket_680:date": {
+   "read": "2021-05-05",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-3_DiningPurchaseTicket_842:total": {
+   "read": "595.0",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-3_FlightItinerary_1021:total": {
+   "read": "22343",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_FlightItinerary_1030:passport": {
+   "read": null,
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_FlightItinerary_1111:date": {
+   "read": "2025-06-27",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_FlightItinerary_145:total": {
+   "read": "6514",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_FlightItinerary_166:date": {
+   "read": [
+    "Sat, 05 JUNE 2025",
+    "2025-07-05"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_FlightItinerary_211:passport": {
+   "read": "a number (hidden)",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_FlightItinerary_266:total": {
+   "read": "4622",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-3_FlightItinerary_267:passport": {
+   "read": "more than one fair answer (hidden)",
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_FlightItinerary_302:total": {
+   "read": "14380.00",
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_FlightItinerary_323:passport": {
+   "read": null,
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_FlightItinerary_331:total": {
+   "read": "551.51",
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_FlightItinerary_346:total": {
+   "read": "8715.00",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-3_FlightItinerary_390:chassis": {
+   "read": null,
+   "why": "sample of undisputed answers"
+  },
+  "receipts-3_FlightItinerary_429:date": {
+   "read": [
+    "2024-05-01",
+    "2024-07-04"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_FlightItinerary_44:total": {
+   "read": "289.07",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_FlightItinerary_510:date": {
+   "read": "2025-06-02",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_FlightItinerary_56:chassis": {
+   "read": null,
+   "why": "sample of undisputed answers"
+  },
+  "receipts-3_FlightItinerary_582:date": {
+   "read": "2023-08-14",
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_FlightItinerary_598:total": {
+   "read": "6829",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_FlightItinerary_774:total": {
+   "read": "15228",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-3_FlightItinerary_816:date": {
+   "read": "2024-01-30",
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_FlightItinerary_87:total": {
+   "read": "4703",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_FlightItinerary_964:gstin": {
+   "read": "06AADCM5146R1ZZ",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_FlightItinerary_994:total": {
+   "read": "20984",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-3_HotelBill_01:number": {
+   "read": "G06HL23I00550856",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_HotelBill_02:number": {
+   "read": "G06HL21I01330354",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_HotelBill_03:number": {
+   "read": "M05HL25I12469386",
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_HotelBill_05:number": {
+   "read": "1000000082128160",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_HotelBill_42:date": {
+   "read": "2025-08-09",
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_HotelBill_48:total": {
+   "read": "2735.0",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-3_PostageFee_05:gstin": {
+   "read": "36AAGCR8772D1Z3",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TaxiTicket_104:date": {
+   "read": "2023-06-06",
+   "why": "sample of undisputed answers"
+  },
+  "receipts-3_TaxiTicket_146:number": {
+   "read": "M06CR25I00327095",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TaxiTicket_194:total": {
+   "read": [
+    "602.78",
+    "603.78"
+   ],
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TaxiTicket_271:chassis": {
+   "read": "MZBGA813LPN120000",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TaxiTicket_271:number": {
+   "read": [
+    "HR250924V8496963",
+    "HR250924C2345854",
+    "HR250924V8496963 / HR250924C2345854"
+   ],
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_TaxiTicket_400:total": {
+   "read": "490.00",
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_TaxiTicket_489:date": {
+   "read": "2017-08-14",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TaxiTicket_490:date": {
+   "read": "2017-08-14",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TaxiTicket_498:date": {
+   "read": "2017-08-14",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TaxiTicket_539:number": {
+   "read": "DIJXPJMVO441234",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TaxiTicket_591:date": {
+   "read": "2025-09-03",
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_TaxiTicket_820:gstin": {
+   "read": "07AAHCG6286C1ZJ",
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_TaxiTicket_823:chassis": {
+   "read": null,
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TaxiTicket_825:total": {
+   "read": "443.00",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TaxiTicket_828:chassis": {
+   "read": null,
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TaxiTicket_838:chassis": {
+   "read": null,
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TaxiTicket_851:chassis": {
+   "read": null,
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TrainTicket_105:date": {
+   "read": "2025-06-09",
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_TrainTicket_105:total": {
+   "read": "620.0",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-3_TrainTicket_64:date": {
+   "read": "2025-10-03",
+   "why": "sample of the other disputes"
+  },
+  "receipts-3_TrainTicket_73:date": {
+   "read": "2025-10-22",
+   "why": "disputed answer of the first round or second look"
+  },
+  "receipts-4_MLFlightTicket_121:date": {
+   "read": "2024-01-02",
+   "why": "sample of the other disputes"
+  }
+ },
+ "pages without": {
+  "chemist-real_test_00008:total": {
+   "read": "18729"
+  },
+  "chemist-real_test_00022:date": {
+   "read": "2022-08-10"
+  },
+  "chemist-real_test_00054:total": {
+   "read": "1368.00"
+  },
+  "chemist-real_train_00003:gstin": {
+   "read": "24AACFG2856N1Z7"
+  },
+  "chemist-real_train_00003:number": {
+   "read": "257008"
+  },
+  "chemist-real_train_00010:number": {
+   "read": "106907"
+  },
+  "chemist-real_train_00128:date": {
+   "read": "2021-05-13"
+  },
+  "chemist-real_train_00140:number": {
+   "read": "DS-21-91275"
+  },
+  "chemist-real_train_00146:number": {
+   "read": "T-9513"
+  },
+  "chemist-real_train_00219:number": {
+   "read": "D-13769"
+  },
+  "chemist-real_train_00307:date": {
+   "read": "2022-08-25"
+  },
+  "chemist-real_train_00326:date": {
+   "read": "2023-04-07"
+  },
+  "chemist-real_train_00327:gstin": {
+   "read": "24AAWCA6598C1Z7"
+  },
+  "chemist-real_train_00329:total": {
+   "read": "872.00"
+  },
+  "chemist-real_train_00332:gstin": {
+   "read": "24AARCA8274C1ZJ"
+  },
+  "chemist-real_train_00332:number": {
+   "read": "DS-22-193703"
+  },
+  "chemist-real_train_00336:date": {
+   "read": "2023-01-10"
+  },
+  "chemist-real_train_00356:total": {
+   "read": "639.00"
+  },
+  "chemist-real_train_00423:number": {
+   "read": "352427"
+  },
+  "chemist-real_train_00496:number": {
+   "read": "T688"
+  },
+  "chemist-real_train_00567:date": {
+   "read": "2022-12-05"
+  },
+  "chemist-real_train_00580:date": {
+   "read": "2022-06-27"
+  },
+  "chemist-real_train_00619:number": {
+   "read": "14896"
+  },
+  "chemist-real_train_00655:number": {
+   "read": "T-3881"
+  },
+  "chemist-real_train_00660:date": {
+   "read": "2023-01-24"
+  },
+  "chemist-real_train_00669:gstin": {
+   "read": "24ABHFA8201B1Z4"
+  },
+  "chemist-real_train_00671:number": {
+   "read": "DB-T/127117"
+  },
+  "chemist-real_train_00674:gstin": {
+   "read": "24ABHFA8201B1Z4"
+  },
+  "chemist-real_train_00695:number": {
+   "read": "90202"
+  },
+  "chemist-real_valid_00006:total": {
+   "read": "5055.00"
+  },
+  "grocery-20251117_234610:number": {
+   "read": "27444"
+  },
+  "grocery-20251117_234648:buyer_gstin": {
+   "read": "19CPQPS9464F1ZX"
+  },
+  "grocery-20251117_235042:buyer_gstin": {
+   "read": "19CPQPS9464F1ZX"
+  },
+  "grocery-20251117_235546:gstin": {
+   "read": "19FACPD2566K1ZI"
+  },
+  "grocery-20251117_235906:number": {
+   "read": "GTJ89512"
+  },
+  "grocery-20251117_235945:buyer_gstin": {
+   "read": "19CPQPS9464F1ZX"
+  },
+  "grocery-20251118_000455:buyer_gstin": {
+   "read": "19CPQPS9464F1ZX"
+  },
+  "grocery-20251118_000455:taxable": {
+   "read": "7172.46"
+  },
+  "grocery-20251118_000503:gstin": {
+   "read": "19AAKFL3525D1ZE"
+  },
+  "grocery-20251118_000538:date": {
+   "read": "2025-08-12"
+  },
+  "grocery-20251118_000612:number": {
+   "read": "SCI/25-26/3331"
+  },
+  "grocery-20251118_000750:date": {
+   "read": "2025-10-20"
+  },
+  "grocery-20251118_000809:total": {
+   "read": null
+  },
+  "grocery-20251118_000857:taxable": {
+   "read": "960.00"
+  },
+  "grocery-20251118_001018:buyer_gstin": {
+   "read": "19CPQPS9464F1ZX"
+  },
+  "grocery-20251118_001147:date": {
+   "read": "2025-10-09"
+  },
+  "grocery-20251118_001220:total": {
+   "read": null
+  },
+  "grocery-20251118_001357:buyer_gstin": {
+   "read": "19CPQPS9464F1ZX"
+  },
+  "grocery-20251118_001357:date": {
+   "read": "2025-10-15"
+  },
+  "grocery-20251118_001507:number": {
+   "read": "SSEPL-51126"
+  },
+  "grocery-20251118_001535:number": {
+   "read": "SSEPL-48885"
+  },
+  "grocery-20251118_001716:buyer_gstin": {
+   "read": "19CPQPS9464F1ZX"
+  },
+  "grocery-20251118_001732:total": {
+   "read": "73677.00"
+  },
+  "grocery-20251118_001818:total": {
+   "read": "49379.00"
+  },
+  "grocery-20251118_001825:date": {
+   "read": "2025-10-13"
+  },
+  "grocery-20251118_001840:taxable": {
+   "read": "3792.40"
+  },
+  "grocery-20251118_001911:number": {
+   "read": "SSEPL-61955"
+  },
+  "grocery-20251118_002023:total": {
+   "read": "7709.00"
+  },
+  "grocery-20251118_002037:date": {
+   "read": "2025-11-10"
+  },
+  "grocery-20251118_002050:buyer_gstin": {
+   "read": "19CPQPS9464F1ZX"
+  },
+  "tractors-172607979_4_pg1:quotation": {
+   "read": "QT/680/2024-25"
+  },
+  "tractors-172615659_4_pg18:total": {
+   "read": "660000.00"
+  },
+  "tractors-172689968_1_pg14:quotation": {
+   "read": "167"
+  },
+  "tractors-172744044_2_pg27:quotation": {
+   "read": "424"
+  },
+  "tractors-172808450_3_pg8:date": {
+   "read": "2025-07-03"
+  },
+  "tractors-172827538_2_pg33:date": {
+   "read": "2025-07-03"
+  },
+  "tractors-173156632_2_pg22:quotation": {
+   "read": "56"
+  },
+  "tractors-173224947_2_pg17:power": {
+   "read": "39"
+  },
+  "tractors-173254922_3_pg3:date": {
+   "read": "2025-07-14"
+  },
+  "tractors-173255857_3_pg5:total": {
+   "read": "850000.00"
+  },
+  "tractors-173313344_1_pg19:quotation": {
+   "read": "1146"
+  },
+  "tractors-173570479_1_pg26:gstin": {
+   "read": null
+  },
+  "tractors-173642363_3_pg3:date": {
+   "read": "2025-07-01"
+  },
+  "tractors-173643744_1_pg17:total": {
+   "read": "550000"
+  },
+  "tractors-173673066_3_pg5:date": {
+   "read": "2025-07-05"
+  },
+  "tractors-173679254_3_pg2:power": {
+   "read": "25"
+  },
+  "tractors-173679254_3_pg2:quotation": {
+   "read": "399"
+  },
+  "tractors-173695126_1_pg19:gstin": {
+   "read": "06ETPPS6529J1ZU"
+  },
+  "tractors-173734055_1_pg29:power": {
+   "read": "55"
+  },
+  "tractors-173766989_1_pg6:total": {
+   "read": "1120000"
+  },
+  "tractors-90018407639_175335053_1_pg16:power": {
+   "read": "50"
+  },
+  "tractors-90018526738_175106832_2_pg20:power": {
+   "read": "33"
+  },
+  "tractors-90018535123_OTHERS_v1_pg1:date": {
+   "read": "2025-08-29"
+  },
+  "tractors-90018535123_OTHERS_v1_pg1:total": {
+   "read": "800000"
+  },
+  "tractors-90018721003_OTHERS_v1_pg1:quotation": {
+   "read": "1997"
+  },
+  "tractors-90018723959_175116426_3_pg8:date": {
+   "read": "2025-08-25"
+  },
+  "tractors-90018750491_OTHERS_v1_pg1:gstin": {
+   "read": null
+  },
+  "tractors-90018813452_175117537_1_pg5:power": {
+   "read": "50"
+  },
+  "tractors-90018884704_OTHERS_v1_pg1:date": {
+   "read": "2025-09-02"
+  },
+  "tractors-90018884704_OTHERS_v1_pg1:quotation": {
+   "read": "48"
+  }
+ }
+}
