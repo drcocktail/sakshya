@@ -1,3 +1,5 @@
+[![The missing 200 rupees · Plate 03 of 30](https://raw.githubusercontent.com/drcocktail/drcocktail/main/plates/03.png)](https://github.com/drcocktail/drcocktail/blob/main/ATLAS.md)
+
 # Sakshya · Which Patram answers need a second look?
 
 **BharatGen Patram Innovision · Track 3 · Zero silent errors**
